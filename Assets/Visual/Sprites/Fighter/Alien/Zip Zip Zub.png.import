@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cdap66ykyiitw"
-path="res://.godot/imported/PlaceholderZip Zip Zub.png-f5764d1e51bd5040a9f9f77c7d198118.ctex"
+uid="uid://d1jml2j4r7rqi"
+path="res://.godot/imported/Zip Zip Zub.png-dc7ba20fe8e08692e20f946444274d9e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Visual/Sprites/Fighter/Alien/PlaceholderZip Zip Zub.png"
-dest_files=["res://.godot/imported/PlaceholderZip Zip Zub.png-f5764d1e51bd5040a9f9f77c7d198118.ctex"]
+source_file="res://Assets/Visual/Sprites/Fighter/Alien/Zip Zip Zub.png"
+dest_files=["res://.godot/imported/Zip Zip Zub.png-dc7ba20fe8e08692e20f946444274d9e.ctex"]
 
 [params]
 

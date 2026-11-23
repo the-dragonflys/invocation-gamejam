@@ -5,7 +5,7 @@ class_name States
 ## [color=lightgreen]IDLE[br]PATIENT[br]SHOTGUN[br]STUNNED[/color]
 enum Types { 
 	IDLE = 0, 
-	PATIENT = 1, 
-	SHOTGUN = 2, 
-	STUNNED = 3,
+	STUNNED = 1,
+	PATIENT = 2, 
+	SHOTGUN = 3, 
 }

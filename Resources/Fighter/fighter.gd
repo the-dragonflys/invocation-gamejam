@@ -35,7 +35,7 @@ func create_instance() -> Fighter:
 #RESETERS
 func _reset_modifiers() -> void:
 	if active_buff:
-		active_buff.free()
+		active_buff.unreference()
 	if active_debuff:
 		active_debuff.free()
 	strength = m_class.ori_strength
