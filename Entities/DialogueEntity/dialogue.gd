@@ -17,6 +17,7 @@ func reset() -> void:
 	var d : Dialog = load("res://Objects/DialogPack/Dialog/first_scene/07.tres")
 	set_dialog(d)
 
+#	externalize this method
 func fighter_died(_a : int) -> void:
 	var d : Dialog = load("res://Objects/DialogPack/Dialog/choose_your_fighter.tres")
 	set_dialog(d)
