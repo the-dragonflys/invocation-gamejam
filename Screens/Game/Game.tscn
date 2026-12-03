@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://btn3kkai86jcn"]
 
-[ext_resource type="Script" uid="uid://c4huvcp56jmph" path="res://Screens/Game/GameManager.gd" id="1_7ipda"]
+[ext_resource type="Script" uid="uid://c4huvcp56jmph" path="res://Screens/Game/game.gd" id="1_wxfbb"]
 
 [node name="Game" type="Node" unique_id=1248509455]
-script = ExtResource("1_7ipda")
+script = ExtResource("1_wxfbb")
 
 [node name="Timer" type="Timer" parent="." unique_id=768445134]
 
