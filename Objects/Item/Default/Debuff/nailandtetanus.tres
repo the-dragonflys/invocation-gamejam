@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_dfw4l"]
 [ext_resource type="Texture2D" uid="uid://d1cpclf66mxyf" path="res://Assets/Visual/Sprites/Items/Default/Nail and Tetanus (False Outline).png" id="2_cvtvg"]
-[ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_spb65"]
+[ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/item.gd" id="2_spb65"]
 
 [sub_resource type="Resource" id="Resource_cvtvg"]
 script = ExtResource("1_dfw4l")
