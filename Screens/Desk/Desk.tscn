@@ -3,7 +3,6 @@
 [ext_resource type="Texture2D" uid="uid://cjsrrlj2tbawf" path="res://Assets/Visual/Animations/Desk/Default/0_.png" id="1_k7bhy"]
 [ext_resource type="Script" uid="uid://dvyipgyjtgc36" path="res://Screens/Desk/Desk.gd" id="1_ql0fa"]
 [ext_resource type="Texture2D" uid="uid://skubybsiqvgh" path="res://Assets/Visual/Animations/Desk/Default/10_.png" id="2_bcxvh"]
-[ext_resource type="Script" uid="uid://d1egs8yhw0vcg" path="res://Screens/Desk/camera_2d.gd" id="2_n6b4a"]
 [ext_resource type="Script" uid="uid://bqtbt6is8hi7i" path="res://Screens/Desk/background.gd" id="2_vsru3"]
 [ext_resource type="Texture2D" uid="uid://bpd4ioe7i3hjj" path="res://Assets/Visual/Animations/Desk/Default/20_.png" id="3_unumf"]
 [ext_resource type="Texture2D" uid="uid://yr4euv5p3etu" path="res://Assets/Visual/Animations/Desk/Default/30_.png" id="4_ql0fa"]
@@ -15,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://67cghhehx2u4" path="res://Assets/Visual/Animations/Desk/Default/90_.png" id="10_l6woq"]
 [ext_resource type="Texture2D" uid="uid://qicf05a76us4" path="res://Assets/Visual/Animations/Desk/Default/100_.png" id="11_ve7fg"]
 [ext_resource type="PackedScene" uid="uid://bgp4af684snmh" path="res://Entities/GamePlayers/CosmicEntity/CosmicEntity.tscn" id="14_bcxvh"]
+[ext_resource type="PackedScene" uid="uid://c4xau58re234f" path="res://Screens/Desk/camera_2d.tscn" id="14_l6woq"]
 [ext_resource type="PackedScene" uid="uid://b8fg7xok3tyfi" path="res://Entities/Briefcase/Briefcase.tscn" id="15_unumf"]
 [ext_resource type="PackedScene" uid="uid://blhjfsvh483q1" path="res://Entities/ControllerBottons/ControllerButtons.tscn" id="17_pvmk7"]
 [ext_resource type="PackedScene" uid="uid://xyex2k8uu5mq" path="res://Entities/Arena/Arena.tscn" id="18_2euvh"]
@@ -85,17 +85,8 @@ animation = &"to_use"
 autoplay = "Default"
 script = ExtResource("2_vsru3")
 
-[node name="Camera2D" type="Camera2D" parent="Background" unique_id=1898599858]
-visible = false
+[node name="Camera2D" parent="Background" unique_id=696420383 instance=ExtResource("14_l6woq")]
 position = Vector2(-960, -1620)
-anchor_mode = 0
-limit_left = -640
-limit_top = 0
-limit_right = 2560
-limit_bottom = 3240
-limit_smoothed = true
-position_smoothing_enabled = true
-script = ExtResource("2_n6b4a")
 
 [node name="GamePlayers" type="Node2D" parent="." unique_id=2033191787]
 visible = false
@@ -119,10 +110,8 @@ offset_right = 1184.0
 offset_bottom = 2128.0
 
 [node name="Soundtrack" parent="." unique_id=1454158737 instance=ExtResource("21_35o4q")]
-visible = false
 
 [node name="DialogSoundEffect" parent="." unique_id=535573823 instance=ExtResource("22_l6woq")]
-visible = false
 
 [node name="Timer" type="Timer" parent="." unique_id=29948638]
 wait_time = 4.0

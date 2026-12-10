@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c4xau58re234f"]
+
+[ext_resource type="Script" uid="uid://d1egs8yhw0vcg" path="res://Screens/Desk/camera_2d.gd" id="1_27la5"]
+
+[node name="Camera2D" type="Camera2D" unique_id=696420383]
+visible = false
+anchor_mode = 0
+limit_left = -640
+limit_top = 0
+limit_right = 2560
+limit_bottom = 3240
+limit_smoothed = true
+position_smoothing_enabled = true
+script = ExtResource("1_27la5")
