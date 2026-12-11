@@ -2,8 +2,7 @@ class_name ItemPile
 extends Resource
 
 var complete_deck : Array[Item]
-var count : int = 0
-
+var iter_deck : int = 0
 var default_deck : ItemDeck = load("res://Objects/Decks/default.tres")
 var specific_deck : ItemDeck : set = set_specific
 
@@ -11,22 +10,33 @@ func create_instance() -> ItemPile:
 	var instance = self.duplicate()
 	return instance
 
-func receive_hand() -> Array[Item]:
-	count += 6
-	var ret : Array[Item] = []
-	for i in range(6):
-		ret.append(complete_deck.pop_back())
-	if count == 32:
-		create_pile()
-	return ret
-
 func create_pile() -> void:
-	for i in range(3):
-		for j in range(10):
-			var item : Item = default_deck.items[j]
+	for j in range(3):
+		for i in range(specific_deck.get_size()):
+			var item : Item = specific_deck.get_item(i)
 			complete_deck.append(item)
+	for j in range(3):
+		for i in range(default_deck.get_size()):
+			var item :  Item = default_deck.get_item(i)
+			complete_deck.append(item)
+	shuffle_deck()
+
+func shuffle_deck() -> void:
 	complete_deck.shuffle()
 
-func set_specific(id : ItemDeck):
+func set_specific(id : ItemDeck) -> void:
 	specific_deck = id
 	create_pile()
+
+func recieve_hand(hand_size : int) -> Array[Item]:
+	var ret : Array[Item] = []
+	for i in range(hand_size): 
+		ret.append(complete_deck[iter_deck])
+		iter_deck += 1
+	check_end_of_deck()
+	return ret
+
+func check_end_of_deck() -> void:
+	if iter_deck == 32:
+		shuffle_deck()
+		iter_deck = 0
