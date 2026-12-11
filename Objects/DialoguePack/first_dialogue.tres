@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DialoguePack" format=3 uid="uid://dnded55qp0vhc"]
+
+[ext_resource type="Script" uid="uid://borb7clkpgl1n" path="res://Resources/DialoguePack/dialogueline.gd" id="1_23yg3"]
+[ext_resource type="Resource" uid="uid://c1hhv1brxqsfp" path="res://Objects/DialoguePack/Line/01.tres" id="2_li584"]
+[ext_resource type="Script" uid="uid://dc2f2d08s2g2j" path="res://Resources/DialoguePack/dialoguepack.gd" id="2_p7ejd"]
+[ext_resource type="Resource" uid="uid://c2bba81l2my4r" path="res://Objects/DialoguePack/Line/02_fighterone.tres" id="3_soh6w"]
+[ext_resource type="Resource" uid="uid://k64sphu21a4w" path="res://Objects/DialoguePack/Line/03.tres" id="4_j28e4"]
+[ext_resource type="Resource" uid="uid://c844mtv2n82vr" path="res://Objects/DialoguePack/Line/04.tres" id="5_k78tm"]
+[ext_resource type="Resource" uid="uid://c710uiif70bmm" path="res://Objects/DialoguePack/Line/05.tres" id="6_l684f"]
+[ext_resource type="Resource" uid="uid://c7rcvlded2b74" path="res://Objects/DialoguePack/Line/06.tres" id="7_s0kpv"]
+
+[resource]
+script = ExtResource("2_p7ejd")
+lines = Array[ExtResource("1_23yg3")]([ExtResource("2_li584"), ExtResource("3_soh6w"), ExtResource("4_j28e4"), ExtResource("5_k78tm"), ExtResource("6_l684f"), ExtResource("7_s0kpv")])
+metadata/_custom_type_script = "uid://dc2f2d08s2g2j"

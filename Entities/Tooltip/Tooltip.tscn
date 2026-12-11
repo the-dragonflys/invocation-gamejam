@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dwnk1f5iv8uom"]
+
+[ext_resource type="Script" uid="uid://ci5dji4862f83" path="res://Entities/Tooltip/tooltip.gd" id="1_rcm43"]
+
+[node name="Tooltip" type="Control" unique_id=746210276]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rcm43")

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="DialogueLine" format=3 uid="uid://c710uiif70bmm"]
+
+[ext_resource type="Script" uid="uid://borb7clkpgl1n" path="res://Resources/DialoguePack/dialogueline.gd" id="1_mlcfx"]
+
+[resource]
+script = ExtResource("1_mlcfx")
+text = "OBTAIN YOUR FREEDOM"
+metadata/_custom_type_script = "uid://borb7clkpgl1n"

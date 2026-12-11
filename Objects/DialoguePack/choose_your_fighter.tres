@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DialoguePack" format=3 uid="uid://dfj18vftkcfwi"]
+
+[ext_resource type="Script" uid="uid://borb7clkpgl1n" path="res://Resources/DialoguePack/dialogueline.gd" id="1_pct55"]
+[ext_resource type="Resource" uid="uid://c2bba81l2my4r" path="res://Objects/DialoguePack/Line/02_fighterone.tres" id="2_2wn18"]
+[ext_resource type="Script" uid="uid://dc2f2d08s2g2j" path="res://Resources/DialoguePack/dialoguepack.gd" id="2_4g2i5"]
+
+[resource]
+script = ExtResource("2_4g2i5")
+lines = Array[ExtResource("1_pct55")]([ExtResource("2_2wn18")])
+metadata/_custom_type_script = "uid://dc2f2d08s2g2j"

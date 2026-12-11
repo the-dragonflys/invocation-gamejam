@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bral1bhwvnljy"]
 
-[ext_resource type="Script" uid="uid://cf134ximkhkbx" path="res://Screens/TestingScene/testing_scene.gd" id="1_myrcx"]
-[ext_resource type="PackedScene" uid="uid://74kutrh12t3i" path="res://Entities/Item/item_ui.tscn" id="2_1513u"]
+[ext_resource type="Script" uid="uid://cf134ximkhkbx" path="res://Screens/testingScene/testing_scene.gd" id="1_myrcx"]
+[ext_resource type="PackedScene" uid="uid://74kutrh12t3i" path="res://Entities/ItemUI/item_ui.tscn" id="2_1513u"]
 [ext_resource type="Resource" uid="uid://bwclodoov1yv8" path="res://Objects/Item/Default/Attack/rustedscalpel.tres" id="3_oj0ep"]
 
 [node name="TestingScene" type="Node2D" unique_id=389920248]
