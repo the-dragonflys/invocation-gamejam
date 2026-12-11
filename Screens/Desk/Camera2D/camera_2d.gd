@@ -1,48 +1,60 @@
 extends Camera2D
 
-enum sides{
-	central = 0,
-	left,
-	right
+enum Direction{
+	CENTER = 0,
+	DOWN,
+	LEFT,
+	RIGHT,
 }
 
-var enemy_on_screen : bool
-var looking : sides
-var can_move_camera : bool = false
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	enemy_on_screen = true
-	looking = sides.central
-	GlobalSignals.game_started.connect(can_move)
+var can_move_camera : bool = false
+var looking : Direction = Direction.CENTER
+
 
 func can_move() -> void:
 	can_move_camera = true
 
+
+func lock_camera() -> void:
+	can_move_camera = false
+
+
 # Called when an Input is detected
 func _input(event: InputEvent) -> void:
 	if can_move_camera:
-		if enemy_on_screen:
-			match looking:
-				sides.central:
-					if event.is_action_pressed("ui_down"):
-						enemy_on_screen = false
-						position.y += 2160
-					if event.is_action_pressed("ui_left"):
-						position.x -= 640
-						looking = sides.left
-					if event.is_action_pressed("ui_right"):
-						position.x += 640
-						looking = sides.right
-				sides.left:
-					if event.is_action_pressed("ui_right"):
-						position.x += 640
-						looking = sides.central
-				sides.right:
-					if event.is_action_pressed("ui_left"):
-						position.x -= 640
-						looking = sides.central
-		else:
-			if event.is_action_pressed("ui_up"):
-				position.y -= 2160
-				enemy_on_screen = true
+		match looking:
+			Direction.CENTER:
+				if event.is_action_pressed("ui_down"):
+					move(Direction.DOWN)
+					looking = Direction.DOWN
+				if event.is_action_pressed("ui_left"):
+					move(Direction.LEFT)
+					looking = Direction.LEFT
+				if event.is_action_pressed("ui_right"):
+					move(Direction.RIGHT)
+					looking = Direction.RIGHT
+			Direction.LEFT:
+				if event.is_action_pressed("ui_right"):
+					move(Direction.RIGHT)
+					looking = Direction.CENTER
+			Direction.RIGHT:
+				if event.is_action_pressed("ui_left"):
+					move(Direction.LEFT)
+					looking = Direction.CENTER
+			Direction.DOWN:
+				if event.is_action_pressed("ui_up"):
+					move(Direction.CENTER)
+					looking = Direction.CENTER
+
+
+func move(direction : Direction) -> void:
+	match direction:
+		Direction.CENTER:
+			position.y -= 2160
+		Direction.DOWN:
+			position.y += 2160
+		Direction.LEFT:
+			position.x -= 640
+		Direction.RIGHT:
+			position.x += 640

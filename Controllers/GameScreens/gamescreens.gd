@@ -36,12 +36,17 @@ func first_dialog() -> void:
 	remove_child(dialogueview)
 	game_start.emit()
 	#await gamemanager.game_ready
-	GlobalGameEvents.game_start.emit()
 	desk.start_game()
 
 
-func fighter_died() -> void: #to show the dialog
-	pass
+func ally_fighter_died() -> void: #to show the dialog
+	add_child(dialogueview)
+	var dialog : DialoguePack = load("res://Objects/DialoguePack/choose_your_fighter.tres")
+	dialogueview.set_dialog(dialog)
+
+
+func ally_fighter_choosen() -> void:
+	remove_child(dialogueview)
 
 
 func play_credits() -> void:

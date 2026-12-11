@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dobuewv7nyada"]
 
 [ext_resource type="Texture2D" uid="uid://cjsrrlj2tbawf" path="res://Assets/Visual/Animations/Desk/Default/0_.png" id="1_k7bhy"]
-[ext_resource type="Script" uid="uid://cx4giyi3h86x3" path="res://Screens/desk.gd" id="1_l6woq"]
+[ext_resource type="Script" uid="uid://cx4giyi3h86x3" path="res://Screens/Desk/desk.gd" id="1_l6woq"]
 [ext_resource type="Texture2D" uid="uid://skubybsiqvgh" path="res://Assets/Visual/Animations/Desk/Default/10_.png" id="2_bcxvh"]
 [ext_resource type="Texture2D" uid="uid://bpd4ioe7i3hjj" path="res://Assets/Visual/Animations/Desk/Default/20_.png" id="3_unumf"]
 [ext_resource type="Texture2D" uid="uid://yr4euv5p3etu" path="res://Assets/Visual/Animations/Desk/Default/30_.png" id="4_ql0fa"]
@@ -16,7 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://c4xau58re234f" path="res://Screens/Desk/Camera2D/camera_2d.tscn" id="14_l6woq"]
 [ext_resource type="PackedScene" uid="uid://b8fg7xok3tyfi" path="res://Entities/Briefcase/Briefcase.tscn" id="15_unumf"]
 [ext_resource type="PackedScene" uid="uid://blhjfsvh483q1" path="res://Entities/ControllerBottons/ControllerButtons.tscn" id="17_pvmk7"]
-[ext_resource type="PackedScene" uid="uid://xyex2k8uu5mq" path="res://Entities/Arena/Arena.tscn" id="18_2euvh"]
+[ext_resource type="PackedScene" uid="uid://xyex2k8uu5mq" path="res://Entities/Arena/ArenaView.tscn" id="18_2euvh"]
 [ext_resource type="AudioStream" uid="uid://bk64gnynqxgfe" path="res://Assets/Audio/Soundtrack/leberch-airium-tense-610770.mp3" id="19_fx147"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
