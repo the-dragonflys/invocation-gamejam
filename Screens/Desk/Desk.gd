@@ -11,3 +11,6 @@ func _ready() -> void:
 
 func start_game() -> void:
 	soundtrack.play()
+	$Soundtrack.play()
+	$GamePlayers.visible = true
+	$Arena.visible = true

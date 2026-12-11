@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://74kutrh12t3i"]
 
-[ext_resource type="Script" uid="uid://iuts2bkkvl86" path="res://Entities/Item/item_ui.gd" id="1_mra2m"]
-[ext_resource type="StyleBox" uid="uid://dhyocva24lrkt" path="res://Entities/Item/item_ui_base.tres" id="2_mmnnq"]
+[ext_resource type="Script" uid="uid://iuts2bkkvl86" path="res://Entities/ItemUI/item_ui.gd" id="1_mra2m"]
+[ext_resource type="StyleBox" uid="uid://dhyocva24lrkt" path="res://Entities/ItemUI/item_ui_base.tres" id="2_mmnnq"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_bpqfu"]
 

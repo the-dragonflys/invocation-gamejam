@@ -1,9 +1,9 @@
 class_name ItemUI
 extends Control
 
-const BASE_STYLEBOX := preload("res://Entities/Item/item_ui_base.tres")
-const HOVER_STYLEBOX := preload("res://Entities/Item/item_ui_detailed.tres")
-const SELECTED_STYLEBOX := preload("res://Entities/Item/item_ui_selected.tres")
+const BASE_STYLEBOX = preload("res://Entities/ItemUI/item_ui_base.tres")
+const HOVER_STYLEBOX = preload("res://Entities/ItemUI/item_ui_detailed.tres")
+const SELECTED_STYLEBOX = preload("res://Entities/ItemUI/item_ui_selected.tres")
 
 enum ItemStates{
 	IDLE = 0,

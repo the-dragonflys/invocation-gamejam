@@ -6,11 +6,13 @@ signal game_start
 @onready var cutscene : CutscenePlayer = preload("res://Screens/CutscenePlayer/CutscenePlayer.tscn").instantiate()
 @onready var desk : Desk = preload("res://Screens/Desk/Desk.tscn").instantiate()
 @onready var dialogueview : DialogueView = preload("res://Entities/DialogueView/DialogueView.tscn").instantiate()
-var gamemanager : GameManager = preload("res://Controllers/GameManager/GameManager.tscn").instantiate()
+@onready var gamemanager : GameManager = preload("res://Controllers/GameManager/GameManager.tscn").instantiate()
 var curr_screen : Node2D
 
 
 func  _ready() -> void:
+	gamemanager.game_ended.connect(play_credits)
+	
 	curr_screen = cutscene
 	add_child(curr_screen)
 	cutscene.starting_cutscene()
@@ -33,7 +35,8 @@ func first_dialog() -> void:
 	await dialogueview.dialogue_ended
 	remove_child(dialogueview)
 	game_start.emit()
-	#create an await that will wait the round preparation
+	#await gamemanager.game_ready
+	GlobalGameEvents.game_start.emit()
 	desk.start_game()
 
 
