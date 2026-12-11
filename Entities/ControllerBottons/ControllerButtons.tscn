@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bh1hatmsxuhnl" path="res://Entities/ControllerBottons/ControllerButtons.gd" id="1_jy06l"]
 [ext_resource type="Texture2D" uid="uid://c3axtd8ray7f3" path="res://Assets/Visual/Animations/ControllerButtons/Idle/Nd Pressionado.png" id="2_tb76x"]
 [ext_resource type="Texture2D" uid="uid://e4cc611aolmk" path="res://Assets/Visual/Animations/ControllerButtons/Idle/Lixo.png" id="3_mmbvf"]
+[ext_resource type="Texture2D" uid="uid://b4saiu71518d" path="res://Assets/Visual/Animations/ControllerButtons/Idle/Confirmação desligado.png" id="3_v6imn"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
 animations = [{
@@ -12,6 +13,14 @@ animations = [{
 }],
 "loop": 1,
 "name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_v6imn")
+}],
+"loop": 1,
+"name": &"cant_click",
 "speed": 5.0
 }]
 
@@ -33,8 +42,8 @@ script = ExtResource("1_jy06l")
 [node name="Buttons" type="AnimatedSprite2D" parent="." unique_id=1708127491]
 position = Vector2(61, 0)
 sprite_frames = SubResource("SpriteFrames_g4v7s")
-animation = &"Idle"
-autoplay = "Idle"
+animation = &"cant_click"
+autoplay = "cant_click"
 centered = false
 offset = Vector2(0, 560)
 

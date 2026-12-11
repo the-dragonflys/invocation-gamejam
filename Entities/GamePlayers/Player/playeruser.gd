@@ -1,4 +1,4 @@
-class_name Player
+class_name PlayerUser
 extends PlayerDef
 
 var active_fighters : Dictionary[int, bool] = {0 : true, 1 : true, 
