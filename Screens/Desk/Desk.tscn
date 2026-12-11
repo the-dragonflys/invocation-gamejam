@@ -12,12 +12,11 @@
 [ext_resource type="Texture2D" uid="uid://bn4gf5grhcjkr" path="res://Assets/Visual/Animations/Desk/Default/80_.png" id="9_35o4q"]
 [ext_resource type="Texture2D" uid="uid://67cghhehx2u4" path="res://Assets/Visual/Animations/Desk/Default/90_.png" id="10_l6woq"]
 [ext_resource type="Texture2D" uid="uid://qicf05a76us4" path="res://Assets/Visual/Animations/Desk/Default/100_.png" id="11_ve7fg"]
-[ext_resource type="PackedScene" uid="uid://bgp4af684snmh" path="res://Entities/GamePlayers/CosmicEntity/CosmicEntity.tscn" id="14_bcxvh"]
+[ext_resource type="PackedScene" uid="uid://bgp4af684snmh" path="res://Entities/GamePlayers/CosmicEntity/View/CosmicEntityView.tscn" id="14_bcxvh"]
 [ext_resource type="PackedScene" uid="uid://c4xau58re234f" path="res://Screens/Desk/Camera2D/camera_2d.tscn" id="14_l6woq"]
 [ext_resource type="PackedScene" uid="uid://b8fg7xok3tyfi" path="res://Entities/Briefcase/Briefcase.tscn" id="15_unumf"]
 [ext_resource type="PackedScene" uid="uid://blhjfsvh483q1" path="res://Entities/ControllerBottons/ControllerButtons.tscn" id="17_pvmk7"]
 [ext_resource type="PackedScene" uid="uid://xyex2k8uu5mq" path="res://Entities/Arena/Arena.tscn" id="18_2euvh"]
-[ext_resource type="PackedScene" uid="uid://dpaybwrl6v8p8" path="res://Entities/GamePlayers/Player/Player.tscn" id="18_l6woq"]
 [ext_resource type="AudioStream" uid="uid://bk64gnynqxgfe" path="res://Assets/Audio/Soundtrack/leberch-airium-tense-610770.mp3" id="19_fx147"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
@@ -83,14 +82,9 @@ autoplay = "Default"
 
 [node name="Camera2D" parent="." unique_id=696420383 instance=ExtResource("14_l6woq")]
 
-[node name="GamePlayers" type="Node2D" parent="." unique_id=2033191787]
+[node name="CosmicEntityView" parent="." unique_id=589619565 instance=ExtResource("14_bcxvh")]
 visible = false
-
-[node name="CosmicEntity" parent="GamePlayers" unique_id=546302893 instance=ExtResource("14_bcxvh")]
-position = Vector2(192, 192)
-scale = Vector2(0.8, 0.8)
-
-[node name="Player" parent="GamePlayers" unique_id=1443839445 instance=ExtResource("18_l6woq")]
+position = Vector2(6, 141)
 
 [node name="Arena" parent="." unique_id=693090021 instance=ExtResource("18_2euvh")]
 visible = false

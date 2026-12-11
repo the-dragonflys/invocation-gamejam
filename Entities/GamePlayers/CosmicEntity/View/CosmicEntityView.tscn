@@ -1,0 +1,764 @@
+[gd_scene format=3 uid="uid://bgp4af684snmh"]
+
+[ext_resource type="Script" uid="uid://c5as7ah0thhum" path="res://Entities/GamePlayers/CosmicEntity/View/cosmicentityview.gd" id="1_ucc8p"]
+[ext_resource type="Texture2D" uid="uid://blxfjlejjpm21" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0000.png" id="2_qh4lr"]
+[ext_resource type="Texture2D" uid="uid://b18ydqg2b8qa5" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0001.png" id="3_4qqj7"]
+[ext_resource type="Texture2D" uid="uid://dp7g3tw22s5yk" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0002.png" id="4_xkync"]
+[ext_resource type="Texture2D" uid="uid://deu0vcwxidmj" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0003.png" id="5_qdo7n"]
+[ext_resource type="Texture2D" uid="uid://uy6cd0irml8r" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0004.png" id="6_70aq0"]
+[ext_resource type="Texture2D" uid="uid://cuk7hora5l217" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0005.png" id="7_idsac"]
+[ext_resource type="Texture2D" uid="uid://dpc285lectdat" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0006.png" id="8_6sfby"]
+[ext_resource type="Texture2D" uid="uid://urwtst2w8tfh" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0007.png" id="9_4nfsv"]
+[ext_resource type="Texture2D" uid="uid://kyvbh1wk3en3" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0008.png" id="10_do3dw"]
+[ext_resource type="Texture2D" uid="uid://cjj7hktq1ry04" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0009.png" id="11_4qa0k"]
+[ext_resource type="Texture2D" uid="uid://ca8hdtj11xq5p" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0010.png" id="12_ov842"]
+[ext_resource type="Texture2D" uid="uid://bo8xbnc8s57gb" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0011.png" id="13_j20st"]
+[ext_resource type="Texture2D" uid="uid://c6jhaxoqkkf0k" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0012.png" id="14_ilkqx"]
+[ext_resource type="Texture2D" uid="uid://dvmasgxulv6qd" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0013.png" id="15_437wx"]
+[ext_resource type="Texture2D" uid="uid://xd6asryfqc44" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0014.png" id="16_0vr8d"]
+[ext_resource type="Texture2D" uid="uid://csxy2qkjka4pl" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0015.png" id="17_65fef"]
+[ext_resource type="Texture2D" uid="uid://cb4sr1a5mxohw" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0016.png" id="18_trjdt"]
+[ext_resource type="Texture2D" uid="uid://pk141g34iv63" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0017.png" id="19_rup3x"]
+[ext_resource type="Texture2D" uid="uid://cg3l5xubnpiak" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0018.png" id="20_jim0q"]
+[ext_resource type="Texture2D" uid="uid://bsk07gky4m33g" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0019.png" id="21_kc53v"]
+[ext_resource type="Texture2D" uid="uid://bk81pr22m6nva" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0020.png" id="22_5d6lp"]
+[ext_resource type="Texture2D" uid="uid://cjivnm8xivtyt" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0021.png" id="23_a5u1i"]
+[ext_resource type="Texture2D" uid="uid://dnpdujx80n6jl" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0022.png" id="24_s1f1y"]
+[ext_resource type="Texture2D" uid="uid://vgkbunp1fmpi" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0023.png" id="25_h4iiv"]
+[ext_resource type="Texture2D" uid="uid://vyyx4725nuyc" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0024.png" id="26_xaich"]
+[ext_resource type="Texture2D" uid="uid://cc6kl64gh17ib" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0025.png" id="27_etuts"]
+[ext_resource type="Texture2D" uid="uid://jx6y2rt4k7lh" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0026.png" id="28_s0l35"]
+[ext_resource type="Texture2D" uid="uid://co8hl6hk3qjan" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0027.png" id="29_2p7ry"]
+[ext_resource type="Texture2D" uid="uid://dhv11wsju0v64" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0028.png" id="30_36g01"]
+[ext_resource type="Texture2D" uid="uid://bktiqc56os7wq" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0029.png" id="31_2uijd"]
+[ext_resource type="Texture2D" uid="uid://bg5iw8oig5d2g" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0030.png" id="32_ymc4t"]
+[ext_resource type="Texture2D" uid="uid://ckck1qjstr4mb" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0031.png" id="33_8ly41"]
+[ext_resource type="Texture2D" uid="uid://bld6d0abg56if" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0032.png" id="34_4g5kb"]
+[ext_resource type="Texture2D" uid="uid://1tjogd6je16e" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0033.png" id="35_ted7o"]
+[ext_resource type="Texture2D" uid="uid://b54ptus83m8dv" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0034.png" id="36_srgkq"]
+[ext_resource type="Texture2D" uid="uid://bkyebjp6gfq4s" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0035.png" id="37_dcju5"]
+[ext_resource type="Texture2D" uid="uid://b8bad2dnq4xdr" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0036.png" id="38_0ppps"]
+[ext_resource type="Texture2D" uid="uid://rdkoi4k41kc6" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0037.png" id="39_imiyu"]
+[ext_resource type="Texture2D" uid="uid://b3jcu60xdrcdj" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0038.png" id="40_bwmh4"]
+[ext_resource type="Texture2D" uid="uid://d38vchflavlcn" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0039.png" id="41_knsw2"]
+[ext_resource type="Texture2D" uid="uid://coph50d2ystkv" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0040.png" id="42_j0pf8"]
+[ext_resource type="Texture2D" uid="uid://dyouhda3mwhts" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0041.png" id="43_81mr3"]
+[ext_resource type="Texture2D" uid="uid://dgrb7x0s8lsc0" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0042.png" id="44_vjt6i"]
+[ext_resource type="Texture2D" uid="uid://dgw6i6y1c5vf1" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0043.png" id="45_383rd"]
+[ext_resource type="Texture2D" uid="uid://hpg1nx0sxflq" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0044.png" id="46_pwm8m"]
+[ext_resource type="Texture2D" uid="uid://lmmamxproxoj" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0045.png" id="47_3uq7e"]
+[ext_resource type="Texture2D" uid="uid://7o5cjylmswe6" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0046.png" id="48_a3rm3"]
+[ext_resource type="Texture2D" uid="uid://dnuqgho11b6lm" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0047.png" id="49_2ca88"]
+[ext_resource type="Texture2D" uid="uid://ddetlr14qik6u" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0048.png" id="50_7t4me"]
+[ext_resource type="Texture2D" uid="uid://3n8kidaj7lht" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0049.png" id="51_8fsoy"]
+[ext_resource type="Texture2D" uid="uid://bia76p3urhp5k" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0050.png" id="52_xpr22"]
+[ext_resource type="Texture2D" uid="uid://g1r06wya4rj4" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0051.png" id="53_o4xjw"]
+[ext_resource type="Texture2D" uid="uid://cuy25qegbcfgs" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0052.png" id="54_jjqbn"]
+[ext_resource type="Texture2D" uid="uid://cf0f8kpqp8reg" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0053.png" id="55_c31tb"]
+[ext_resource type="Texture2D" uid="uid://bb4gh12r7angp" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0054.png" id="56_ywtje"]
+[ext_resource type="Texture2D" uid="uid://mwreokrgeo5v" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0055.png" id="57_rtw1j"]
+[ext_resource type="Texture2D" uid="uid://w2db4us3sver" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0056.png" id="58_xaaqu"]
+[ext_resource type="Texture2D" uid="uid://dcpewklnl1hu4" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0057.png" id="59_35p7r"]
+[ext_resource type="Texture2D" uid="uid://bnidk75fknoo1" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0058.png" id="60_llud1"]
+[ext_resource type="Texture2D" uid="uid://2xp0juda0bsk" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0059.png" id="61_yh8nn"]
+[ext_resource type="Texture2D" uid="uid://ejb6naayusdg" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0060.png" id="62_q5nyw"]
+[ext_resource type="Texture2D" uid="uid://d4m1sgqic6sd4" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0061.png" id="63_xc8k4"]
+[ext_resource type="Texture2D" uid="uid://lejkxne2y2l6" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0062.png" id="64_xqk8p"]
+[ext_resource type="Texture2D" uid="uid://cgk565het2e4n" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0063.png" id="65_yvsb5"]
+[ext_resource type="Texture2D" uid="uid://c8ahdoq564dis" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0064.png" id="66_v4my6"]
+[ext_resource type="Texture2D" uid="uid://cd2ekecsnsqcl" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0065.png" id="67_nw81b"]
+[ext_resource type="Texture2D" uid="uid://cixwvq5uuc3di" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0066.png" id="68_q85qn"]
+[ext_resource type="Texture2D" uid="uid://dwajhwwfs7tg4" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0067.png" id="69_ky8pq"]
+[ext_resource type="Texture2D" uid="uid://clcod6mh5xkbu" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0068.png" id="70_yyhib"]
+[ext_resource type="Texture2D" uid="uid://cx41exeye8353" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0069.png" id="71_il86i"]
+[ext_resource type="Texture2D" uid="uid://w6f3txnjtuac" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0070.png" id="72_1f6ix"]
+[ext_resource type="Texture2D" uid="uid://c2d0d6l1p1uoi" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0071.png" id="73_lbtxh"]
+[ext_resource type="Texture2D" uid="uid://bxmjfmoabei71" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0072.png" id="74_extyg"]
+[ext_resource type="Texture2D" uid="uid://cfh8hhsasksvv" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0073.png" id="75_8kb1e"]
+[ext_resource type="Texture2D" uid="uid://d07lf4stxkytj" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0074.png" id="76_787t1"]
+[ext_resource type="Texture2D" uid="uid://q68txuqg6ctl" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0075.png" id="77_aiuic"]
+[ext_resource type="Texture2D" uid="uid://bnewuikyjgpsf" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0076.png" id="78_8fdar"]
+[ext_resource type="Texture2D" uid="uid://datvcbd46ob26" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0077.png" id="79_fg5hv"]
+[ext_resource type="Texture2D" uid="uid://dj5br8dlw7n1i" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0078.png" id="80_452f3"]
+[ext_resource type="Texture2D" uid="uid://b30f3pne3jlq" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0079.png" id="81_qi3cx"]
+[ext_resource type="Texture2D" uid="uid://dq6bmkir22036" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0080.png" id="82_twcjl"]
+[ext_resource type="Texture2D" uid="uid://e5x0fh15868l" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0081.png" id="83_xkple"]
+[ext_resource type="Texture2D" uid="uid://cyn5cqds3txia" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0082.png" id="84_wt4u1"]
+[ext_resource type="Texture2D" uid="uid://exrphssf4twi" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0083.png" id="85_oscof"]
+[ext_resource type="Texture2D" uid="uid://djh6rklyxhhjw" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0084.png" id="86_cv1m6"]
+[ext_resource type="Texture2D" uid="uid://dh8mc0f76da3s" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0085.png" id="87_abwrn"]
+[ext_resource type="Texture2D" uid="uid://cavvxwd6uruf" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0086.png" id="88_g8sts"]
+[ext_resource type="Texture2D" uid="uid://br1sjvepsvkur" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0087.png" id="89_liyh3"]
+[ext_resource type="Texture2D" uid="uid://tuljhkmsstkf" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0088.png" id="90_3mums"]
+[ext_resource type="Texture2D" uid="uid://cn4tn3yxlkvby" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0089.png" id="91_aru51"]
+[ext_resource type="Texture2D" uid="uid://0q8btw2rqtkv" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0090.png" id="92_4x0b5"]
+[ext_resource type="Texture2D" uid="uid://dnce5cxrp84gi" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0091.png" id="93_idycp"]
+[ext_resource type="Texture2D" uid="uid://dkd10tp6sww7c" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0092.png" id="94_ptqr0"]
+[ext_resource type="Texture2D" uid="uid://biiakwo3k4e3x" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0093.png" id="95_3nmhh"]
+[ext_resource type="Texture2D" uid="uid://dt6xxkrl1axs0" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0094.png" id="96_t8xh8"]
+[ext_resource type="Texture2D" uid="uid://2gxnxromhi3q" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0095.png" id="97_jahmh"]
+[ext_resource type="Texture2D" uid="uid://0v28knxlm5se" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0096.png" id="98_mot8w"]
+[ext_resource type="Texture2D" uid="uid://l5tlje8yb76f" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0097.png" id="99_xn2gj"]
+[ext_resource type="Texture2D" uid="uid://byndo61y34fih" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0098.png" id="100_5rnqb"]
+[ext_resource type="Texture2D" uid="uid://d1aql2n10xteu" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0099.png" id="101_jd6og"]
+[ext_resource type="Texture2D" uid="uid://c58mr8xk8ir1r" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0100.png" id="102_a0r63"]
+[ext_resource type="Texture2D" uid="uid://cqol66m7tepn3" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0101.png" id="103_4f4k4"]
+[ext_resource type="Texture2D" uid="uid://besroroibt5sk" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0102.png" id="104_heorj"]
+[ext_resource type="Texture2D" uid="uid://bdfwnvjrbbyc0" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0103.png" id="105_ilpyc"]
+[ext_resource type="Texture2D" uid="uid://cbxm3r75ro3db" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0104.png" id="106_lh6id"]
+[ext_resource type="Texture2D" uid="uid://dfulv7lhjpat8" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0105.png" id="107_6c42u"]
+[ext_resource type="Texture2D" uid="uid://cqjbtq8dx24kx" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0106.png" id="108_exfl1"]
+[ext_resource type="Texture2D" uid="uid://bbgbd1p0p2xjo" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0107.png" id="109_w0er5"]
+[ext_resource type="Texture2D" uid="uid://chew2s48rm27x" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0108.png" id="110_37jqd"]
+[ext_resource type="Texture2D" uid="uid://xjdnrcv28jkv" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0109.png" id="111_owf84"]
+[ext_resource type="Texture2D" uid="uid://1in8jc3xqfn0" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0110.png" id="112_nv51g"]
+[ext_resource type="Texture2D" uid="uid://nlicdccisijw" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0111.png" id="113_d3n37"]
+[ext_resource type="Texture2D" uid="uid://b64prqwjqhjth" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0112.png" id="114_tgk7n"]
+[ext_resource type="Texture2D" uid="uid://cogypbdwt7k7e" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0113.png" id="115_sjb5i"]
+[ext_resource type="Texture2D" uid="uid://ch8vc1sehx2ob" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0114.png" id="116_qevig"]
+[ext_resource type="Texture2D" uid="uid://cowiytyp0fnie" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0115.png" id="117_1ajud"]
+[ext_resource type="Texture2D" uid="uid://c5d0iwlpnji0t" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0116.png" id="118_qglbk"]
+[ext_resource type="Texture2D" uid="uid://cc17h831a56qe" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0117.png" id="119_4quer"]
+[ext_resource type="Texture2D" uid="uid://evquj5uibaoo" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0118.png" id="120_u46ys"]
+[ext_resource type="Texture2D" uid="uid://da08mlbk6e8og" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0119.png" id="121_gc886"]
+[ext_resource type="Texture2D" uid="uid://v8fonvkmujlp" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0120.png" id="122_nuef7"]
+[ext_resource type="Texture2D" uid="uid://cuwd2si8xaigj" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0121.png" id="123_nbwbg"]
+[ext_resource type="Texture2D" uid="uid://b8twl7dxgvd27" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0122.png" id="124_ir48y"]
+[ext_resource type="Texture2D" uid="uid://dgl6hnamf84vs" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0123.png" id="125_tyw6l"]
+[ext_resource type="Texture2D" uid="uid://blbyswpki3n66" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0124.png" id="126_w6kfh"]
+[ext_resource type="Texture2D" uid="uid://e5dppfyrjl5e" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0125.png" id="127_r1nbd"]
+[ext_resource type="Texture2D" uid="uid://bcs3ya5p7r87m" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0126.png" id="128_t21bb"]
+[ext_resource type="Texture2D" uid="uid://pxbvk3015htr" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0127.png" id="129_jv07w"]
+[ext_resource type="Texture2D" uid="uid://bh1ggar8lwhqa" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0128.png" id="130_alnre"]
+[ext_resource type="Texture2D" uid="uid://daymbp4y7jmv8" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0129.png" id="131_lk8gy"]
+[ext_resource type="Texture2D" uid="uid://cyjuqvkwdnqy7" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0130.png" id="132_k5rwy"]
+[ext_resource type="Texture2D" uid="uid://5v67ssuq54dv" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0131.png" id="133_c3wpg"]
+[ext_resource type="Texture2D" uid="uid://cqodrtuwtl7fx" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0132.png" id="134_qkq3w"]
+[ext_resource type="Texture2D" uid="uid://4ggo383ays1" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0133.png" id="135_51rg7"]
+[ext_resource type="Texture2D" uid="uid://c8yoe51p8u6bm" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0134.png" id="136_c6qma"]
+[ext_resource type="Texture2D" uid="uid://lti5obx3o886" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0135.png" id="137_i7rsa"]
+[ext_resource type="Texture2D" uid="uid://bh60pdq4rsh7a" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0136.png" id="138_pl87p"]
+[ext_resource type="Texture2D" uid="uid://s15fddm7tjhc" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0137.png" id="139_7ux4k"]
+[ext_resource type="Texture2D" uid="uid://g0lkdc4mk2jd" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0138.png" id="140_vyxd6"]
+[ext_resource type="Texture2D" uid="uid://khkrmvar4hgv" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0139.png" id="141_f6is4"]
+[ext_resource type="Texture2D" uid="uid://b8u0vx8dw4us1" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0140.png" id="142_p7d5u"]
+[ext_resource type="Texture2D" uid="uid://bclqc7ajhbjgs" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0141.png" id="143_5jco0"]
+[ext_resource type="Texture2D" uid="uid://n2ovl5h3hlx4" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0142.png" id="144_qyuc1"]
+[ext_resource type="Texture2D" uid="uid://dsng8yta4j5ls" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0143.png" id="145_e8fyp"]
+[ext_resource type="Texture2D" uid="uid://crfpr780vc1gv" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0144.png" id="146_ssaje"]
+[ext_resource type="Texture2D" uid="uid://cbcfe2v1myc25" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0145.png" id="147_l4bme"]
+[ext_resource type="Texture2D" uid="uid://dixkok07y2ews" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0146.png" id="148_psecs"]
+[ext_resource type="Texture2D" uid="uid://bf2xvaoihx2ec" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0147.png" id="149_4pord"]
+[ext_resource type="Texture2D" uid="uid://hbq85cgvhu6h" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0148.png" id="150_8xk1e"]
+[ext_resource type="Texture2D" uid="uid://iehg85we64oe" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0149.png" id="151_kn2i0"]
+[ext_resource type="Texture2D" uid="uid://c77s1qhbagrob" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0150.png" id="152_tovil"]
+[ext_resource type="Texture2D" uid="uid://05qmumf8dr1h" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0151.png" id="153_herbf"]
+[ext_resource type="Texture2D" uid="uid://bhrbxjfw7qhra" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0152.png" id="154_1hqf0"]
+[ext_resource type="Texture2D" uid="uid://bybdkredkdog5" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0153.png" id="155_4jg4h"]
+[ext_resource type="Texture2D" uid="uid://1cup5v5udu2q" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0154.png" id="156_i02us"]
+[ext_resource type="Texture2D" uid="uid://bgm3fbjh1cnfw" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0155.png" id="157_3noht"]
+[ext_resource type="Texture2D" uid="uid://2dpjmrfbi08x" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0156.png" id="158_opvxj"]
+[ext_resource type="Texture2D" uid="uid://cdp2m4c3ibpac" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0157.png" id="159_d1t6w"]
+[ext_resource type="Texture2D" uid="uid://b8roh33gg1uck" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0158.png" id="160_fcj33"]
+[ext_resource type="Texture2D" uid="uid://bgl7adlkj8ql4" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0159.png" id="161_qshyo"]
+[ext_resource type="Texture2D" uid="uid://2gaoo1ovaekx" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0160.png" id="162_idt4q"]
+[ext_resource type="Texture2D" uid="uid://6d5j051pb3rj" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0161.png" id="163_mrht5"]
+[ext_resource type="Texture2D" uid="uid://dv6ttep3j66o" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0162.png" id="164_f8a23"]
+[ext_resource type="Texture2D" uid="uid://dnrx32qnuiij1" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0163.png" id="165_jiy18"]
+[ext_resource type="Texture2D" uid="uid://hvpwi3lvojn0" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0164.png" id="166_shwk1"]
+[ext_resource type="Texture2D" uid="uid://doetpn1e1xmrr" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0165.png" id="167_xq7gb"]
+[ext_resource type="Texture2D" uid="uid://d2sa1waew2k7n" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0166.png" id="168_xk3aw"]
+[ext_resource type="Texture2D" uid="uid://ctpsunf82k15y" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0167.png" id="169_1kyob"]
+[ext_resource type="Texture2D" uid="uid://d064awvrb5yfn" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0168.png" id="170_qg4h7"]
+[ext_resource type="Texture2D" uid="uid://cc05njlf4o4s1" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0169.png" id="171_j7brl"]
+[ext_resource type="Texture2D" uid="uid://d28hkgmphnkdy" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0170.png" id="172_dp3v8"]
+[ext_resource type="Texture2D" uid="uid://buakpa2eyhrd5" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0171.png" id="173_wlw6b"]
+[ext_resource type="Texture2D" uid="uid://6gvcsgoq2myg" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0172.png" id="174_fxmhq"]
+[ext_resource type="Texture2D" uid="uid://cni0hrvcxkud8" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0173.png" id="175_eifg7"]
+[ext_resource type="Texture2D" uid="uid://csmxfjlxyktn1" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0174.png" id="176_g77ko"]
+[ext_resource type="Texture2D" uid="uid://cmeb6x56j5378" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0175.png" id="177_72u0x"]
+[ext_resource type="Texture2D" uid="uid://cofjg3t4k5sbp" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0176.png" id="178_2pt1v"]
+[ext_resource type="Texture2D" uid="uid://bkyvjx01yt7sp" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0177.png" id="179_t4nde"]
+[ext_resource type="Texture2D" uid="uid://d0m7e5o2ltxpv" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0178.png" id="180_e1um3"]
+[ext_resource type="Texture2D" uid="uid://bhp6i7pn3grqo" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0179.png" id="181_cr37h"]
+[ext_resource type="Texture2D" uid="uid://4drb2f6qg2fl" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0180.png" id="182_0nnyy"]
+[ext_resource type="Texture2D" uid="uid://b86tnfa3xoo4e" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0181.png" id="183_kv8nv"]
+[ext_resource type="Texture2D" uid="uid://opup2n6gecfm" path="res://Assets/Visual/Animations/CosmicEntity/Default/quadro0182.png" id="184_yio4l"]
+[ext_resource type="AudioStream" uid="uid://d2pevkeyfm5sk" path="res://Assets/Audio/CosmicEntitySound/876443__eardeer__raptureofthedeep.wav" id="185_7xho5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_qh4lr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_4qqj7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_xkync")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_qdo7n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_70aq0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_idsac")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_6sfby")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_4nfsv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_do3dw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_4qa0k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ov842")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_j20st")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ilkqx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_437wx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_0vr8d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_65fef")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_trjdt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_rup3x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_jim0q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_kc53v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_5d6lp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_a5u1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_s1f1y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_h4iiv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_xaich")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_etuts")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_s0l35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_2p7ry")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_36g01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_2uijd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_ymc4t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_8ly41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_4g5kb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_ted7o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_srgkq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_dcju5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_0ppps")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_imiyu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_bwmh4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_knsw2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_j0pf8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_81mr3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_vjt6i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_383rd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_pwm8m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_3uq7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_a3rm3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_2ca88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_7t4me")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_8fsoy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_xpr22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_o4xjw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_jjqbn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_c31tb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_ywtje")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_rtw1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_xaaqu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_35p7r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_llud1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_yh8nn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_q5nyw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_xc8k4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_xqk8p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_yvsb5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_v4my6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_nw81b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_q85qn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_ky8pq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_yyhib")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_il86i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_1f6ix")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_lbtxh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_extyg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_8kb1e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_787t1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_aiuic")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_8fdar")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_fg5hv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_452f3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_qi3cx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_twcjl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_xkple")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_wt4u1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_oscof")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_cv1m6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_abwrn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_g8sts")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_liyh3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90_3mums")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_aru51")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_4x0b5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_idycp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_ptqr0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_3nmhh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_t8xh8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_jahmh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_mot8w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_xn2gj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_5rnqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_jd6og")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102_a0r63")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_4f4k4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_heorj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_ilpyc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_lh6id")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_6c42u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_exfl1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_w0er5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110_37jqd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_owf84")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_nv51g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113_d3n37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_tgk7n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115_sjb5i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116_qevig")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117_1ajud")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118_qglbk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("119_4quer")
+}, {
+"duration": 1.0,
+"texture": ExtResource("120_u46ys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("121_gc886")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122_nuef7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_nbwbg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124_ir48y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("125_tyw6l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("126_w6kfh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127_r1nbd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128_t21bb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("129_jv07w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("130_alnre")
+}, {
+"duration": 1.0,
+"texture": ExtResource("131_lk8gy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("132_k5rwy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("133_c3wpg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("134_qkq3w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("135_51rg7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("136_c6qma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("137_i7rsa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("138_pl87p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("139_7ux4k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("140_vyxd6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("141_f6is4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("142_p7d5u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("143_5jco0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("144_qyuc1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("145_e8fyp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("146_ssaje")
+}, {
+"duration": 1.0,
+"texture": ExtResource("147_l4bme")
+}, {
+"duration": 1.0,
+"texture": ExtResource("148_psecs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("149_4pord")
+}, {
+"duration": 1.0,
+"texture": ExtResource("150_8xk1e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("151_kn2i0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("152_tovil")
+}, {
+"duration": 1.0,
+"texture": ExtResource("153_herbf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("154_1hqf0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("155_4jg4h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("156_i02us")
+}, {
+"duration": 1.0,
+"texture": ExtResource("157_3noht")
+}, {
+"duration": 1.0,
+"texture": ExtResource("158_opvxj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("159_d1t6w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("160_fcj33")
+}, {
+"duration": 1.0,
+"texture": ExtResource("161_qshyo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("162_idt4q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("163_mrht5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("164_f8a23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("165_jiy18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("166_shwk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("167_xq7gb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("168_xk3aw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("169_1kyob")
+}, {
+"duration": 1.0,
+"texture": ExtResource("170_qg4h7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("171_j7brl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("172_dp3v8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("173_wlw6b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("174_fxmhq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("175_eifg7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("176_g77ko")
+}, {
+"duration": 1.0,
+"texture": ExtResource("177_72u0x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("178_2pt1v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("179_t4nde")
+}, {
+"duration": 1.0,
+"texture": ExtResource("180_e1um3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("181_cr37h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("182_0nnyy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("183_kv8nv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("184_yio4l")
+}],
+"loop": 2,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="CosmicEntityView" type="Node2D" unique_id=546302893]
+script = ExtResource("1_ucc8p")
+
+[node name="left_eye" type="AnimatedSprite2D" parent="." unique_id=696995964]
+position = Vector2(640, 536)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+
+[node name="right_eye" type="AnimatedSprite2D" parent="." unique_id=315384010]
+position = Vector2(1112, 536)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+
+[node name="CosmicEntitySound" type="AudioStreamPlayer" parent="." unique_id=459033745]
+stream = ExtResource("185_7xho5")
+
+[node name="SoundTimer" type="Timer" parent="." unique_id=779919724]
+wait_time = 3.0
+
+[connection signal="finished" from="CosmicEntitySound" to="." method="_on_cosmic_entity_sound_finished"]
+[connection signal="timeout" from="SoundTimer" to="." method="_on_sound_timer_finished"]

@@ -4,6 +4,7 @@ class_name Desk
 signal starting_animation_ended
 
 @onready var soundtrack : AudioStreamPlayer = $Soundtrack
+@onready var cosmicentityview : CosmicEntityView = $CosmicEntityView
 
 func _ready() -> void:
 	await $Background.animation_finished
@@ -11,6 +12,6 @@ func _ready() -> void:
 
 func start_game() -> void:
 	soundtrack.play()
-	$Soundtrack.play()
-	$GamePlayers.visible = true
+	cosmicentityview.visible = true
+	cosmicentityview.start_animation()
 	$Arena.visible = true

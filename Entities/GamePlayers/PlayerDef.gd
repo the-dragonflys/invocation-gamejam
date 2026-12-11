@@ -1,4 +1,4 @@
-class_name PlayerDef extends Node2D
+class_name PlayerDef extends Node
 
 @export var team : Team
 const max_energy : int = 6
