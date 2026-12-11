@@ -1,9 +1,8 @@
 [gd_scene format=3 uid="uid://dobuewv7nyada"]
 
 [ext_resource type="Texture2D" uid="uid://cjsrrlj2tbawf" path="res://Assets/Visual/Animations/Desk/Default/0_.png" id="1_k7bhy"]
-[ext_resource type="Script" uid="uid://dvyipgyjtgc36" path="res://Screens/Desk/Desk.gd" id="1_ql0fa"]
+[ext_resource type="Script" uid="uid://cx4giyi3h86x3" path="res://Screens/Desk/desk.gd" id="1_l6woq"]
 [ext_resource type="Texture2D" uid="uid://skubybsiqvgh" path="res://Assets/Visual/Animations/Desk/Default/10_.png" id="2_bcxvh"]
-[ext_resource type="Script" uid="uid://bqtbt6is8hi7i" path="res://Screens/Desk/background.gd" id="2_vsru3"]
 [ext_resource type="Texture2D" uid="uid://bpd4ioe7i3hjj" path="res://Assets/Visual/Animations/Desk/Default/20_.png" id="3_unumf"]
 [ext_resource type="Texture2D" uid="uid://yr4euv5p3etu" path="res://Assets/Visual/Animations/Desk/Default/30_.png" id="4_ql0fa"]
 [ext_resource type="Texture2D" uid="uid://dyco5fryw7fs" path="res://Assets/Visual/Animations/Desk/Default/40_.png" id="5_pvmk7"]
@@ -14,14 +13,12 @@
 [ext_resource type="Texture2D" uid="uid://67cghhehx2u4" path="res://Assets/Visual/Animations/Desk/Default/90_.png" id="10_l6woq"]
 [ext_resource type="Texture2D" uid="uid://qicf05a76us4" path="res://Assets/Visual/Animations/Desk/Default/100_.png" id="11_ve7fg"]
 [ext_resource type="PackedScene" uid="uid://bgp4af684snmh" path="res://Entities/GamePlayers/CosmicEntity/CosmicEntity.tscn" id="14_bcxvh"]
-[ext_resource type="PackedScene" uid="uid://c4xau58re234f" path="res://Screens/Desk/camera_2d.tscn" id="14_l6woq"]
+[ext_resource type="PackedScene" uid="uid://c4xau58re234f" path="res://Screens/Desk/Camera2D/camera_2d.tscn" id="14_l6woq"]
 [ext_resource type="PackedScene" uid="uid://b8fg7xok3tyfi" path="res://Entities/Briefcase/Briefcase.tscn" id="15_unumf"]
 [ext_resource type="PackedScene" uid="uid://blhjfsvh483q1" path="res://Entities/ControllerBottons/ControllerButtons.tscn" id="17_pvmk7"]
 [ext_resource type="PackedScene" uid="uid://xyex2k8uu5mq" path="res://Entities/Arena/Arena.tscn" id="18_2euvh"]
 [ext_resource type="PackedScene" uid="uid://dpaybwrl6v8p8" path="res://Entities/GamePlayers/Player/Player.tscn" id="18_l6woq"]
-[ext_resource type="PackedScene" uid="uid://8mucvaugod58" path="res://Entities/DialogueEntity/dialogue.tscn" id="20_inlv8"]
-[ext_resource type="PackedScene" uid="uid://cpeqcv1oqmrpr" path="res://Global/soundtrack.tscn" id="21_35o4q"]
-[ext_resource type="PackedScene" uid="uid://bp6c7lnuyvuvg" path="res://Global/dialogsoundeffect.tscn" id="22_l6woq"]
+[ext_resource type="AudioStream" uid="uid://bk64gnynqxgfe" path="res://Assets/Audio/Soundtrack/leberch-airium-tense-610770.mp3" id="19_fx147"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
 animations = [{
@@ -76,17 +73,15 @@ animations = [{
 }]
 
 [node name="Desk" type="Node2D" unique_id=1257678287]
-script = ExtResource("1_ql0fa")
+script = ExtResource("1_l6woq")
 
 [node name="Background" type="AnimatedSprite2D" parent="." unique_id=518720088]
 position = Vector2(960, 1620)
 sprite_frames = SubResource("SpriteFrames_yf5fn")
 animation = &"to_use"
 autoplay = "Default"
-script = ExtResource("2_vsru3")
 
-[node name="Camera2D" parent="Background" unique_id=696420383 instance=ExtResource("14_l6woq")]
-position = Vector2(-960, -1620)
+[node name="Camera2D" parent="." unique_id=696420383 instance=ExtResource("14_l6woq")]
 
 [node name="GamePlayers" type="Node2D" parent="." unique_id=2033191787]
 visible = false
@@ -100,27 +95,20 @@ scale = Vector2(0.8, 0.8)
 [node name="Arena" parent="." unique_id=693090021 instance=ExtResource("18_2euvh")]
 visible = false
 
-[node name="Dialogue" parent="." unique_id=1325147308 instance=ExtResource("20_inlv8")]
-visible = false
-
 [node name="ControllerButtons" parent="." unique_id=1268034392 instance=ExtResource("17_pvmk7")]
 offset_left = 1184.0
 offset_top = 2128.0
 offset_right = 1184.0
 offset_bottom = 2128.0
 
-[node name="Soundtrack" parent="." unique_id=1454158737 instance=ExtResource("21_35o4q")]
-
-[node name="DialogSoundEffect" parent="." unique_id=535573823 instance=ExtResource("22_l6woq")]
-
-[node name="Timer" type="Timer" parent="." unique_id=29948638]
-wait_time = 4.0
-
 [node name="Briefcase" parent="." unique_id=907388579 instance=ExtResource("15_unumf")]
 offset_left = -201.0
 offset_top = 2128.0
 offset_right = -201.0
 offset_bottom = 2128.0
+
+[node name="Soundtrack" type="AudioStreamPlayer" parent="." unique_id=978955228]
+stream = ExtResource("19_fx147")
 
 [connection signal="animation_finished" from="Background" to="." method="_on_background_animation_finished"]
 [connection signal="action_confirmed" from="ControllerButtons" to="Briefcase" method="_on_controller_buttons_action_confirmed"]

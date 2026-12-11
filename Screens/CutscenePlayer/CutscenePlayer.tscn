@@ -15,4 +15,8 @@ anchor_mode = 0
 zoom = Vector2(2.25, 2.25)
 limit_enabled = false
 
+[node name="Timer" type="Timer" parent="." unique_id=1679809991]
+wait_time = 2.0
+one_shot = true
+
 [connection signal="finished" from="VideoStreamPlayer" to="." method="_on_video_stream_player_finished"]

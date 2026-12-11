@@ -1,9 +1,0 @@
-[gd_scene format=3 uid="uid://cpeqcv1oqmrpr"]
-
-[ext_resource type="AudioStream" uid="uid://bk64gnynqxgfe" path="res://Assets/Audio/Soundtrack/leberch-airium-tense-610770.mp3" id="1_ja0nq"]
-[ext_resource type="Script" uid="uid://bkyh1y4758upy" path="res://Global/soundtrack.gd" id="2_tij7k"]
-
-[node name="Soundtrack" type="AudioStreamPlayer" unique_id=1991168652]
-stream = ExtResource("1_ja0nq")
-parameters/looping = true
-script = ExtResource("2_tij7k")

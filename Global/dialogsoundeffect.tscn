@@ -1,8 +1,0 @@
-[gd_scene format=3 uid="uid://bp6c7lnuyvuvg"]
-
-[ext_resource type="AudioStream" uid="uid://dhebghsruh5f0" path="res://Assets/Audio/DialogSoundEffect/BAD OMEN.mp3" id="1_86m8x"]
-[ext_resource type="Script" uid="uid://dcaorxgmvdrs2" path="res://Global/dialogsoundeffect.gd" id="1_l1pxx"]
-
-[node name="DialogSoundEffect" type="AudioStreamPlayer" unique_id=663547403]
-stream = ExtResource("1_86m8x")
-script = ExtResource("1_l1pxx")
