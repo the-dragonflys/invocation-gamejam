@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="Item" format=3]
+
+[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
+[ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
+[ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/Effects.gd" id="3_eff"]
+
+[sub_resource type="Resource" id="Resource_eff_1"]
+script = ExtResource("3_eff")
+stat_afetado = 1
+valor = 12
+tempoEmRounds = 1
+metadata/_custom_type_script = "uid://wpmx7pt0htp"
+
+[sub_resource type="Resource" id="Resource_act_1"]
+script = ExtResource("1_act")
+alvo = 1
+ataque = -8
+log_text = "Encaixou um gancho ascendente devastador no queixo do oponente, causando 8 de dano."
+metadata/_custom_type_script = "uid://dg2vle05hfg0o"
+
+[sub_resource type="Resource" id="Resource_act_2"]
+script = ExtResource("1_act")
+tipo = 1
+log_text = "O golpe inflamou o ímpeto do lutador (+12 de força por 1 turno)."
+efeito = SubResource("Resource_eff_1")
+metadata/_custom_type_script = "uid://dg2vle05hfg0o"
+
+[resource]
+script = ExtResource("2_itm")
+item_name = "Gancho de Moral"
+description = "Gancho poderoso que causa mais dano quanto maior for o ímpeto do personagem."
+cost = 3
+actions = Array[ExtResource("1_act")]([SubResource("Resource_act_1"), SubResource("Resource_act_2")])
+metadata/_custom_type_script = "uid://io4h5owvawpb"

@@ -3,9 +3,20 @@
 [ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_o80yj"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_gn8nr"]
 [ext_resource type="Texture2D" uid="uid://c3vowlxivit3v" path="res://Assets/Visual/Sprites/Items/Default/Lead Plate (False Outline).png" id="2_vcpo5"]
+[ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/Effects.gd" id="2_w87tq"]
+
+[sub_resource type="Resource" id="Resource_bmrkl"]
+script = ExtResource("2_w87tq")
+stat_afetado = 2
+valor = 12
+tempoEmRounds = 1
+metadata/_custom_type_script = "uid://wpmx7pt0htp"
 
 [sub_resource type="Resource" id="Resource_vcpo5"]
 script = ExtResource("1_o80yj")
+tipo = 1
+log_text = "Encaixou a placa de chumbo contra o torso. O peso opressivo amortece o impacto dos golpes, aumentando a defesa em 12 por 1 turno."
+efeito = SubResource("Resource_bmrkl")
 metadata/_custom_type_script = "uid://dg2vle05hfg0o"
 
 [resource]

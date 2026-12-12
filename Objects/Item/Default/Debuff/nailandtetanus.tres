@@ -2,10 +2,22 @@
 
 [ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_dfw4l"]
 [ext_resource type="Texture2D" uid="uid://d1cpclf66mxyf" path="res://Assets/Visual/Sprites/Items/Default/Nail and Tetanus (False Outline).png" id="2_cvtvg"]
+[ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/Effects.gd" id="2_on2uj"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_spb65"]
+
+[sub_resource type="Resource" id="Resource_csidt"]
+script = ExtResource("2_on2uj")
+stat_afetado = 2
+valor = -20
+tempoEmRounds = 1
+metadata/_custom_type_script = "uid://wpmx7pt0htp"
 
 [sub_resource type="Resource" id="Resource_cvtvg"]
 script = ExtResource("1_dfw4l")
+tipo = 1
+alvo = 1
+log_text = "Espetou o prego enferrujado no oponente. A infeção do tétano espalhou-se de imediato, reduzindo a defesa em 20 durante 1 turno."
+efeito = SubResource("Resource_csidt")
 metadata/_custom_type_script = "uid://dg2vle05hfg0o"
 
 [resource]

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Item" format=3]
+
+[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
+[ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
+
+[sub_resource type="Resource" id="Resource_act_1"]
+script = ExtResource("1_act")
+alvo = 1
+ataque = -4
+log_text = "Disparou uma rajada rápida com a arma de choque, causando 4 de dano."
+metadata/_custom_type_script = "uid://dg2vle05hfg0o"
+
+[resource]
+script = ExtResource("2_itm")
+item_name = "Arma de Choque"
+description = "Uma arma de choque leve. Não atordoa."
+cost = 1
+actions = Array[ExtResource("1_act")]([SubResource("Resource_act_1")])
+metadata/_custom_type_script = "uid://io4h5owvawpb"
