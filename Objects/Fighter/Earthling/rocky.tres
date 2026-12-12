@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="Fighter" format=3 uid="uid://cpijc2cspw1ym"]
 
 [ext_resource type="Script" uid="uid://c8q8rfhqfqhsk" path="res://Resources/Fighter/fighter.gd" id="1_fyw7s"]
+[ext_resource type="Texture2D" uid="uid://dijfuietu5sp2" path="res://Assets/Visual/Sprites/Fighter/Earthling/Rock.png" id="1_icgp5"]
 [ext_resource type="Resource" uid="uid://cwuvhoc5dfcsd" path="res://Objects/Fighter/_FighterClass/DamageCarry.tres" id="1_vwldw"]
 [ext_resource type="Texture2D" uid="uid://rgipk0lew0c2" path="res://Assets/Visual/Sprites/FighterEyes/Rock/100_.png" id="2_icgp5"]
 [ext_resource type="Texture2D" uid="uid://dfhofyx3rivgj" path="res://Assets/Visual/Sprites/FighterEyes/Rock/75_.png" id="3_dcjj3"]
@@ -8,9 +9,6 @@
 [ext_resource type="Texture2D" uid="uid://brltm2uyqip4x" path="res://Assets/Visual/Sprites/FighterEyes/Rock/50_.png" id="4_oe00b"]
 [ext_resource type="Texture2D" uid="uid://bnn2mewr4x78x" path="res://Assets/Visual/Sprites/FighterEyes/Rock/25_.png" id="5_djepn"]
 [ext_resource type="Script" uid="uid://bu43gar5r8mtx" path="res://Resources/Fighter/fightereyes.gd" id="6_xn7jn"]
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_owgj0"]
-load_path = "res://.godot/imported/Rock.png-2ffb5a7ecf06d474930d7c410232fb36.ctex"
 
 [sub_resource type="Resource" id="Resource_jdykm"]
 script = ExtResource("6_xn7jn")
@@ -26,6 +24,6 @@ metadata/_custom_type_script = "uid://bfd41bo67ho61"
 script = ExtResource("1_fyw7s")
 nome = "Rock"
 stats = SubResource("Resource_vnstp")
-art = SubResource("CompressedTexture2D_owgj0")
+art = ExtResource("1_icgp5")
 eyes = SubResource("Resource_jdykm")
 metadata/_custom_type_script = "uid://c8q8rfhqfqhsk"

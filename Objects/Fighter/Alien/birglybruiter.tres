@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="Fighter" format=3 uid="uid://xrpwh6ql83gb"]
 
-[ext_resource type="Texture2D" uid="uid://ghy1deufocpu" path="res://Assets/Visual/Sprites/Fighter/Alien/Birgly Bruiter.png" id="1_h2736"]
+[ext_resource type="Texture2D" uid="uid://cvld5u1247a7w" path="res://Assets/Visual/Sprites/Fighter/Alien/Birgly Bruiter.png" id="1_h2736"]
 [ext_resource type="Script" uid="uid://c8q8rfhqfqhsk" path="res://Resources/Fighter/fighter.gd" id="1_iphq5"]
 [ext_resource type="Texture2D" uid="uid://bkdkl16mb1nkr" path="res://Assets/Visual/Sprites/FighterEyes/Birgly Bruiter/100_.png" id="2_5g67l"]
 [ext_resource type="Resource" uid="uid://bil12o5f7x6ug" path="res://Objects/Fighter/_FighterClass/Bruiser.tres" id="2_ivp7n"]

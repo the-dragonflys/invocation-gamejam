@@ -14,7 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://qicf05a76us4" path="res://Assets/Visual/Animations/Desk/Default/100_.png" id="11_ve7fg"]
 [ext_resource type="PackedScene" uid="uid://bgp4af684snmh" path="res://Entities/GamePlayers/CosmicEntity/View/CosmicEntityView.tscn" id="14_bcxvh"]
 [ext_resource type="PackedScene" uid="uid://c4xau58re234f" path="res://Screens/Desk/Camera2D/camera_2d.tscn" id="14_l6woq"]
-[ext_resource type="Texture2D" uid="uid://bxnn5uvhmdts3" path="res://Assets/Visual/Sprites/Monitor/Outro monitor.png" id="15_inlv8"]
+[ext_resource type="Texture2D" uid="uid://uwhsvle7h38g" path="res://Assets/Visual/Sprites/Monitor/Outro monitor.png" id="15_inlv8"]
 [ext_resource type="PackedScene" uid="uid://b8fg7xok3tyfi" path="res://Entities/Briefcase/Briefcase.tscn" id="15_unumf"]
 [ext_resource type="PackedScene" uid="uid://blhjfsvh483q1" path="res://Entities/ControllerBottons/ControllerButtons.tscn" id="17_pvmk7"]
 [ext_resource type="PackedScene" uid="uid://xyex2k8uu5mq" path="res://Entities/Arena/ArenaView.tscn" id="18_2euvh"]
@@ -89,6 +89,7 @@ visible = true
 stream = ExtResource("19_fx147")
 
 [node name="UI" type="Node2D" parent="." unique_id=258124577]
+visible = false
 
 [node name="Arena" parent="UI" unique_id=693090021 instance=ExtResource("18_2euvh")]
 offset_left = -22.0
