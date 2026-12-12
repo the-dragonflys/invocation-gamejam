@@ -3,7 +3,9 @@
 [ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/action.gd" id="1_dxx3o"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_5nxbe"]
 [ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/effects.gd" id="2_84t3o"]
-[ext_resource type="Texture2D" uid="uid://de6m87e0r6s6d" path="res://Assets/Visual/Sprites/Items/Default/Adrenaline Syringe (False Outline).png" id="2_r6bq5"]
+[ext_resource type="Texture2D" uid="uid://cjsawsoa18ffu" path="res://Assets/Visual/Sprites/Items/Default/Sem Outline/Adrenaline Syringe (False Outline).png" id="3_v2qih"]
+[ext_resource type="Texture2D" uid="uid://xxx4brm6pqns" path="res://Assets/Visual/Sprites/Items/Default/Outline Branco/Adrenaline Syringe Branco.png" id="4_subny"]
+[ext_resource type="Texture2D" uid="uid://ciq7mri8fdhr6" path="res://Assets/Visual/Sprites/Items/Default/Outline Vermelho/Adrenaline Syringe (True Outline).png" id="5_vjt8t"]
 
 [sub_resource type="Resource" id="Resource_byht6"]
 script = ExtResource("2_84t3o")
@@ -35,7 +37,7 @@ metadata/_custom_type_script = "uid://dg2vle05hfg0o"
 
 [resource]
 script = ExtResource("2_5nxbe")
-art = ExtResource("2_r6bq5")
+art = Array[Texture]([ExtResource("3_v2qih"), ExtResource("4_subny"), ExtResource("5_vjt8t")])
 item_name = "Seringa de Adrenalina"
 item_typ = 2
 description = "Seringa de vidro suja que garante ação dupla imediata, aumentando ataque e defesa por igual durante uma rodada."

@@ -13,7 +13,7 @@ enum Types { #Enum para os tipos de items
 
 #propriedades da classe Item
 @export_group("Visual")
-@export var art : Texture
+@export var art : Array[Texture]
 
 @export_group("Details")
 @export var item_name: String
