@@ -6,6 +6,9 @@
 
 [sub_resource type="Resource" id="Resource_dfdeb"]
 script = ExtResource("1_tho25")
+alvo = 1
+ataque = -3
+log_text = "Disparou uma rajada da pistola de pregos contra o oponente. O metal cravou-se na carne com estrondo, causando 3 de dano."
 metadata/_custom_type_script = "uid://dg2vle05hfg0o"
 
 [resource]

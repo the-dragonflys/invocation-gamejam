@@ -2,14 +2,35 @@
 
 [ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_dxx3o"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_5nxbe"]
+[ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/Effects.gd" id="2_84t3o"]
 [ext_resource type="Texture2D" uid="uid://de6m87e0r6s6d" path="res://Assets/Visual/Sprites/Items/Default/Adrenaline Syringe (False Outline).png" id="2_r6bq5"]
+
+[sub_resource type="Resource" id="Resource_byht6"]
+script = ExtResource("2_84t3o")
+stat_afetado = 1
+valor = 12
+tempoEmRounds = 1
+metadata/_custom_type_script = "uid://wpmx7pt0htp"
 
 [sub_resource type="Resource" id="Resource_r6bq5"]
 script = ExtResource("1_dxx3o")
+tipo = 1
+log_text = "Cravou a seringa de vidro suja no braço. A adrenalina queimou nas veias e deixou os golpes mais brutais (+12 de força por 1 turno)."
+efeito = SubResource("Resource_byht6")
 metadata/_custom_type_script = "uid://dg2vle05hfg0o"
+
+[sub_resource type="Resource" id="Resource_ist6q"]
+script = ExtResource("2_84t3o")
+stat_afetado = 2
+valor = 12
+tempoEmRounds = 1
+metadata/_custom_type_script = "uid://wpmx7pt0htp"
 
 [sub_resource type="Resource" id="Resource_84t3o"]
 script = ExtResource("1_dxx3o")
+tipo = 1
+log_text = "O corpo ficou tenso e insensível à dor, absorvendo melhor o impacto (+12 de defesa por 1 turno)."
+efeito = SubResource("Resource_ist6q")
 metadata/_custom_type_script = "uid://dg2vle05hfg0o"
 
 [resource]

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Item" format=3]
+
+[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
+[ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
+[ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/Effects.gd" id="3_eff"]
+
+[sub_resource type="Resource" id="Resource_eff_1"]
+script = ExtResource("3_eff")
+stat_afetado = 2
+valor = 15
+tempoEmRounds = 1
+metadata/_custom_type_script = "uid://wpmx7pt0htp"
+
+[sub_resource type="Resource" id="Resource_act_1"]
+script = ExtResource("1_act")
+tipo = 1
+log_text = "Ergueu o pé de cabra em posição defensiva para aparar golpes (+15 de defesa por 1 turno)."
+efeito = SubResource("Resource_eff_1")
+metadata/_custom_type_script = "uid://dg2vle05hfg0o"
+
+[resource]
+script = ExtResource("2_itm")
+item_name = "Aparar com Pé de Cabra"
+item_typ = 2
+description = "Usa o pé de cabra para aparar, recebendo menos dano na rodada seguinte."
+cost = 2
+actions = Array[ExtResource("1_act")]([SubResource("Resource_act_1")])
+metadata/_custom_type_script = "uid://io4h5owvawpb"
