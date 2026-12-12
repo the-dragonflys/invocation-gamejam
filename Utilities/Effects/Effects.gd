@@ -13,11 +13,11 @@ enum Affects {
 	ESTADO
 }
 
-var tipo : Effects.Types
-var stat_afetado : Effects.Affects
-var valor : int
-var estado : States.Types
-var tempoEmRounds : int
+@export var tipo : Effects.Types
+@export var stat_afetado : Effects.Affects
+@export var valor : int
+@export var estado : States.Types
+@export var tempoEmRounds : int
 
 func create_instance() -> Effects:
 	var instance : Effects = self.duplicate()

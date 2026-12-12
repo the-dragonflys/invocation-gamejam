@@ -1,14 +1,15 @@
 extends Resource
 class_name ItemHand
 
-@export var pile : ItemPile 
+var pile : ItemPile = ItemPile.new()
 var itens_selected : Array[Item]
 var hand : Array[Item]
 var hand_size : int
 
-func create_instance() -> void:
+func create_instance() -> ItemHand:
 	var instance : ItemHand = self.duplicate()
 	instance.pile = pile.create_instance()
+	return instance
 
 func set_hand() -> void:
 	hand = pile.recieve_hand(hand_size)
