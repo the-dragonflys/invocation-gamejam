@@ -30,6 +30,8 @@ func create_instante() -> Item:
 	var instance = self.duplicate()
 	return instance
 
+func get_actions_size() -> int:
+	return actions.size()
 
 #	the item logic will be implemented here now
 func use_item(user : Fighter, poss_target : Fighter) -> void:

@@ -25,3 +25,15 @@ func set_specific(f : Fighter) -> void:
 
 func set_hand_size(size : int) -> void:
 	hand_size = size
+
+func get_hand_size() -> int:
+	return hand.size()
+
+func get_selected_size() -> int:
+	return itens_selected.size()
+
+func remove_item_hand(idx : int) -> void:
+	hand.remove_at(idx)
+
+func reset_selected_hand() -> void:
+	itens_selected.clear()
