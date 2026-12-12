@@ -21,7 +21,7 @@ animations = [{
 "speed": 1.0
 }]
 
-[node name="Briefcase" type="Control" unique_id=907388579 node_paths=PackedStringArray("ui_items")]
+[node name="Briefcase" type="Control" unique_id=907388579]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -29,7 +29,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_d3i6c")
-ui_items = [NodePath("Items/ItemUi0"), NodePath("Items/ItemUi1"), NodePath("Items/ItemUi2"), NodePath("Items/ItemUi3"), NodePath("Items/ItemUi4"), NodePath("Items/ItemUi5")]
 
 [node name="Briefcase" type="AnimatedSprite2D" parent="." unique_id=1999400932]
 position = Vector2(-168, -96)

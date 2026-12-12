@@ -1,4 +1,5 @@
 extends Control
+class_name TeamUI
 
 @onready var bkgd_sprite : AnimatedSprite2D = $Background
 

@@ -69,28 +69,29 @@ skew = 0.092502356
 script = ExtResource("6_k6u14")
 
 [node name="PVLabel" type="RichTextLabel" parent="Info" unique_id=1920242251]
-offset_left = 242.37871
-offset_top = 215.92314
-offset_right = 338.37866
-offset_bottom = 255.92314
+offset_left = 235.85217
+offset_top = 214.91885
+offset_right = 331.8521
+offset_bottom = 254.91885
 scale = Vector2(1.2, 1.2)
 theme = ExtResource("6_2pufh")
 theme_override_colors/default_color = Color(0.9882353, 0.88235295, 0, 1)
-theme_override_font_sizes/normal_font_size = 40
+theme_override_font_sizes/normal_font_size = 36
 text = "50"
 
 [node name="PALabel" type="RichTextLabel" parent="Info" unique_id=2088447515]
-offset_left = 239.51096
-offset_top = 276.18073
-offset_right = 335.5109
-offset_bottom = 316.18073
+offset_left = 234.78926
+offset_top = 279.19363
+offset_right = 370.1666
+offset_bottom = 319.19363
 scale = Vector2(1.2, 1.2)
 theme = ExtResource("6_2pufh")
 theme_override_colors/default_color = Color(0.9882353, 0.88235295, 0, 1)
-theme_override_font_sizes/normal_font_size = 40
-text = "50"
+theme_override_font_sizes/normal_font_size = 36
+text = "6(-10)"
 
 [node name="TeamControl" type="Control" parent="." unique_id=1875023511]
+visible = false
 anchors_preset = 0
 offset_left = 34.0
 offset_top = 66.0
