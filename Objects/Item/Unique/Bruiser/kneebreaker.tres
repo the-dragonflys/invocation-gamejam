@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Item" format=3]
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://c3l6b0ih4ygcp"]
 
 [ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
@@ -11,13 +11,6 @@ estado = 1
 tempoEmRounds = 1
 metadata/_custom_type_script = "uid://wpmx7pt0htp"
 
-[sub_resource type="Resource" id="Resource_eff_2"]
-script = ExtResource("3_eff")
-stat_afetado = 2
-valor = -15
-tempoEmRounds = 1
-metadata/_custom_type_script = "uid://wpmx7pt0htp"
-
 [sub_resource type="Resource" id="Resource_act_1"]
 script = ExtResource("1_act")
 tipo = 1
@@ -25,6 +18,13 @@ alvo = 1
 log_text = "Acertou em cheio os joelhos do adversário, deixando-o atordoado por 1 turno."
 efeito = SubResource("Resource_eff_1")
 metadata/_custom_type_script = "uid://dg2vle05hfg0o"
+
+[sub_resource type="Resource" id="Resource_eff_2"]
+script = ExtResource("3_eff")
+stat_afetado = 2
+valor = -15
+tempoEmRounds = 1
+metadata/_custom_type_script = "uid://wpmx7pt0htp"
 
 [sub_resource type="Resource" id="Resource_act_2"]
 script = ExtResource("1_act")
