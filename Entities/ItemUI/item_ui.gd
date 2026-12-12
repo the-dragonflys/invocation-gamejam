@@ -38,14 +38,14 @@ func _on_gui_input(event: InputEvent) -> void:
 			#print("its not selected")
 
 func _on_mouse_entered() -> void:
-	GlobalSignals.item_tooltip_requested.emit(item)
+	TooltipRequester.item_tooltip.emit(item)
 	if state == ItemStates.IDLE:
 		state = ItemStates.HOVER
 		panel.set("theme_override_styles/panel", HOVER_STYLEBOX)
 
 
 func _on_mouse_exited() -> void:
-	GlobalSignals.tooltip_hide.emit()
+	TooltipRequester.tooltip_hide.emit()
 	if state != ItemStates.SELECTED:
 		state = ItemStates.IDLE
 		panel.set("theme_override_styles/panel", BASE_STYLEBOX)

@@ -7,7 +7,7 @@ var can_choose : bool = false
 
 
 func _enter_tree() -> void:
-	GlobalSignals.ally_fighter_died.connect(fighter_died)
+	FighterUpdates.ally_fighter_died.connect(fighter_died)
 
 
 func fighter_died(idx : int):
@@ -18,15 +18,15 @@ func fighter_died(idx : int):
 func _on_hop_gui_input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_mouse_left"):
 		if can_choose:
-			GlobalSignals.ally_fighter_choosen.emit(1)
+			FighterUpdates.ally_fighter_choosen.emit(1)
 			can_choose = false
 func _on_rock_gui_input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_mouse_left"):
 		if can_choose:
-			GlobalSignals.ally_fighter_choosen.emit(2)
+			FighterUpdates.ally_fighter_choosen.emit(2)
 			can_choose = false
 func _on_tesla_gui_input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_mouse_left"):
 		if can_choose:
-			GlobalSignals.ally_fighter_choosen.emit(3)
+			FighterUpdates.ally_fighter_choosen.emit(3)
 			can_choose = false
