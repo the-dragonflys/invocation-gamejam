@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://c4xau58re234f"]
 
 [ext_resource type="Script" uid="uid://d1egs8yhw0vcg" path="res://Screens/Desk/Camera2D/camera_2d.gd" id="1_27la5"]
-[ext_resource type="PackedScene" uid="uid://dwnk1f5iv8uom" path="res://Entities/Tooltip/Tooltip.tscn" id="2_4lans"]
 
 [node name="Camera2D" type="Camera2D" unique_id=696420383]
 visible = false
@@ -13,5 +12,3 @@ limit_bottom = 3240
 limit_smoothed = true
 position_smoothing_enabled = true
 script = ExtResource("1_27la5")
-
-[node name="Tooltip" parent="." unique_id=746210276 instance=ExtResource("2_4lans")]

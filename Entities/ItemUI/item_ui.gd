@@ -24,6 +24,7 @@ func set_item(it : Item) -> void:
 	icon.texture = item.art
 	icon.scale = Vector2(0.38, 0.38)
 	state = ItemStates.IDLE
+	tooltip_text = it.item_name + "\n" + it.description
 
 
 func _on_gui_input(event: InputEvent) -> void:
@@ -38,14 +39,12 @@ func _on_gui_input(event: InputEvent) -> void:
 			#print("its not selected")
 
 func _on_mouse_entered() -> void:
-	TooltipRequester.item_tooltip.emit(item)
 	if state == ItemStates.IDLE:
 		state = ItemStates.HOVER
 		panel.set("theme_override_styles/panel", HOVER_STYLEBOX)
 
 
 func _on_mouse_exited() -> void:
-	TooltipRequester.tooltip_hide.emit()
 	if state != ItemStates.SELECTED:
 		state = ItemStates.IDLE
 		panel.set("theme_override_styles/panel", BASE_STYLEBOX)

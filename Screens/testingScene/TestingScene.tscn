@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cf134ximkhkbx" path="res://Screens/testingScene/testing_scene.gd" id="1_myrcx"]
 [ext_resource type="PackedScene" uid="uid://74kutrh12t3i" path="res://Entities/ItemUI/item_ui.tscn" id="2_1513u"]
-[ext_resource type="Resource" uid="uid://bwclodoov1yv8" path="res://Objects/Item/Default/Attack/rustedscalpel.tres" id="3_oj0ep"]
+[ext_resource type="Resource" uid="uid://82b04vxt887k" path="res://Objects/Item/Default/Attack/industrialnailgun.tres" id="3_e5m7m"]
 
 [node name="TestingScene" type="Node2D" unique_id=389920248]
 script = ExtResource("1_myrcx")
@@ -15,4 +15,4 @@ offset_left = 392.0
 offset_top = 112.0
 offset_right = 576.0
 offset_bottom = 352.0
-item = ExtResource("3_oj0ep")
+item = ExtResource("3_e5m7m")
