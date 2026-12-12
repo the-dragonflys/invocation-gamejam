@@ -2,7 +2,10 @@
 
 [ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
+[ext_resource type="Texture2D" uid="uid://b2qcla6bf45f" path="res://Assets/Visual/Sprites/Items/_Placeholder/Placeholder.png" id="3_4rylj"]
 [ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/Effects.gd" id="3_eff"]
+[ext_resource type="Texture2D" uid="uid://ebmb18hv0wuo" path="res://Assets/Visual/Sprites/Items/_Placeholder/Placeholder Branca.png" id="4_frw60"]
+[ext_resource type="Texture2D" uid="uid://cwo6wtiln6uqs" path="res://Assets/Visual/Sprites/Items/_Placeholder/Place Holder Vermelho.png" id="5_v1ixu"]
 
 [sub_resource type="Resource" id="Resource_act_1"]
 script = ExtResource("1_act")
@@ -27,7 +30,7 @@ metadata/_custom_type_script = "uid://dg2vle05hfg0o"
 
 [resource]
 script = ExtResource("2_itm")
-art = Array[Texture]([null, null, null])
+art = Array[Texture]([ExtResource("3_4rylj"), ExtResource("4_frw60"), ExtResource("5_v1ixu")])
 item_name = "Sede de Sangue"
 item_typ = 4
 description = "Bebe o próprio sangue para recuperar vitalidade e manter a agressividade."

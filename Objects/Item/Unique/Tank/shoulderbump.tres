@@ -1,7 +1,10 @@
 [gd_resource type="Resource" script_class="Item" format=3 uid="uid://db8y6ppvhs8sj"]
 
 [ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
+[ext_resource type="Texture2D" uid="uid://b2qcla6bf45f" path="res://Assets/Visual/Sprites/Items/_Placeholder/Placeholder.png" id="2_imuy7"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
+[ext_resource type="Texture2D" uid="uid://ebmb18hv0wuo" path="res://Assets/Visual/Sprites/Items/_Placeholder/Placeholder Branca.png" id="3_y8bui"]
+[ext_resource type="Texture2D" uid="uid://cwo6wtiln6uqs" path="res://Assets/Visual/Sprites/Items/_Placeholder/Place Holder Vermelho.png" id="4_1321c"]
 
 [sub_resource type="Resource" id="Resource_act_1"]
 script = ExtResource("1_act")
@@ -18,6 +21,7 @@ metadata/_custom_type_script = "uid://dg2vle05hfg0o"
 
 [resource]
 script = ExtResource("2_itm")
+art = Array[Texture]([ExtResource("2_imuy7"), ExtResource("3_y8bui"), ExtResource("4_1321c")])
 item_name = "Ombrada"
 description = "Dá uma ombrada no inimigo. Mas isso machuca."
 cost = 3
