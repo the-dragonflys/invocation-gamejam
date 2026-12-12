@@ -14,10 +14,12 @@
 [ext_resource type="Texture2D" uid="uid://qicf05a76us4" path="res://Assets/Visual/Animations/Desk/Default/100_.png" id="11_ve7fg"]
 [ext_resource type="PackedScene" uid="uid://bgp4af684snmh" path="res://Entities/GamePlayers/CosmicEntity/View/CosmicEntityView.tscn" id="14_bcxvh"]
 [ext_resource type="PackedScene" uid="uid://c4xau58re234f" path="res://Screens/Desk/Camera2D/camera_2d.tscn" id="14_l6woq"]
+[ext_resource type="Texture2D" uid="uid://b483p8fxg6g7v" path="res://Assets/Visual/Sprites/Monitor/Outro monitor.png" id="15_inlv8"]
 [ext_resource type="PackedScene" uid="uid://b8fg7xok3tyfi" path="res://Entities/Briefcase/Briefcase.tscn" id="15_unumf"]
 [ext_resource type="PackedScene" uid="uid://blhjfsvh483q1" path="res://Entities/ControllerBottons/ControllerButtons.tscn" id="17_pvmk7"]
 [ext_resource type="PackedScene" uid="uid://xyex2k8uu5mq" path="res://Entities/Arena/ArenaView.tscn" id="18_2euvh"]
 [ext_resource type="AudioStream" uid="uid://bk64gnynqxgfe" path="res://Assets/Audio/Soundtrack/leberch-airium-tense-610770.mp3" id="19_fx147"]
+[ext_resource type="PackedScene" uid="uid://dldqwg5wu8yoj" path="res://Entities/Monitor/Monitor.tscn" id="20_35o4q"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
 animations = [{
@@ -81,17 +83,24 @@ animation = &"to_use"
 autoplay = "Default"
 
 [node name="Camera2D" parent="." unique_id=696420383 instance=ExtResource("14_l6woq")]
+visible = true
 
 [node name="CosmicEntityView" parent="." unique_id=589619565 instance=ExtResource("14_bcxvh")]
-visible = false
 position = Vector2(6, 141)
 
+[node name="OtherTV" type="TextureRect" parent="." unique_id=126740268]
+offset_left = -407.00003
+offset_top = 523.0
+offset_right = 261.99997
+offset_bottom = 1013.0
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("15_inlv8")
+
 [node name="Arena" parent="." unique_id=693090021 instance=ExtResource("18_2euvh")]
-visible = false
-offset_left = -2.0
-offset_top = 154.0
-offset_right = -2.0
-offset_bottom = 154.0
+offset_left = -21.0
+offset_top = 157.0
+offset_right = -21.0
+offset_bottom = 157.0
 
 [node name="ControllerButtons" parent="." unique_id=1268034392 instance=ExtResource("17_pvmk7")]
 offset_left = 1184.0
@@ -107,5 +116,11 @@ offset_bottom = 2128.0
 
 [node name="Soundtrack" type="AudioStreamPlayer" parent="." unique_id=978955228]
 stream = ExtResource("19_fx147")
+
+[node name="Monitor" parent="." unique_id=870833193 instance=ExtResource("20_35o4q")]
+offset_left = 1247.0
+offset_top = 413.0
+offset_right = 1247.0
+offset_bottom = 413.0
 
 [connection signal="animation_finished" from="Background" to="." method="_on_background_animation_finished"]

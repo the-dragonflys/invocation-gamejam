@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://dldqwg5wu8yoj"]
 
 [ext_resource type="Texture2D" uid="uid://bvdnstb30oen0" path="res://Assets/Visual/Sprites/Monitor/Monitor.png" id="1_hgbpf"]
+[ext_resource type="Script" uid="uid://cg26hivbdsbaq" path="res://Entities/Monitor/monitor.gd" id="1_xs7ga"]
 [ext_resource type="Texture2D" uid="uid://csj1huypncg5u" path="res://Assets/Visual/Sprites/Monitor/UI monitor.png" id="2_22a52"]
 [ext_resource type="PackedScene" uid="uid://b2m4x1u3i1f3b" path="res://Entities/Monitor/EyeMonitor/EyeMonitor.tscn" id="3_22a52"]
+[ext_resource type="PackedScene" uid="uid://dxqoens4fh7os" path="res://Entities/Monitor/MonitorLog/MonitorLog.tscn" id="5_n6vyd"]
 
 [node name="Monitor" type="Control" unique_id=870833193]
 layout_mode = 3
@@ -11,11 +13,13 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_xs7ga")
 
 [node name="MonitorBKGD" type="TextureRect" parent="." unique_id=1146504880]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
+scale = Vector2(1.5, 1.5)
 texture = ExtResource("1_hgbpf")
 
 [node name="UI" type="TextureRect" parent="MonitorBKGD" unique_id=670384458]
@@ -24,5 +28,13 @@ offset_right = 561.0
 offset_bottom = 525.0
 texture = ExtResource("2_22a52")
 
-[node name="EyeMonitor" parent="." unique_id=1513469094 instance=ExtResource("3_22a52")]
+[node name="Human_EyeMonitor" parent="." unique_id=1513469094 instance=ExtResource("3_22a52")]
 layout_mode = 1
+scale = Vector2(1.5, 1.5)
+
+[node name="Alien_EyeMonitor" parent="." unique_id=1982229028 instance=ExtResource("3_22a52")]
+layout_mode = 1
+scale = Vector2(1.5, 1.5)
+
+[node name="MonitorLog" parent="." unique_id=1900917809 instance=ExtResource("5_n6vyd")]
+scale = Vector2(1.5, 1.5)

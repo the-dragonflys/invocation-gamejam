@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://b2m4x1u3i1f3b"]
 
+[ext_resource type="Script" uid="uid://iqbwtvcn6jfw" path="res://Entities/Monitor/EyeMonitor/eyemonitor.gd" id="1_1ih5u"]
+[ext_resource type="Texture2D" uid="uid://dk13y47p0yjgu" path="res://Assets/Visual/Sprites/FighterEyes/Billy/25_.png" id="1_vbcjy"]
+
 [node name="EyeMonitor" type="Control" unique_id=1513469094]
 layout_mode = 3
 anchors_preset = 15
@@ -7,8 +10,10 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_1ih5u")
 
 [node name="eyetexture" type="TextureRect" parent="." unique_id=1104288601]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
+texture = ExtResource("1_vbcjy")
