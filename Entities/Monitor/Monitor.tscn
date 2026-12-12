@@ -1,5 +1,9 @@
 [gd_scene format=3 uid="uid://dldqwg5wu8yoj"]
 
+[ext_resource type="Texture2D" uid="uid://bvdnstb30oen0" path="res://Assets/Visual/Sprites/Monitor/Monitor.png" id="1_hgbpf"]
+[ext_resource type="Texture2D" uid="uid://csj1huypncg5u" path="res://Assets/Visual/Sprites/Monitor/UI monitor.png" id="2_22a52"]
+[ext_resource type="PackedScene" uid="uid://b2m4x1u3i1f3b" path="res://Entities/Monitor/EyeMonitor/EyeMonitor.tscn" id="3_22a52"]
+
 [node name="Monitor" type="Control" unique_id=870833193]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +11,18 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="MonitorBKGD" type="TextureRect" parent="." unique_id=1146504880]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_hgbpf")
+
+[node name="UI" type="TextureRect" parent="MonitorBKGD" unique_id=670384458]
+layout_mode = 0
+offset_right = 561.0
+offset_bottom = 525.0
+texture = ExtResource("2_22a52")
+
+[node name="EyeMonitor" parent="." unique_id=1513469094 instance=ExtResource("3_22a52")]
+layout_mode = 1

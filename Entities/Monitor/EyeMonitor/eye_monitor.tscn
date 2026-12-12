@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bfn663ymftmbc"]
+
+[node name="EyeMonitor" type="Control" unique_id=588944289]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 254.0
+offset_top = 208.0
+offset_right = 294.0
+offset_bottom = 248.0

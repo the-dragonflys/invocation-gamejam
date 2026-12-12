@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dc3l0y88wy625"
-path="res://.godot/imported/Arena e monitor.png-877ee485cd49418bf78d79e4f726429b.ctex"
+uid="uid://cmcv6n8j3fnow"
+path="res://.godot/imported/Arena.png-a37100996246a675e9659340fa796ec1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Visual/Sprites/Arena/Arena e monitor.png"
-dest_files=["res://.godot/imported/Arena e monitor.png-877ee485cd49418bf78d79e4f726429b.ctex"]
+source_file="res://Assets/Visual/Sprites/Arena/Arena.png"
+dest_files=["res://.godot/imported/Arena.png-a37100996246a675e9659340fa796ec1.ctex"]
 
 [params]
 

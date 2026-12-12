@@ -88,6 +88,10 @@ position = Vector2(6, 141)
 
 [node name="Arena" parent="." unique_id=693090021 instance=ExtResource("18_2euvh")]
 visible = false
+offset_left = -2.0
+offset_top = 154.0
+offset_right = -2.0
+offset_bottom = 154.0
 
 [node name="ControllerButtons" parent="." unique_id=1268034392 instance=ExtResource("17_pvmk7")]
 offset_left = 1184.0
@@ -105,4 +109,3 @@ offset_bottom = 2128.0
 stream = ExtResource("19_fx147")
 
 [connection signal="animation_finished" from="Background" to="." method="_on_background_animation_finished"]
-[connection signal="action_confirmed" from="ControllerButtons" to="Briefcase" method="_on_controller_buttons_action_confirmed"]
