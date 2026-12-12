@@ -84,7 +84,7 @@ func first_item(entity_char : Fighter, player_char : Fighter, entity_hand : Item
 		if find_attack_buff(entity_hand) == true:
 			return
 	
-	if player_char.stats.life >= (3 * p_maxLife_percentage):
+	if player_char.stats.life <= (3 * p_maxLife_percentage):
 		if find_attack_debuff(entity_hand) == true:
 			return
 	
@@ -173,6 +173,7 @@ func other_itens(entity_char : Fighter, player_char : Fighter, entity_hand : Ite
 	var p_maxLife_percentage : int = (25*player_char.m_class.max_life)/100
 	var clone_entity_char : Fighter = entity_char.duplicate(true)
 	var clone_player_char : Fighter = player_char.duplicate(true)
+	var last_item : Item = entity_hand.itens_selected[entity_hand.get_selected_size() - 1]
 	
 	apply_itens(clone_entity_char, clone_player_char, entity_hand)
 	
@@ -184,12 +185,8 @@ func other_itens(entity_char : Fighter, player_char : Fighter, entity_hand : Ite
 		if find_attack_item(entity_hand) == true:
 			return
 	
-	if clone_player_char.stats.life <= (2 * p_maxLife_percentage):
-		if find_attack_buff(entity_hand) == true:
-			return
-	
-	if clone_player_char.stats.life >= (3 * p_maxLife_percentage):
-		if find_attack_debuff(entity_hand) == true:
+	if last_item.item_typ == Item.Types.BUFF || last_item.item_typ == Item.Types.DEBUFF:
+		if find_attack_item(entity_hand) == true:
 			return
 	
 	var random : int = randi_range(0, entity_hand.get_hand_size() - 1)
