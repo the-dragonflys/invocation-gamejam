@@ -3,11 +3,16 @@
 [ext_resource type="Script" uid="uid://c8q8rfhqfqhsk" path="res://Resources/Fighter/fighter.gd" id="1_8jqg3"]
 [ext_resource type="Resource" uid="uid://b3jxil8it7ojd" path="res://Objects/Fighter/_FighterClass/Mage.tres" id="1_48j87"]
 [ext_resource type="Texture2D" uid="uid://d1jml2j4r7rqi" path="res://Assets/Visual/Sprites/Fighter/Alien/Zip Zip Zub.png" id="1_ardxs"]
+[ext_resource type="Script" uid="uid://bfd41bo67ho61" path="res://Resources/Fighter/FighterStats/fighterstats.gd" id="4_gqh7r"]
+
+[sub_resource type="Resource" id="Resource_tvn5t"]
+script = ExtResource("4_gqh7r")
+m_class = ExtResource("1_48j87")
+metadata/_custom_type_script = "uid://bfd41bo67ho61"
 
 [resource]
 script = ExtResource("1_8jqg3")
 nome = "ZibZibZub"
-m_class = ExtResource("1_48j87")
-alliedto = 1
+stats = SubResource("Resource_tvn5t")
 art = ExtResource("1_ardxs")
 metadata/_custom_type_script = "uid://c8q8rfhqfqhsk"

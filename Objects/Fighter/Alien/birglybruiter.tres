@@ -1,8 +1,16 @@
 [gd_resource type="Resource" script_class="Fighter" format=3 uid="uid://xrpwh6ql83gb"]
 
 [ext_resource type="Script" uid="uid://c8q8rfhqfqhsk" path="res://Resources/Fighter/fighter.gd" id="1_iphq5"]
+[ext_resource type="Resource" uid="uid://bil12o5f7x6ug" path="res://Objects/Fighter/_FighterClass/Bruiser.tres" id="2_ivp7n"]
+[ext_resource type="Script" uid="uid://bfd41bo67ho61" path="res://Resources/Fighter/FighterStats/fighterstats.gd" id="3_h2736"]
+
+[sub_resource type="Resource" id="Resource_owjbs"]
+script = ExtResource("3_h2736")
+m_class = ExtResource("2_ivp7n")
+metadata/_custom_type_script = "uid://bfd41bo67ho61"
 
 [resource]
 script = ExtResource("1_iphq5")
 nome = "BirglyBruiter"
+stats = SubResource("Resource_owjbs")
 metadata/_custom_type_script = "uid://c8q8rfhqfqhsk"
