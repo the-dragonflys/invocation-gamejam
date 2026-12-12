@@ -1,10 +1,12 @@
 [gd_resource type="Resource" script_class="FighterClass" format=3 uid="uid://bil12o5f7x6ug"]
 
 [ext_resource type="Script" uid="uid://djd1fvabb06hn" path="res://Resources/Fighter/fighterclass.gd" id="1_w40la"]
+[ext_resource type="Resource" path="res://Objects/Decks/bruiser.tres" id="2_dck"]
 
 [resource]
 script = ExtResource("1_w40la")
 max_life = 40
 ori_strength = 100
 ori_defense = 100
+specific_deck = ExtResource("2_dck")
 metadata/_custom_type_script = "uid://djd1fvabb06hn"

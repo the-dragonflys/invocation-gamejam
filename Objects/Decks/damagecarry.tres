@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemDeck" format=3]
+
+[ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="1_itm"]
+[ext_resource type="Script" uid="uid://dqf62bx0xipy7" path="res://Resources/ItemDeck/itemdeck.gd" id="2_dck"]
+[ext_resource type="Resource" path="res://Objects/Item/Unique/DamageCarry/counterhook.tres" id="3_i1"]
+[ext_resource type="Resource" path="res://Objects/Item/Unique/DamageCarry/footwork.tres" id="4_i2"]
+[ext_resource type="Resource" path="res://Objects/Item/Unique/DamageCarry/loadedgloves.tres" id="5_i3"]
+[ext_resource type="Resource" path="res://Objects/Item/Unique/DamageCarry/moraleuppercut.tres" id="6_i4"]
+[ext_resource type="Resource" path="res://Objects/Item/Unique/DamageCarry/rapidjabs.tres" id="7_i5"]
+[ext_resource type="Resource" path="res://Objects/Item/Unique/DamageCarry/resilience.tres" id="8_i6"]
+
+[resource]
+script = ExtResource("2_dck")
+items = Array[ExtResource("1_itm")]([ExtResource("3_i1"), ExtResource("4_i2"), ExtResource("5_i3"), ExtResource("6_i4"), ExtResource("7_i5"), ExtResource("8_i6")])
+metadata/_custom_type_script = "uid://dqf62bx0xipy7"

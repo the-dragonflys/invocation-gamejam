@@ -1,10 +1,12 @@
 [gd_resource type="Resource" script_class="FighterClass" format=3 uid="uid://cwuvhoc5dfcsd"]
 
 [ext_resource type="Script" uid="uid://djd1fvabb06hn" path="res://Resources/Fighter/fighterclass.gd" id="1_bqr4k"]
+[ext_resource type="Resource" path="res://Objects/Decks/damagecarry.tres" id="2_dck"]
 
 [resource]
 script = ExtResource("1_bqr4k")
 max_life = 35
 ori_strength = 130
 ori_defense = 70
+specific_deck = ExtResource("2_dck")
 metadata/_custom_type_script = "uid://djd1fvabb06hn"

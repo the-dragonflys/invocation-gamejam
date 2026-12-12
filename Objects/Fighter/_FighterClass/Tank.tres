@@ -1,10 +1,12 @@
 [gd_resource type="Resource" script_class="FighterClass" format=3 uid="uid://cbfihehji33wc"]
 
 [ext_resource type="Script" uid="uid://djd1fvabb06hn" path="res://Resources/Fighter/fighterclass.gd" id="1_dp1ap"]
+[ext_resource type="Resource" path="res://Objects/Decks/tank.tres" id="2_dck"]
 
 [resource]
 script = ExtResource("1_dp1ap")
 max_life = 50
 ori_strength = 70
 ori_defense = 120
+specific_deck = ExtResource("2_dck")
 metadata/_custom_type_script = "uid://djd1fvabb06hn"
