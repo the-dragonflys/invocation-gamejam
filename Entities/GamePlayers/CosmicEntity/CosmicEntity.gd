@@ -28,9 +28,8 @@ func choose_itens(player_char : Fighter) -> void:
 	var entity_char : Fighter = team.get_fighter()
 	var entity_hand : ItemHand = hand
 	
-	for i in range(0, 3):
-		if entity_hand.get_selected_size() < 1:
-			first_item(entity_char, player_char, entity_hand)
+	first_item(entity_char, player_char, entity_hand)
+	for i in range(0, 2):
 		other_itens(entity_char, player_char, entity_hand)
 
 func find_heal_item(entity_hand : ItemHand) -> bool:
