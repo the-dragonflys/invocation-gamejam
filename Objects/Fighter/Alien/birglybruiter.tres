@@ -2,8 +2,18 @@
 
 [ext_resource type="Texture2D" uid="uid://ghy1deufocpu" path="res://Assets/Visual/Sprites/Fighter/Alien/Birgly Bruiter.png" id="1_h2736"]
 [ext_resource type="Script" uid="uid://c8q8rfhqfqhsk" path="res://Resources/Fighter/fighter.gd" id="1_iphq5"]
+[ext_resource type="Texture2D" uid="uid://bkdkl16mb1nkr" path="res://Assets/Visual/Sprites/FighterEyes/Birgly Bruiter/100_.png" id="2_5g67l"]
 [ext_resource type="Resource" uid="uid://bil12o5f7x6ug" path="res://Objects/Fighter/_FighterClass/Bruiser.tres" id="2_ivp7n"]
 [ext_resource type="Script" uid="uid://bfd41bo67ho61" path="res://Resources/Fighter/FighterStats/fighterstats.gd" id="3_h2736"]
+[ext_resource type="Texture2D" uid="uid://57ajm4e25nn1" path="res://Assets/Visual/Sprites/FighterEyes/Birgly Bruiter/75_.png" id="3_mt56o"]
+[ext_resource type="Texture2D" uid="uid://bggfpbvwtq2du" path="res://Assets/Visual/Sprites/FighterEyes/Birgly Bruiter/50_.png" id="4_xnx86"]
+[ext_resource type="Texture2D" uid="uid://c040eqmrmfc76" path="res://Assets/Visual/Sprites/FighterEyes/Birgly Bruiter/25_.png" id="5_w74h8"]
+[ext_resource type="Script" uid="uid://bu43gar5r8mtx" path="res://Resources/Fighter/FighterEyes/fightereyes.gd" id="6_00hc5"]
+
+[sub_resource type="Resource" id="Resource_xpe4p"]
+script = ExtResource("6_00hc5")
+eyes_texture = Array[Texture]([ExtResource("2_5g67l"), ExtResource("3_mt56o"), ExtResource("4_xnx86"), ExtResource("5_w74h8")])
+metadata/_custom_type_script = "uid://bu43gar5r8mtx"
 
 [sub_resource type="Resource" id="Resource_owjbs"]
 script = ExtResource("3_h2736")
@@ -15,4 +25,5 @@ script = ExtResource("1_iphq5")
 nome = "BirglyBruiter"
 stats = SubResource("Resource_owjbs")
 art = ExtResource("1_h2736")
+eyes = SubResource("Resource_xpe4p")
 metadata/_custom_type_script = "uid://c8q8rfhqfqhsk"

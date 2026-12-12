@@ -3,7 +3,17 @@
 [ext_resource type="Resource" uid="uid://cbfihehji33wc" path="res://Objects/Fighter/_FighterClass/Tank.tres" id="1_1buuw"]
 [ext_resource type="Texture2D" uid="uid://b56qrhi26x6o3" path="res://Assets/Visual/Sprites/Fighter/Earthling/Hop.png" id="1_515uc"]
 [ext_resource type="Script" uid="uid://c8q8rfhqfqhsk" path="res://Resources/Fighter/fighter.gd" id="2_515uc"]
+[ext_resource type="Texture2D" uid="uid://bguqnc1voptgp" path="res://Assets/Visual/Sprites/FighterEyes/Hop/100_.png" id="2_rpudb"]
+[ext_resource type="Texture2D" uid="uid://d17ehejdkhypk" path="res://Assets/Visual/Sprites/FighterEyes/Hop/75_.png" id="3_jto3p"]
+[ext_resource type="Texture2D" uid="uid://bdpbsto3uu7b2" path="res://Assets/Visual/Sprites/FighterEyes/Hop/50_.png" id="4_6tv8x"]
 [ext_resource type="Script" uid="uid://bfd41bo67ho61" path="res://Resources/Fighter/FighterStats/fighterstats.gd" id="4_l3qmb"]
+[ext_resource type="Texture2D" uid="uid://bgtjlk3h7e44o" path="res://Assets/Visual/Sprites/FighterEyes/Hop/25_.png" id="5_t5d7i"]
+[ext_resource type="Script" uid="uid://bu43gar5r8mtx" path="res://Resources/Fighter/FighterEyes/fightereyes.gd" id="6_cjdnk"]
+
+[sub_resource type="Resource" id="Resource_1umnc"]
+script = ExtResource("6_cjdnk")
+eyes_texture = Array[Texture]([ExtResource("2_rpudb"), ExtResource("3_jto3p"), ExtResource("4_6tv8x"), ExtResource("5_t5d7i")])
+metadata/_custom_type_script = "uid://bu43gar5r8mtx"
 
 [sub_resource type="Resource" id="Resource_rmaf5"]
 script = ExtResource("4_l3qmb")
@@ -15,4 +25,5 @@ script = ExtResource("2_515uc")
 nome = "Hop"
 stats = SubResource("Resource_rmaf5")
 art = ExtResource("1_515uc")
+eyes = SubResource("Resource_1umnc")
 metadata/_custom_type_script = "uid://c8q8rfhqfqhsk"
