@@ -1,10 +1,6 @@
 extends Resource
 class_name Effects
 
-enum Types {
-	BUFF,
-	DEBUFF
-}
 
 enum Affects {
 	LIFE,
@@ -13,7 +9,7 @@ enum Affects {
 	ESTADO
 }
 
-@export var tipo : Effects.Types
+
 @export var stat_afetado : Effects.Affects
 @export var valor : int
 @export var estado : States.Types

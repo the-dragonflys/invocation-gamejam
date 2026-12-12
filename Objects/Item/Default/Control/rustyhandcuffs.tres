@@ -6,9 +6,6 @@
 
 [sub_resource type="Resource" id="Resource_35x5t"]
 script = ExtResource("1_trfrs")
-type = 1
-stats = 4
-stateChange = 3
 metadata/_custom_type_script = "uid://dg2vle05hfg0o"
 
 [resource]
