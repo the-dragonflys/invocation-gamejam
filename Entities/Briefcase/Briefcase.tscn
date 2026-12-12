@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b8fg7xok3tyfi"]
 
-[ext_resource type="Script" uid="uid://dekuvj4bdpxot" path="res://Entities/Briefcase/Briefcase.gd" id="1_d3i6c"]
+[ext_resource type="Script" uid="uid://dekuvj4bdpxot" path="res://Entities/Briefcase/briefcase.gd" id="1_d3i6c"]
 [ext_resource type="Texture2D" uid="uid://bswy1qh65llua" path="res://Assets/Visual/Animations/Briefcase/Aberta.png" id="2_p5x35"]
 [ext_resource type="PackedScene" uid="uid://wj8p7arefdde" path="res://Entities/Briefcase/TeamUI/TeamUI.tscn" id="3_5oohj"]
 [ext_resource type="PackedScene" uid="uid://74kutrh12t3i" path="res://Entities/ItemUI/item_ui.tscn" id="3_m7ju3"]
@@ -21,7 +21,7 @@ animations = [{
 "speed": 1.0
 }]
 
-[node name="Briefcase" type="Control" unique_id=907388579 node_paths=PackedStringArray("slots")]
+[node name="Briefcase" type="Control" unique_id=907388579]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -29,7 +29,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_d3i6c")
-slots = [NodePath("Items/ItemUi"), NodePath("Items/ItemUi2"), NodePath("Items/ItemUi3"), NodePath("Items/ItemUi4"), NodePath("Items/ItemUi5"), NodePath("Items/ItemUi6")]
 
 [node name="Briefcase" type="AnimatedSprite2D" parent="." unique_id=1999400932]
 position = Vector2(-168, -96)

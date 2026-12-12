@@ -17,10 +17,11 @@ config/icon="uid://dubupb8ng3837"
 
 [autoload]
 
-GlobalSignals="*uid://dfrc0w4bdl74d"
 GlobalGameEvents="*uid://dljuet0quyq27"
 ArenaUpdate="*uid://cfck2pucev6ke"
 PaSignals="*uid://bputyiggn1c5e"
+FighterUpdates="*uid://bt67uwvwjk70r"
+TooltipRequester="*uid://b6meypkmuxb3x"
 
 [display]
 

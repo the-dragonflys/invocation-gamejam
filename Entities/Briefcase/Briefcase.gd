@@ -13,12 +13,3 @@ func _expose_hand() -> void:
 		if not items_exposed.is_empty():
 			var item = items_exposed[items_exposed.pop_back()]
 			slot.set_item(item)
-
-
-#func _on_controller_buttons_action_confirmed() -> void:
-	##var items_selected = Array[Item]
-	#for slot in slots:
-		#if slot.state == ItemUI.ItemStates.SELECTED:
-			#items_selected.append(slot.item)
-	#
-	#GlobalSignals.items_played.emit(items_selected)
