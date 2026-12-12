@@ -6,9 +6,6 @@
 
 [sub_resource type="Resource" id="Resource_vcpo5"]
 script = ExtResource("1_o80yj")
-type = 2
-modifier = 12
-stats = 2
 metadata/_custom_type_script = "uid://dg2vle05hfg0o"
 
 [resource]

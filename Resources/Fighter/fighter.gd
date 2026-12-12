@@ -7,107 +7,83 @@ enum AlliedTo{
 
 @export_group("Base Details")
 @export var nome : String
-@export var m_class : FighterClass
-@export var alliedto : AlliedTo
+@export var stats : FighterStats
+@export var time : AlliedTo
 @export var art : Texture
-@export var specific_deck : ItemDeck
-
-#atributes that'll change during game
-#define as propriedades da classe Fighter e seus tipos
-var life : int # max 50
-var strength : int # 0-200 ⇒ as a percentage
-var defense : int  # 0-200 ⇒ as a percentage
-var state : States.Types
-var active_buff : Action
-var active_debuff : Action
+var estado : States.Types = States.Types.IDLE
+var efeitos : Array[Effects]
 
 
-#CREATOR
 func create_instance() -> Fighter:
 	var instance : Fighter = self.duplicate()
-	instance.life = m_class.max_life
-	instance.strength = m_class.ori_strength
-	instance.defense = m_class.ori_defense
-	instance._reset_state()
-	instance.changes_feedback()
+	instance.stats = stats.create_instance()
 	return instance
 
-#RESETERS
-func _reset_modifiers() -> void:
-	if active_buff:
-		active_buff.unreference()
-	if active_debuff:
-		active_debuff.free()
-	strength = m_class.ori_strength
-	defense = m_class.ori_defense
-	changes_feedback()
-func _reset_state() -> void:
-	state = States.Types.IDLE
+
+func self_ataque(forca : int) -> void:
+	stats.change_life(forca)
 
 
-#ITEM RELATED
-func use_item(item: Item) -> void:
-	pass
-	#while item.check_IsThereActions():
-		#var aux : Action
-		#aux = item.get_action()
-		#action_queue._add_action(aux)
-
-
-#INTERACTIONS
-func attack(act : Action, target: Fighter) -> void: # will need to change this
-	var attack_value : float
-	var percentage : float
-	percentage = (strength as float) / (target.defense as float)
+func atacar(forca : int, other : Fighter) -> void:
+	var damage : float
+	var percentage : float = (stats.strength as float) / (other.stats.defense as float)
 	
-	attack_value = (act.modifier as float) * percentage
-	target.change_life((floor(attack_value) as int))
-func self_attack(act : Action) -> void: 
-	change_life(act.modifier)
-func apply_modifier(act : Action, target : Fighter) -> void:
-	match act.stats:
-		Action.BuffAffects.STRENGTH:
-			target.change_strength(act.modifier)
-		Action.BuffAffects.DEFENSE:
-			target.change_defense(act.modifier)
-func self_modifier(act : Action) -> void:
-	apply_modifier(act, self)
+	damage = (forca as float) * percentage
+	other.stats.change_life(floor(damage) as int)
 
-# MODIFIERS
-func change_life(modifier : int) -> void:
-	life = clampi(life + modifier, 0, m_class.max_life)
-	changes_feedback()
-func change_strength(modifier : int ) -> void:
-	strength = clampi(strength + modifier, 0, 200)
-	changes_feedback()
-func change_defense(modifier : int) -> void:
-	defense = clampi(defense + modifier, 0, 200)
-	changes_feedback()
-func change_state(new_state : States.Types) -> void:
-	if not new_state in States.Types:
+
+func heal(modifier : int) -> void:
+	stats.change_life(modifier)
+
+
+func apply_efeito(act : Effects) -> void:
+	var instance = act.create_instance()
+	efeitos.append(instance)
+	match act.stat_afetado:
+		Effects.Affects.STRENGTH:
+			stats.change_strength(act.valor)
+		Effects.Affects.DEFENSE:
+			stats.change_defense(act.valor)
+		Effects.Affects.ESTADO:
+			update_estado(act.estado)
+
+
+func effect_cycle() -> void:
+	if efeitos.is_empty():
 		return
-	state = new_state
+	
+	for efeito in efeitos:
+		if efeito.stat_afetado == Effects.Affects.LIFE:
+			stats.change_life(efeito.valor)
+		
+		efeito.iterar_efeito()
+		if not efeito.checar_efeito_ativo():
+			if efeito.stat_afetado != Effects.Affects.LIFE:
+				efeito.valor *= -1
+				apply_efeito(efeito)
+			efeitos.erase(efeito)
+
+
+func update_estado(modifier : States.Types) -> void:
+	estado = modifier
+
+
+func reset_estado() -> void:
+	update_estado(States.Types.IDLE)
+
+
+func check_curr_state() -> void:
+	var check = stats.check_died()
+	if (check):
+		match time:
+			AlliedTo.ALLY:
+				pass
+			AlliedTo.ENEMY:
+				pass
+	
+	effect_cycle()
 	changes_feedback()
 
 
-# CHECKERS
-func check_died() -> void:
-	if life == 0:
-		GlobalSignals.fighter_died.emit(self)
-		print(nome)
-		print("died")
-func can_act() -> bool: 
-	if state == States.Types.STUNNED or state == States.Types.PATIENT:
-		return false
-	return true
-
-
-# FEEDBACK
 func changes_feedback() -> void:
-	match alliedto:
-		AlliedTo.ALLY:
-			GlobalSignals.ally_stats_changed.emit(self)
-		AlliedTo.ENEMY:
-			GlobalSignals.enemy_stats_changed.emit(self)
-	
-	check_died()
+	pass
