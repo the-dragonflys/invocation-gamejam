@@ -1,15 +1,16 @@
 extends Node
 class_name GameManager
 
+
 signal game_ended
 signal game_ready
 
-@onready var battleman : BattleManager = preload("res://Controllers/BattleManager/BattleManager.tscn").instantiate()
+@onready var battleman : BattleManager = $BattleManager
 
 
 func prepare_first_round() -> void:
 	battleman.first_round()
-	await battleman.round_prepared
+	await battleman.turn_prepared
 	game_ready.emit()
 
 

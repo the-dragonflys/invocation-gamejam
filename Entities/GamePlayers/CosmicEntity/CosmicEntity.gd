@@ -7,9 +7,10 @@ var next_idx : int = 0
 
 #	OVERRIDEN FUNCTIONS
 func _setup() -> void:
-	team = team.create_instance()
 	FighterUpdates.enemy_fighter_died.connect(fighter_died)
-	set_fighter()
+	team = team.create_instance()
+	hand = hand.create_instance()
+	hand.set_hand_size(8)
 func check_if_lost() -> void:
 	pass
 

@@ -12,6 +12,11 @@ var can_move_camera : bool = false
 var looking : Direction = Direction.CENTER
 
 
+func _ready() -> void:
+	GlobalGameEvents.confirm_button.connect(turn_moment)
+	GlobalGameEvents.skip_button.connect(turn_moment)
+
+
 func can_move() -> void:
 	can_move_camera = true
 
@@ -58,3 +63,9 @@ func move(direction : Direction) -> void:
 			position.x -= 640
 		Direction.RIGHT:
 			position.x += 640
+
+
+func turn_moment() -> void:
+	lock_camera()
+	move(Direction.CENTER)
+	looking = Direction.CENTER

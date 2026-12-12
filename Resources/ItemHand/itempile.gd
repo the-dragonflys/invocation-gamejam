@@ -26,9 +26,11 @@ func shuffle_deck() -> void:
 
 func set_specific(id : ItemDeck) -> void:
 	specific_deck = id
+	if not complete_deck.is_empty():
+		complete_deck.clear()
 	create_pile()
 
-func recieve_hand(hand_size : int) -> Array[Item]:
+func receive_hand(hand_size : int) -> Array[Item]:
 	var ret : Array[Item] = []
 	for i in range(hand_size): 
 		ret.append(complete_deck[iter_deck])
@@ -37,6 +39,6 @@ func recieve_hand(hand_size : int) -> Array[Item]:
 	return ret
 
 func check_end_of_deck() -> void:
-	if iter_deck == 32:
+	if iter_deck == 31:
 		shuffle_deck()
 		iter_deck = 0

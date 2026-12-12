@@ -1,14 +1,16 @@
 [gd_resource type="Resource" script_class="Fighter" format=3 uid="uid://coac22m5lb1up"]
 
-[ext_resource type="Texture2D" uid="uid://brqhcduvrbc4u" path="res://Assets/Visual/Sprites/Fighter/Earthling/Tesla.png" id="1_k55hl"]
 [ext_resource type="Resource" uid="uid://b3jxil8it7ojd" path="res://Objects/Fighter/_FighterClass/Mage.tres" id="1_rmlql"]
 [ext_resource type="Script" uid="uid://c8q8rfhqfqhsk" path="res://Resources/Fighter/fighter.gd" id="1_xrqer"]
 [ext_resource type="Texture2D" uid="uid://ba1mm3nxl2rge" path="res://Assets/Visual/Sprites/FighterEyes/Tesla/100_.png" id="2_mm4dy"]
 [ext_resource type="Texture2D" uid="uid://c3nnp5aotaijq" path="res://Assets/Visual/Sprites/FighterEyes/Tesla/75_.png" id="3_ovp20"]
 [ext_resource type="Texture2D" uid="uid://uvnnt4aws17x" path="res://Assets/Visual/Sprites/FighterEyes/Tesla/50_.png" id="4_0jnib"]
-[ext_resource type="Script" uid="uid://bfd41bo67ho61" path="res://Resources/Fighter/FighterStats/fighterstats.gd" id="4_bw3ru"]
+[ext_resource type="Script" uid="uid://bfd41bo67ho61" path="res://Resources/Fighter/fighterstats.gd" id="4_bw3ru"]
 [ext_resource type="Texture2D" uid="uid://dnlsyy2kv176f" path="res://Assets/Visual/Sprites/FighterEyes/Tesla/25_.png" id="5_t4o4r"]
-[ext_resource type="Script" uid="uid://bu43gar5r8mtx" path="res://Resources/Fighter/FighterEyes/fightereyes.gd" id="6_76g64"]
+[ext_resource type="Script" uid="uid://bu43gar5r8mtx" path="res://Resources/Fighter/fightereyes.gd" id="6_76g64"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0u24n"]
+load_path = "res://.godot/imported/Tesla.png-14b2d8df8699165f0ac7e62c6a6c21a9.ctex"
 
 [sub_resource type="Resource" id="Resource_vvlci"]
 script = ExtResource("6_76g64")
@@ -24,6 +26,6 @@ metadata/_custom_type_script = "uid://bfd41bo67ho61"
 script = ExtResource("1_xrqer")
 nome = "Tesla"
 stats = SubResource("Resource_7bbcw")
-art = ExtResource("1_k55hl")
+art = SubResource("CompressedTexture2D_0u24n")
 eyes = SubResource("Resource_vvlci")
 metadata/_custom_type_script = "uid://c8q8rfhqfqhsk"

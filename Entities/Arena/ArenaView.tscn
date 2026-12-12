@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b5rowimta1g5f" path="res://Entities/Arena/arenaview.gd" id="1_6t1qy"]
 [ext_resource type="Texture2D" uid="uid://cmcv6n8j3fnow" path="res://Assets/Visual/Sprites/Arena/Arena.png" id="2_6t1qy"]
-[ext_resource type="PackedScene" uid="uid://ci8vevsaecaol" path="res://Entities/Fighter/FighterView.tscn" id="3_783cu"]
+[ext_resource type="PackedScene" uid="uid://ci8vevsaecaol" path="res://Entities/Arena/FighterView/FighterView.tscn" id="3_783cu"]
 
 [node name="ArenaView" type="Control" unique_id=2024477554]
 layout_mode = 3
@@ -15,7 +15,7 @@ texture = ExtResource("2_6t1qy")
 centered = false
 
 [node name="Fighters" type="Node2D" parent="." unique_id=628425345]
-position = Vector2(960, 728)
+position = Vector2(953, 593)
 
 [node name="FighterView" parent="Fighters" unique_id=1228074438 instance=ExtResource("3_783cu")]
 position = Vector2(-150, 0)

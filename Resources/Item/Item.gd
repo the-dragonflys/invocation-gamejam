@@ -26,20 +26,30 @@ enum Types { #Enum para os tipos de items
 @export var actions : Array[Action]
 
 
-func create_instante() -> Item:
-	var instance = self.duplicate()
-	return instance
-
-func get_actions_size() -> int:
-	return actions.size()
-
 #	the item logic will be implemented here now
 func use_item(user : Fighter, poss_target : Fighter) -> void:
-	pass
-	#for act in actions:
-	#	match act.type:
-	#		pass
+	for act in actions:
+		match act.tipo:
+			Action.Types.ATTACK:
+				if act.alvo == Action.Target.SELF:
+					user.self_ataque(act.ataque)
+				else:
+					user.atacar(act.ataque, poss_target)
+			Action.Types.EFFECT:
+				if act.alvo == Action.Target.SELF:
+					user.apply_efeito(act.efeito)
+				else:
+					poss_target.apply_efeito(act.efeito)
+			Action.Types.INSTANT_HEAL:
+				if act.alvo == Action.Target.SELF:
+					user.heal(act.ataque)
+				else:
+					poss_target.heal(act.ataque)
 
-func visualize_item_txt() -> void:
-	#will define this later
-	pass
+
+func visualize_item_txt() -> String:
+	var ret : String = ""
+	for act in actions:
+		ret += act.log_text
+		ret += "\n"
+	return ret

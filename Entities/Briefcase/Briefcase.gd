@@ -1,15 +1,24 @@
 extends Control
 class_name Briefcase
 
-@export var slots : Array[ItemUI]
-var items_exposed : Array[Item]
+signal selected_items(items : Array[int])
+
+@export var ui_items : Array[ItemUI]
+
+
+func _ready() -> void:
+	GlobalGameEvents.confirm_button.connect(get_selected_items)
+
 
 func _get_hand(hand : Array[Item]) -> void:
-	items_exposed = hand
-	_expose_hand()
+	for i in range(ui_items.size()):
+		ui_items[i].set_item(hand[i])
 
-func _expose_hand() -> void:
-	for slot in slots:
-		if not items_exposed.is_empty():
-			var item = items_exposed[items_exposed.pop_back()]
-			slot.set_item(item)
+
+func get_selected_items() -> void:
+	var ret : Array[int]
+	for i in range(ui_items.size()):
+		if ui_items[i].is_selected():
+			ret.append(i)
+	
+	selected_items.emit(ret)

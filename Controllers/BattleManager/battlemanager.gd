@@ -1,11 +1,12 @@
 extends Node
 class_name BattleManager
 
+
 signal turn_prepared
 signal fighter_changed
 
-@onready var player : PlayerUser = preload("res://Entities/GamePlayers/Player/PlayerUser.tscn").instantiate()
-@onready var entity : CosmicEntity = preload("res://Entities/GamePlayers/CosmicEntity/CosmicEntity.tscn").instantiate()
+@onready var player : PlayerUser = $PlayerUser
+@onready var entity : CosmicEntity = $CosmicEntity
 var ally : Fighter
 var enemy : Fighter
 
@@ -16,13 +17,33 @@ func _ready() -> void:
 
 
 func first_round() -> void:
-	turn_start()
-	pass
+	print("reaching")
+	
+	#1.1
+	player._setup()
+	
+	#1.2
+	entity._setup()
+	
+	#1.3
+	entity.set_fighter()
+	
+	#1.4
+	player.set_fighter(0)
+	
+	#1.5
+	prepare_turn()
 
 
 func new_round_start() -> void:
 	turn_start()
 	pass
+
+
+func prepare_turn() -> void:
+	#1.
+	
+	turn_start()
 
 
 func turn_start() -> void:

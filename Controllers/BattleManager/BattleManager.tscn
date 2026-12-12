@@ -1,6 +1,12 @@
 [gd_scene format=3 uid="uid://dpjmlirs3dbk2"]
 
 [ext_resource type="Script" uid="uid://c1na2mtljg6yx" path="res://Controllers/BattleManager/battlemanager.gd" id="1_oiatl"]
+[ext_resource type="PackedScene" uid="uid://p33goilyn8p1" path="res://Entities/GamePlayers/Player/PlayerUser.tscn" id="2_w81r4"]
+[ext_resource type="PackedScene" uid="uid://c4lbt24vlciil" path="res://Entities/GamePlayers/CosmicEntity/CosmicEntity.tscn" id="3_m02sm"]
 
 [node name="BattleManager" type="Node" unique_id=1368477216]
 script = ExtResource("1_oiatl")
+
+[node name="PlayerUser" parent="." unique_id=2042258052 instance=ExtResource("2_w81r4")]
+
+[node name="CosmicEntity" parent="." unique_id=1616968284 instance=ExtResource("3_m02sm")]

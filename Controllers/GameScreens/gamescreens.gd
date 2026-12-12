@@ -1,7 +1,5 @@
-class_name GameScreens
 extends Node
-
-signal game_start
+class_name GameScreens
 
 @onready var cutscene : CutscenePlayer = preload("res://Screens/CutscenePlayer/CutscenePlayer.tscn").instantiate()
 @onready var desk : Desk = preload("res://Screens/Desk/Desk.tscn").instantiate()
@@ -12,6 +10,7 @@ var curr_screen : Node2D
 
 func  _ready() -> void:
 	gamemanager.game_ended.connect(play_credits)
+	add_child(gamemanager)
 	
 	curr_screen = cutscene
 	add_child(curr_screen)
@@ -34,7 +33,7 @@ func first_dialog() -> void:
 	dialogueview.set_dialog(dialog)
 	await dialogueview.dialogue_ended
 	remove_child(dialogueview)
-	game_start.emit()
+	#gamemanager.prepare_first_round()
 	#await gamemanager.game_ready
 	desk.start_game()
 

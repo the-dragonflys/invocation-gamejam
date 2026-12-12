@@ -8,14 +8,21 @@ var active_fighters : Dictionary[int, bool] = {0 : true, 1 : true,
 
 #	OVERRIDEN FUNCTIONS
 func _setup() -> void:
-	team = team.create_instance()
 	FighterUpdates.ally_fighter_died.connect(fighter_died)
 	FighterUpdates.ally_fighter_choosen.connect(set_fighter)
+	team = team.create_instance()
+	hand = hand.create_instance()
+	hand.set_hand_size(6)
 	set_fighter(0)
 func check_if_lost() -> void:
-	pass
-func change_energy(modifier : int):
-	pass
+	var count : int = 0
+	for pair in active_fighters:
+		if active_fighters[pair] == false:
+			count+=1
+	
+	if (count == 4):
+		lost = true
+		someone_lost()
 
 
 #	FIGHTER RELATED

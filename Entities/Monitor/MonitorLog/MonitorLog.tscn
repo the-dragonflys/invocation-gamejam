@@ -1,10 +1,12 @@
 [gd_scene format=3 uid="uid://dxqoens4fh7os"]
 
+[ext_resource type="Script" uid="uid://c5ylgxeouesey" path="res://Entities/Monitor/MonitorLog/monitorlog.gd" id="1_0df60"]
 [ext_resource type="Theme" uid="uid://crt7en63rkidc" path="res://Themes/font_focused_theme.tres" id="1_53egx"]
 
 [node name="MonitorLog" type="Node2D" unique_id=1900917809]
 rotation = 0.06981317
 skew = -0.059341196
+script = ExtResource("1_0df60")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=200697240]
 offset_left = 127.6263

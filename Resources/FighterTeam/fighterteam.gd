@@ -14,6 +14,7 @@ func change_fighter(idx : int) -> void:
 	curr_idx = idx
 	ret = components[curr_idx]
 	ret = ret.create_instance()
+	ret.set_idx(curr_idx)
 	curr_fighter = ret
 
 func get_fighter() -> Fighter:

@@ -13,12 +13,17 @@ enum AlliedTo{
 @export var eyes : FighterEyes
 var estado : States.Types = States.Types.IDLE
 var efeitos : Array[Effects]
+var curr_idx : int
 
 
 func create_instance() -> Fighter:
 	var instance : Fighter = self.duplicate()
 	instance.stats = stats.create_instance()
 	return instance
+
+
+func set_idx(idx : int) -> void:
+	curr_idx = idx
 
 
 func self_ataque(forca : int) -> void:
@@ -38,8 +43,6 @@ func heal(modifier : int) -> void:
 
 
 func apply_efeito(act : Effects) -> void:
-	var instance = act.create_instance()
-	efeitos.append(instance)
 	match act.stat_afetado:
 		Effects.Affects.STRENGTH:
 			stats.change_strength(act.valor)
@@ -47,6 +50,10 @@ func apply_efeito(act : Effects) -> void:
 			stats.change_defense(act.valor)
 		Effects.Affects.ESTADO:
 			update_estado(act.estado)
+	
+	if (act.checar_efeito_ativo()):
+		var instance = act.create_instance()
+		efeitos.append(instance)
 
 
 func effect_cycle() -> void:
@@ -59,7 +66,9 @@ func effect_cycle() -> void:
 		
 		efeito.iterar_efeito()
 		if not efeito.checar_efeito_ativo():
-			if efeito.stat_afetado != Effects.Affects.LIFE:
+			if efeito.stat_afetado == Effects.Affects.ESTADO:
+				reset_estado()
+			elif efeito.stat_afetado != Effects.Affects.LIFE:
 				efeito.valor *= -1
 				apply_efeito(efeito)
 			efeitos.erase(efeito)
@@ -78,13 +87,18 @@ func check_curr_state() -> void:
 	if (check):
 		match time:
 			AlliedTo.ALLY:
-				pass
+				FighterUpdates.ally_fighter_died.emit(curr_idx)
 			AlliedTo.ENEMY:
-				pass
+				FighterUpdates.enemy_fighter_died.emit()
+		return
 	
 	effect_cycle()
 	changes_feedback()
 
 
 func changes_feedback() -> void:
-	pass
+	match time:
+		AlliedTo.ALLY:
+			FighterUpdates.ally_stats_changed.emit(self)
+		AlliedTo.ENEMY:
+			FighterUpdates.enemy_stats_changed.emit(self)
