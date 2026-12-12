@@ -2,8 +2,18 @@
 
 [ext_resource type="Texture2D" uid="uid://bpjongil0wyvb" path="res://Assets/Visual/Sprites/Fighter/Earthling/Billy.png" id="1_e71md"]
 [ext_resource type="Resource" uid="uid://bil12o5f7x6ug" path="res://Objects/Fighter/_FighterClass/Bruiser.tres" id="2_7oqjw"]
+[ext_resource type="Texture2D" uid="uid://fvn1fctyi76d" path="res://Assets/Visual/Sprites/FighterEyes/Billy/100_.png" id="2_ovo0f"]
 [ext_resource type="Script" uid="uid://c8q8rfhqfqhsk" path="res://Resources/Fighter/fighter.gd" id="3_7oqjw"]
+[ext_resource type="Texture2D" uid="uid://n366qy1b3u1d" path="res://Assets/Visual/Sprites/FighterEyes/Billy/75_.png" id="3_hq48c"]
+[ext_resource type="Texture2D" uid="uid://dcoddqtu74416" path="res://Assets/Visual/Sprites/FighterEyes/Billy/50_.png" id="4_6ywf7"]
 [ext_resource type="Script" uid="uid://bfd41bo67ho61" path="res://Resources/Fighter/FighterStats/fighterstats.gd" id="4_7oqjw"]
+[ext_resource type="Texture2D" uid="uid://dk13y47p0yjgu" path="res://Assets/Visual/Sprites/FighterEyes/Billy/25_.png" id="5_bdmbo"]
+[ext_resource type="Script" uid="uid://bu43gar5r8mtx" path="res://Resources/Fighter/FighterEyes/fightereyes.gd" id="6_idplo"]
+
+[sub_resource type="Resource" id="Resource_4uitx"]
+script = ExtResource("6_idplo")
+eyes_texture = Array[Texture]([ExtResource("2_ovo0f"), ExtResource("3_hq48c"), ExtResource("4_6ywf7"), ExtResource("5_bdmbo")])
+metadata/_custom_type_script = "uid://bu43gar5r8mtx"
 
 [sub_resource type="Resource" id="Resource_s0rrb"]
 script = ExtResource("4_7oqjw")
@@ -15,4 +25,5 @@ script = ExtResource("3_7oqjw")
 nome = "Billy"
 stats = SubResource("Resource_s0rrb")
 art = ExtResource("1_e71md")
+eyes = SubResource("Resource_4uitx")
 metadata/_custom_type_script = "uid://c8q8rfhqfqhsk"
