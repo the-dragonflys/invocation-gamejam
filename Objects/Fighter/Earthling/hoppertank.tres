@@ -3,12 +3,16 @@
 [ext_resource type="Resource" uid="uid://cbfihehji33wc" path="res://Objects/Fighter/_FighterClass/Tank.tres" id="1_1buuw"]
 [ext_resource type="Texture2D" uid="uid://b56qrhi26x6o3" path="res://Assets/Visual/Sprites/Fighter/Earthling/Hop.png" id="1_515uc"]
 [ext_resource type="Script" uid="uid://c8q8rfhqfqhsk" path="res://Resources/Fighter/fighter.gd" id="2_515uc"]
-[ext_resource type="Resource" uid="uid://bpmrjxrm71xvt" path="res://Objects/Decks/default.tres" id="4_l3qmb"]
+[ext_resource type="Script" uid="uid://bfd41bo67ho61" path="res://Resources/Fighter/FighterStats/fighterstats.gd" id="4_l3qmb"]
+
+[sub_resource type="Resource" id="Resource_rmaf5"]
+script = ExtResource("4_l3qmb")
+m_class = ExtResource("1_1buuw")
+metadata/_custom_type_script = "uid://bfd41bo67ho61"
 
 [resource]
 script = ExtResource("2_515uc")
 nome = "Hop"
-m_class = ExtResource("1_1buuw")
+stats = SubResource("Resource_rmaf5")
 art = ExtResource("1_515uc")
-specific_deck = ExtResource("4_l3qmb")
 metadata/_custom_type_script = "uid://c8q8rfhqfqhsk"

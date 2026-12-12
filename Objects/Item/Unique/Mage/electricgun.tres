@@ -1,15 +1,8 @@
-[gd_resource type="Resource" script_class="Item" format=3]
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://cns137j8am5uf"]
 
 [ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
 [ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/Effects.gd" id="3_eff"]
-
-[sub_resource type="Resource" id="Resource_eff_1"]
-script = ExtResource("3_eff")
-stat_afetado = 3
-estado = 1
-tempoEmRounds = 1
-metadata/_custom_type_script = "uid://wpmx7pt0htp"
 
 [sub_resource type="Resource" id="Resource_act_1"]
 script = ExtResource("1_act")
@@ -17,6 +10,13 @@ alvo = 1
 ataque = -7
 log_text = "Disparou uma descarga de alta voltagem com a arma elétrica improvisada, causando 7 de dano."
 metadata/_custom_type_script = "uid://dg2vle05hfg0o"
+
+[sub_resource type="Resource" id="Resource_eff_1"]
+script = ExtResource("3_eff")
+stat_afetado = 3
+estado = 1
+tempoEmRounds = 1
+metadata/_custom_type_script = "uid://wpmx7pt0htp"
 
 [sub_resource type="Resource" id="Resource_act_2"]
 script = ExtResource("1_act")

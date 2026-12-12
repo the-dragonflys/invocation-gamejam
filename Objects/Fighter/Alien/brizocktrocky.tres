@@ -1,8 +1,16 @@
 [gd_resource type="Resource" script_class="Fighter" format=3 uid="uid://uqdcan0sa2v7"]
 
 [ext_resource type="Script" uid="uid://c8q8rfhqfqhsk" path="res://Resources/Fighter/fighter.gd" id="1_cqe87"]
+[ext_resource type="Resource" uid="uid://cwuvhoc5dfcsd" path="res://Objects/Fighter/_FighterClass/DamageCarry.tres" id="2_xj4qk"]
+[ext_resource type="Script" uid="uid://bfd41bo67ho61" path="res://Resources/Fighter/FighterStats/fighterstats.gd" id="3_82o4l"]
+
+[sub_resource type="Resource" id="Resource_3arrj"]
+script = ExtResource("3_82o4l")
+m_class = ExtResource("2_xj4qk")
+metadata/_custom_type_script = "uid://bfd41bo67ho61"
 
 [resource]
 script = ExtResource("1_cqe87")
 nome = "BrizockTrocky"
+stats = SubResource("Resource_3arrj")
 metadata/_custom_type_script = "uid://c8q8rfhqfqhsk"
