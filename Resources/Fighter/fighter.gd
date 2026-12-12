@@ -10,6 +10,7 @@ enum AlliedTo{
 @export var stats : FighterStats
 @export var time : AlliedTo
 @export var art : Texture
+@export var eyes : FighterEyes
 var estado : States.Types = States.Types.IDLE
 var efeitos : Array[Effects]
 
