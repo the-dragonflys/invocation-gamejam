@@ -8,6 +8,7 @@ signal selected_items(items : Array[int])
 
 func _ready() -> void:
 	GlobalGameEvents.confirm_button.connect(get_selected_items)
+	GlobalGameEvents.skip_button.connect(_skipped)
 
 
 func _get_hand(hand : Array[Item]) -> void:
@@ -19,6 +20,12 @@ func get_selected_items() -> void:
 	var ret : Array[int]
 	for i in range(ui_items.size()):
 		if ui_items[i].is_selected():
+			ui_items[i].deselect_item()
 			ret.append(i)
 	
 	selected_items.emit(ret)
+
+
+func _skipped() -> void:
+	for ui in ui_items:
+		ui.deselect_item()

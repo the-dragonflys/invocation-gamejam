@@ -15,6 +15,13 @@ func _ready() -> void:
 	ArenaUpdate.update_enemy.connect(set_enemy_fighter)
 
 
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("letter_k"):
+		ally.self_ataque(-2000)
+	if event.is_action_pressed("letter_q"):
+		enemy.self_ataque(-200)
+
+
 func first_round() -> void:
 	print("reaching")
 	
@@ -29,30 +36,28 @@ func first_round() -> void:
 	
 	#1.4
 	player.set_fighter(0)
+	player.base_pa_round()
 	
 	#1.5
 	prepare_turn()
 
 
 func new_round_start() -> void:
-	turn_start()
+	prepare_turn()
 	pass
 
 
 func prepare_turn() -> void:
+	ally.effect_cycle()
+	enemy.effect_cycle()
+	
 	player.get_hand()
+	
 	entity.choose_itens(ally)
-	
-	
-	turn_start()
-
-
-func turn_start() -> void:
-	pass
 
 
 func execute_turn_items() -> void:
-	await GlobalGameEvents.items_prepared
+	pass
 
 
 func execute_turn_skipped() -> void:

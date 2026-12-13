@@ -32,8 +32,8 @@ func _on_gui_input(event: InputEvent) -> void:
 			state = ItemStates.SELECTED
 			PaSignals.add_used_pa.emit(item.cost)
 		elif state == ItemStates.SELECTED:
-			icon.texture = item.art[0]
-			state = ItemStates.IDLE
+			icon.texture = item.art[1]
+			state = ItemStates.HOVER
 			PaSignals.add_used_pa.emit(item.cost * (-1))
 
 
@@ -70,3 +70,8 @@ func _make_custom_tooltip(for_text: String) -> Object:
 
 	panel.add_child(label)
 	return panel
+
+
+func deselect_item() -> void:
+	state = ItemStates.IDLE
+	icon.texture = item.art[0]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c4lbt24vlciil"]
 
-[ext_resource type="Script" uid="uid://llfocxje0sml" path="res://Controllers/GamePlayers/CosmicEntity/cosmicentity.gd" id="1_os067"]
+[ext_resource type="Script" uid="uid://llfocxje0sml" path="res://Controllers/GamePlayers/CosmicEntity/CosmicEntity.gd" id="1_os067"]
 [ext_resource type="Resource" uid="uid://c8fle5fhj5tjq" path="res://Objects/Team/alien_team.tres" id="2_bi8gb"]
 
 [node name="CosmicEntity" type="Node" unique_id=1616968284]

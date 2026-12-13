@@ -16,6 +16,8 @@ func _ready() -> void:
 	FighterUpdates.ally_fighter_choosen.connect(set_fighter)
 	PaSignals.add_used_pa.connect(add_poss_pa)
 	GlobalGameEvents.briefcase_to_player.connect(set_briefcase)
+	GlobalGameEvents.confirm_button.connect(base_pa_round)
+	GlobalGameEvents.skip_button.connect(skip)
 
 
 #	OVERRIDEN FUNCTIONS
@@ -74,3 +76,17 @@ func check_if_lost() -> void:
 	if (count == 4):
 		lost = true
 		someone_lost()
+
+
+func update_pa(pa_next : int) -> void:
+	pa = pa_next
+	curr_pa_used = 0
+	PaSignals.get_max_pa.emit(pa)
+
+
+func base_pa_round() -> void:
+	update_pa(base_pa)
+
+
+func skip() -> void:
+	update_pa(base_pa + skip_pa)

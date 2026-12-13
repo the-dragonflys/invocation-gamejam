@@ -7,4 +7,7 @@ func get_num_lines() -> int:
 	return lines.size()
 
 func get_line(idx : int) -> String:
-	return lines[idx].text
+	if (idx >= 0 and idx < lines.size()):
+		return lines[idx].text
+	else:
+		return ""

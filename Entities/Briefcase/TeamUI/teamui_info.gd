@@ -27,16 +27,21 @@ func _view_used_pa(pa_used : int) -> void:
 	if pa_used == 0:
 		reset_pa_used()
 		return
-	if not pa_used_str.is_empty():
+	elif not pa_used_str.is_empty():
 		reset_pa_used()
 	pa_used_str = "(-"
 	pa_used_str += str(pa_used)
 	pa_used_str += ")"
-	PALabel.add_text(pa_used_str)
+	var aux = PALabel.text
+	aux += pa_used_str
+	PALabel.text = aux
 
 
 func reset_pa_used() -> void:
-	var rem = pa_used_str.length()
-	var aux : String = PALabel.text.left(-rem)
+	var rem : int = pa_used_str.length()
+	print(pa_used_str + " {a}".format({"a" : rem}))
+	var aux : String = PALabel.text[0]
+	print(aux)
 	PALabel.text = aux
+	print(PALabel.text)
 	pa_used_str = ""

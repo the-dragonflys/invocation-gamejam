@@ -66,6 +66,6 @@ func move(direction : Direction) -> void:
 
 
 func turn_moment() -> void:
-	lock_camera()
+	#lock_camera()
 	move(Direction.CENTER)
 	looking = Direction.CENTER

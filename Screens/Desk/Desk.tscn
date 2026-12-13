@@ -87,6 +87,7 @@ visible = true
 
 [node name="Soundtrack" type="AudioStreamPlayer" parent="." unique_id=978955228]
 stream = ExtResource("19_fx147")
+parameters/looping = true
 
 [node name="UI" type="Node2D" parent="." unique_id=258124577]
 visible = false

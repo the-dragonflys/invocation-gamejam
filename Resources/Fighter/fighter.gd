@@ -29,6 +29,7 @@ func set_idx(idx : int) -> void:
 
 func self_ataque(forca : int) -> void:
 	stats.change_life(forca)
+	check_curr_state()
 
 
 func atacar(forca : int, other : Fighter) -> void:
@@ -37,10 +38,12 @@ func atacar(forca : int, other : Fighter) -> void:
 	
 	damage = (forca as float) * percentage
 	other.stats.change_life(floor(damage) as int)
+	check_curr_state()
 
 
 func heal(modifier : int) -> void:
 	stats.change_life(modifier)
+	check_curr_state()
 
 
 func apply_efeito(act : Effects) -> void:
@@ -84,6 +87,8 @@ func reset_estado() -> void:
 
 
 func check_curr_state() -> void:
+	changes_feedback()
+	
 	var check = stats.check_died()
 	if (check):
 		match time:
@@ -91,10 +96,6 @@ func check_curr_state() -> void:
 				FighterUpdates.ally_fighter_died.emit(curr_idx)
 			AlliedTo.ENEMY:
 				FighterUpdates.enemy_fighter_died.emit()
-		return
-	
-	effect_cycle()
-	changes_feedback()
 
 
 func changes_feedback() -> void:

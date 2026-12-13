@@ -15,6 +15,7 @@ func _setup() -> void:
 func fighter_died() -> void:
 	check_if_lost()
 	if not lost:
+		await get_tree().create_timer(2.0).timeout
 		set_next_fighter()
 
 
