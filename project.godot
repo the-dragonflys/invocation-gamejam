@@ -34,7 +34,7 @@ window/stretch/aspect="expand"
 [file_customization]
 
 folder_colors={
-"res://Assets/": "yellow",
+"res://Controllers/": "yellow",
 "res://Entities/": "red",
 "res://Global/": "teal",
 "res://Objects/": "gray",

@@ -1,28 +1,35 @@
 extends PlayerDef
 class_name CosmicEntity
 
-var soundPlaying : bool = false
-var can_play = false
+
 var next_idx : int = 0
 
-#	OVERRIDEN FUNCTIONS
+
 func _setup() -> void:
 	FighterUpdates.enemy_fighter_died.connect(fighter_died)
-	team = team.create_instance()
 	hand = hand.create_instance()
 	hand.set_hand_size(8)
-func check_if_lost() -> void:
-	pass
+	team = team.create_instance()
 
-#	FIGHTER RELATED
-func set_fighter() -> void:
-	team.change_fighter(next_idx)
-	next_idx += 1
-	setup_specific_deck()
+
 func fighter_died() -> void:
 	check_if_lost()
 	if not lost:
-		set_fighter()
+		set_next_fighter()
+
+
+func set_next_fighter() -> void:
+	team.change_fighter(next_idx)
+	next_idx += 1
+	setup_specific_deck()
+
+
+func check_if_lost() -> bool:
+	if next_idx == 3:
+		someone_lost()
+		return true
+	return false
+
 
 # Battle_AI
 func choose_itens(player_char : Fighter) -> void:
@@ -30,8 +37,11 @@ func choose_itens(player_char : Fighter) -> void:
 	var entity_hand : ItemHand = hand
 	
 	first_item(entity_char, player_char, entity_hand)
-	for i in range(0, 2):
+	for i in range(0, 2):#next
 		other_itens(entity_char, player_char, entity_hand)
+	
+	GlobalGameEvents.entity_items.emit(entity_hand.get_selected_items())
+
 
 func find_heal_item(entity_hand : ItemHand) -> bool:
 	var e_hand = entity_hand.hand
@@ -41,7 +51,8 @@ func find_heal_item(entity_hand : ItemHand) -> bool:
 			entity_hand.remove_item_hand(i)
 			return true
 	return false
-	
+
+
 func find_attack_item(entity_hand : ItemHand) -> bool:
 	var e_hand = entity_hand.hand
 	for i in range(entity_hand.get_hand_size()):
@@ -50,7 +61,8 @@ func find_attack_item(entity_hand : ItemHand) -> bool:
 			entity_hand.remove_item_hand(i)
 			return true
 	return false
-	
+
+
 func find_attack_buff(entity_hand : ItemHand) -> bool:
 	var e_hand = entity_hand.hand
 	for i in range(entity_hand.get_hand_size()):
@@ -59,7 +71,8 @@ func find_attack_buff(entity_hand : ItemHand) -> bool:
 			entity_hand.remove_item_hand(i)
 			return true
 	return false
-	
+
+
 func find_attack_debuff(entity_hand : ItemHand) -> bool:
 	var e_hand = entity_hand.hand
 	for i in range(entity_hand.get_hand_size()):
@@ -68,7 +81,8 @@ func find_attack_debuff(entity_hand : ItemHand) -> bool:
 			entity_hand.remove_item_hand(i)
 			return true
 	return false
-	
+
+
 func first_item(entity_char : Fighter, player_char : Fighter, entity_hand : ItemHand) -> void:
 	var e_maxLife_percentage : int = (25*entity_char.m_class.max_life)/100
 	var p_maxLife_percentage : int = (25*player_char.m_class.max_life)/100
@@ -92,6 +106,7 @@ func first_item(entity_char : Fighter, player_char : Fighter, entity_hand : Item
 	var random : int = randi_range(0, entity_hand.get_hand_size() - 1)
 	entity_hand.selected_item(random)
 	entity_hand.remove_item_hand(random)
+
 
 func apply_itens(clone_entity_char : Fighter, clone_player_char : Fighter, entity_hand : ItemHand) -> void:
 	var itens_selected : Array[Item] = entity_hand.itens_selected
@@ -168,6 +183,7 @@ func apply_itens(clone_entity_char : Fighter, clone_player_char : Fighter, entit
 								clone_entity_char.stats.strength += itens_selected[i].actions[j].efeito.valor
 						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
 								clone_entity_char.stats.defense += itens_selected[i].actions[j].efeito.valor
+
 
 func other_itens(entity_char : Fighter, player_char : Fighter, entity_hand : ItemHand) -> void:
 	var e_maxLife_percentage : int = (25*entity_char.m_class.max_life)/100
