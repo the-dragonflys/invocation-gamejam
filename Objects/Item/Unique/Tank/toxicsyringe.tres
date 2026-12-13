@@ -1,8 +1,8 @@
 [gd_resource type="Resource" script_class="Item" format=3 uid="uid://dg87xyhfjc54w"]
 
-[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
+[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/action.gd" id="1_act"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
-[ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/Effects.gd" id="3_eff"]
+[ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/effects.gd" id="3_eff"]
 [ext_resource type="Texture2D" uid="uid://bi6mpexqoxrdt" path="res://Assets/Visual/Sprites/Items/Unique/Hop/Sem Outline/Toxic Syringe.png" id="3_mx3yt"]
 [ext_resource type="Texture2D" uid="uid://ym2xs06swn4g" path="res://Assets/Visual/Sprites/Items/Unique/Hop/Outline Branco/Steroid Shot Branco.png" id="4_uvb0v"]
 [ext_resource type="Texture2D" uid="uid://bxs1040a1k74f" path="res://Assets/Visual/Sprites/Items/Unique/Hop/Outline Vermelha/Steroid Shot Vermelha.png" id="5_ooupn"]

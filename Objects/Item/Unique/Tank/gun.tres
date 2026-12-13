@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="Item" format=3 uid="uid://ifydyqdvg3io"]
 
-[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
+[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/action.gd" id="1_act"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
 [ext_resource type="Texture2D" uid="uid://2djc1yljtoc6" path="res://Assets/Visual/Sprites/Items/Unique/Hop/Sem Outline/Revolver Ammo.png" id="2_m2q0t"]
 [ext_resource type="Texture2D" uid="uid://be543oc4bgidn" path="res://Assets/Visual/Sprites/Items/Unique/Hop/Outline Branco/Revolver Ammo Branco.png" id="3_ohsbh"]
