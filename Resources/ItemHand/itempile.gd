@@ -11,11 +11,11 @@ func create_instance() -> ItemPile:
 	return instance
 
 func create_pile() -> void:
-	for j in range(3):
+	for j in range(2):
 		for i in range(specific_deck.get_size()):
 			var item : Item = specific_deck.get_item(i)
 			complete_deck.append(item)
-	for j in range(3):
+	for j in range(2):
 		for i in range(default_deck.get_size()):
 			var item :  Item = default_deck.get_item(i)
 			complete_deck.append(item)
