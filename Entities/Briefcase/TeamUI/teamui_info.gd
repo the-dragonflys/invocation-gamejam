@@ -10,6 +10,11 @@ func _enter_tree() -> void:
 	FighterUpdates.ally_stats_changed.connect(_update_pv)
 
 
+func _ready() -> void:
+	PVLabel.text = ""
+	PALabel.text = ""
+
+
 func _update_pa(current : int):
 	PALabel.text = str(current)
 
