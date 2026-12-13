@@ -1,8 +1,8 @@
 [gd_resource type="Resource" script_class="Item" format=3 uid="uid://d01gjqouomlf2"]
 
-[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/action.gd" id="1_act"]
+[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
-[ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/effects.gd" id="3_eff"]
+[ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/Effects.gd" id="3_eff"]
 [ext_resource type="Texture2D" uid="uid://b3qvvqkmfx3s2" path="res://Assets/Visual/Sprites/Items/Unique/Billy/Sem Outline/Shotgun Bullet (False Outline).png" id="3_kckn1"]
 [ext_resource type="Texture2D" uid="uid://b0a60e4uq6fmc" path="res://Assets/Visual/Sprites/Items/Unique/Billy/Outline Branco/Shotgun Bullet Branco.png" id="4_w3l00"]
 [ext_resource type="Texture2D" uid="uid://evdwbtsl4p14" path="res://Assets/Visual/Sprites/Items/Unique/Billy/Outline Vermelha/Shotgun Bullet Vermelha.png" id="5_7f026"]

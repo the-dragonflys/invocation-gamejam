@@ -1,8 +1,8 @@
 [gd_resource type="Resource" script_class="Item" format=3 uid="uid://bak1yqwx6x1vx"]
 
-[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/action.gd" id="1_act"]
+[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
-[ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/effects.gd" id="3_eff"]
+[ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/Effects.gd" id="3_eff"]
 [ext_resource type="Texture2D" uid="uid://hbqjohh1p8st" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Sem Outline/Tesla Coil (False Outline).png" id="3_q6hxu"]
 [ext_resource type="Texture2D" uid="uid://66whtdspvi3f" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Outline Branca/Tesla Coil Branco.png" id="4_2272s"]
 [ext_resource type="Texture2D" uid="uid://bc0gl57xj7hod" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Outline Vermelha/Tesla Coil (True Outline).png" id="5_g4je7"]

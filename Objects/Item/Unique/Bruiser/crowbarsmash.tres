@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="Item" format=3 uid="uid://bb7j0bl1kfvhd"]
 
-[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/action.gd" id="1_act"]
+[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
 [ext_resource type="Texture2D" uid="uid://b2qcla6bf45f" path="res://Assets/Visual/Sprites/Items/_Placeholder/Placeholder.png" id="2_hur67"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
 [ext_resource type="Texture2D" uid="uid://ebmb18hv0wuo" path="res://Assets/Visual/Sprites/Items/_Placeholder/Placeholder Branca.png" id="3_gqift"]

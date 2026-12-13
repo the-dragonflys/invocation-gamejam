@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="Item" format=3 uid="uid://brjobrs4ahdyy"]
 
-[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/action.gd" id="1_act"]
+[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
 [ext_resource type="Texture2D" uid="uid://ducre85qcruhx" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Sem Outline/Shock Cartridge (False Outline).png" id="2_jk8sr"]
 [ext_resource type="Texture2D" uid="uid://bhkqmt26l14sy" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Outline Branca/Shock Catridge Branco.png" id="3_m2m5l"]

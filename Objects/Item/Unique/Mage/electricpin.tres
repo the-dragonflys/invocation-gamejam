@@ -1,8 +1,8 @@
 [gd_resource type="Resource" script_class="Item" format=3 uid="uid://bcro5khhoybxy"]
 
-[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/action.gd" id="1_act"]
+[ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/Action.gd" id="1_act"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
-[ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/effects.gd" id="3_eff"]
+[ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/Effects.gd" id="3_eff"]
 [ext_resource type="Texture2D" uid="uid://dt7arafp87818" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Sem Outline/Eletric Pin (False Outline).png" id="3_s7xvh"]
 [ext_resource type="Texture2D" uid="uid://cp37co5wsao3s" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Outline Branca/Eletric Pin.png" id="4_j8kyl"]
 [ext_resource type="Texture2D" uid="uid://dfjqcg87d2am8" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Outline Vermelha/Eletric Pin (True Outline).png" id="5_cynrl"]
