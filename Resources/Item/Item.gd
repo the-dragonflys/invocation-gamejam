@@ -53,3 +53,7 @@ func visualize_item_txt() -> String:
 		ret += act.log_text
 		ret += "\n"
 	return ret
+
+
+func get_actions_size() -> int:
+	return actions.size()

@@ -32,6 +32,6 @@ func _view_used_pa(pa_used : int) -> void:
 
 func reset_pa_used() -> void:
 	var rem = pa_used_str.length()
-	PALabel.text.erase(PALabel.text.length(), -rem)
-	PALabel.text.left(-rem)
+	var aux : String = PALabel.text.left(-rem)
+	PALabel.text = aux
 	pa_used_str = ""

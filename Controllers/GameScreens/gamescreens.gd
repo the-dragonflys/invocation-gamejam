@@ -4,13 +4,12 @@ class_name GameScreens
 @onready var cutscene : CutscenePlayer = preload("res://Screens/CutscenePlayer/CutscenePlayer.tscn").instantiate()
 @onready var desk : Desk = preload("res://Screens/Desk/Desk.tscn").instantiate()
 @onready var dialogueview : DialogueView = preload("res://Entities/DialogueView/DialogueView.tscn").instantiate()
-@onready var gamemanager : GameManager = preload("res://Controllers/GameManager/GameManager.tscn").instantiate()
+@onready var gamemanager : GameManager = $GameManager
 var curr_screen : Node2D
 
 
 func  _ready() -> void:
-	gamemanager.game_ended.connect(play_credits)
-	add_child(gamemanager)
+	GlobalGameEvents.player_lost.connect(play_credits)
 	
 	curr_screen = cutscene
 	add_child(curr_screen)
@@ -33,8 +32,7 @@ func first_dialog() -> void:
 	dialogueview.set_dialog(dialog)
 	await dialogueview.dialogue_ended
 	remove_child(dialogueview)
-	#gamemanager.prepare_first_round()
-	#await gamemanager.game_ready
+	gamemanager.prepare_first_round()
 	desk.start_game()
 
 

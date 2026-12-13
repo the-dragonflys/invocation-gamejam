@@ -1,5 +1,5 @@
-extends Control
 class_name Briefcase
+extends Control
 
 signal selected_items(items : Array[int])
 
@@ -11,7 +11,7 @@ func _ready() -> void:
 
 
 func _get_hand(hand : Array[Item]) -> void:
-	for i in range(ui_items.size()):
+	for i in range(hand.size()):
 		ui_items[i].set_item(hand[i])
 
 

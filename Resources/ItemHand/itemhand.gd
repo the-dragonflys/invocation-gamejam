@@ -17,7 +17,7 @@ func set_hand() -> void:
 func selected_item(idx : int) -> void:
 	itens_selected.append(hand[idx])
 
-func get_hand() ->  Array[Item]:
+func get_hand() -> Array[Item]:
 	return hand
 
 func set_specific(f : Fighter) -> void:

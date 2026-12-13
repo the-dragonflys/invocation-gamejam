@@ -2,9 +2,6 @@ extends Node
 class_name BattleManager
 
 
-signal turn_prepared
-signal fighter_changed
-
 @onready var player : PlayerUser = $PlayerUser
 @onready var entity : CosmicEntity = $CosmicEntity
 var ally : Fighter
@@ -14,6 +11,8 @@ var enemy : Fighter
 func _ready() -> void:
 	GlobalGameEvents.confirm_button.connect(execute_turn_items)
 	GlobalGameEvents.skip_button.connect(execute_turn_skipped)
+	ArenaUpdate.update_ally.connect(set_player_fighter)
+	ArenaUpdate.update_enemy.connect(set_enemy_fighter)
 
 
 func first_round() -> void:
@@ -26,7 +25,7 @@ func first_round() -> void:
 	entity._setup()
 	
 	#1.3
-	entity.set_fighter()
+	entity.set_next_fighter()
 	
 	#1.4
 	player.set_fighter(0)
@@ -41,13 +40,15 @@ func new_round_start() -> void:
 
 
 func prepare_turn() -> void:
-	#1.
+	player.get_hand()
+	entity.choose_itens(ally)
+	
 	
 	turn_start()
 
 
 func turn_start() -> void:
-	turn_prepared.emit()
+	pass
 
 
 func execute_turn_items() -> void:
@@ -60,9 +61,7 @@ func execute_turn_skipped() -> void:
 
 func set_player_fighter(al : Fighter) -> void:
 	ally = al
-	fighter_changed.emit()
 
 
 func set_enemy_fighter(en : Fighter) -> void:
 	enemy = en
-	fighter_changed.emit()

@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://d1eb5u5deoqn1"]
 
 [ext_resource type="Script" uid="uid://w6oblgd6j5ei" path="res://Controllers/GameScreens/gamescreens.gd" id="1_myqqf"]
+[ext_resource type="PackedScene" uid="uid://ci0e0c5riorb2" path="res://Controllers/GameManager/GameManager.tscn" id="2_78drn"]
 
 [node name="GameScreens" type="Node" unique_id=132208154]
 script = ExtResource("1_myqqf")
+
+[node name="GameManager" parent="." unique_id=126523218 instance=ExtResource("2_78drn")]

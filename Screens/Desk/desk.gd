@@ -10,11 +10,8 @@ signal starting_animation_ended
 func _ready() -> void:
 	await $Background.animation_finished
 	starting_animation_ended.emit()
-	var fight : Fighter = load("res://Objects/Fighter/Earthling/billybrute.tres")
-	var fight2 : Fighter = load("res://Objects/Fighter/Alien/birglybruiter.tres")
-	var arena : ArenaView = $UI/Arena
-	arena.set_al_fighter(fight)
-	arena.set_en_fighter(fight2)
+	GlobalGameEvents.briefcase_to_player.emit($UI/Briefcase)
+
 
 func start_game() -> void:
 	soundtrack.play()

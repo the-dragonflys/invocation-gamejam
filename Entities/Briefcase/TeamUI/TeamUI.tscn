@@ -91,7 +91,6 @@ theme_override_font_sizes/normal_font_size = 36
 text = "6(-10)"
 
 [node name="TeamControl" type="Control" parent="." unique_id=1875023511]
-visible = false
 anchors_preset = 0
 offset_left = 34.0
 offset_top = 66.0
