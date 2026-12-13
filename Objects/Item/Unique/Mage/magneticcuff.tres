@@ -2,7 +2,10 @@
 
 [ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/action.gd" id="1_act"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
+[ext_resource type="Texture2D" uid="uid://bi3t0syixs08c" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Sem Outline/Magnetic Cuff.png" id="3_aecjn"]
 [ext_resource type="Script" uid="uid://wpmx7pt0htp" path="res://Utilities/Effects/effects.gd" id="3_eff"]
+[ext_resource type="Texture2D" uid="uid://0kawxu857cs4" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Outline Branca/Magnetic Cuff branco.png" id="4_8w1su"]
+[ext_resource type="Texture2D" uid="uid://bbkytfhiul4q8" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Outline Vermelha/Magnetic Cuff.png Vermelho.png" id="5_w3e1x"]
 
 [sub_resource type="Resource" id="Resource_eff_1"]
 script = ExtResource("3_eff")
@@ -21,6 +24,7 @@ metadata/_custom_type_script = "uid://dg2vle05hfg0o"
 
 [resource]
 script = ExtResource("2_itm")
+art = Array[Texture]([ExtResource("3_aecjn"), ExtResource("4_8w1su"), ExtResource("5_w3e1x")])
 item_name = "Algemas magnéticas"
 item_typ = 1
 description = "Algema magnética que impede o inimigo de usar itens defensivos no próximo turno."

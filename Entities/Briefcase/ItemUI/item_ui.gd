@@ -1,9 +1,6 @@
 class_name ItemUI
 extends Control
 
-const BASE_STYLEBOX = preload("res://Entities/Briefcase/ItemUI/item_ui_base.tres")
-const HOVER_STYLEBOX = preload("res://Entities/Briefcase/ItemUI/item_ui_detailed.tres")
-const SELECTED_STYLEBOX = preload("res://Entities/Briefcase/ItemUI/item_ui_selected.tres")
 
 enum ItemStates{
 	IDLE = 0,
@@ -13,7 +10,6 @@ enum ItemStates{
 
 @export var item : Item : set = set_item
 @onready var icon : TextureRect = $TextureRect
-@onready var panel: Panel = $Panel
 var state : ItemStates = ItemStates.IDLE
 
 
@@ -22,19 +18,21 @@ func set_item(it : Item) -> void:
 		await ready
 	
 	item = it
-	icon.texture = item.art
+	icon.texture = item.art[0]
 	icon.scale = Vector2(0.38, 0.38)
-	tooltip_text = it.item_name + "\n" + it.description
+	tooltip_text = "[font_size=25]{a}[/font_size] \n".format({"a" : it.item_name})
+	tooltip_text += it.description + "\n"
+	tooltip_text += "[color=#fce100][font_size=20]Custo: {c}[/font_size][/color]".format({"c" : it.cost})
 
 
 func _on_gui_input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_mouse_left"):
 		if state == ItemStates.HOVER:
-			panel.set("theme_override_styles/panel", SELECTED_STYLEBOX)
+			icon.texture = item.art[2]
 			state = ItemStates.SELECTED
 			PaSignals.add_used_pa.emit(item.cost)
 		elif state == ItemStates.SELECTED:
-			panel.set("theme_override_styles/panel", BASE_STYLEBOX)
+			icon.texture = item.art[0]
 			state = ItemStates.IDLE
 			PaSignals.add_used_pa.emit(item.cost * (-1))
 
@@ -42,16 +40,33 @@ func _on_gui_input(event: InputEvent) -> void:
 func _on_mouse_entered() -> void:
 	if state == ItemStates.IDLE:
 		state = ItemStates.HOVER
-		panel.set("theme_override_styles/panel", HOVER_STYLEBOX)
+		icon.texture = item.art[1]
 
 
 func _on_mouse_exited() -> void:
 	if state != ItemStates.SELECTED:
 		state = ItemStates.IDLE
-		panel.set("theme_override_styles/panel", BASE_STYLEBOX)
+		icon.texture = item.art[0]
 
 
 func is_selected() -> bool:
 	if state == ItemStates.SELECTED:
 		return true
 	return false
+
+
+func _make_custom_tooltip(for_text: String) -> Object:
+	var panel := PanelContainer.new()
+	panel.theme_type_variation = &"TooltipPanel"
+
+	var label := RichTextLabel.new()
+	label.bbcode_enabled = true
+	label.fit_content = true
+	label.scroll_active = false
+	label.text = for_text
+	label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	label.custom_minimum_size.x = 300 # Define a largura da caixa (em pixels)
+	label.theme_type_variation = &"TooltipLabel"
+
+	panel.add_child(label)
+	return panel

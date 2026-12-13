@@ -2,6 +2,9 @@
 
 [ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/action.gd" id="1_act"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
+[ext_resource type="Texture2D" uid="uid://2djc1yljtoc6" path="res://Assets/Visual/Sprites/Items/Unique/Hop/Sem Outline/Revolver Ammo.png" id="2_m2q0t"]
+[ext_resource type="Texture2D" uid="uid://be543oc4bgidn" path="res://Assets/Visual/Sprites/Items/Unique/Hop/Outline Branco/Revolver Ammo Branco.png" id="3_ohsbh"]
+[ext_resource type="Texture2D" uid="uid://bawovd8tfdcsl" path="res://Assets/Visual/Sprites/Items/Unique/Hop/Outline Vermelha/Revolver Ammo Vermelho.png" id="4_g0im4"]
 
 [sub_resource type="Resource" id="Resource_act_1"]
 script = ExtResource("1_act")
@@ -12,6 +15,7 @@ metadata/_custom_type_script = "uid://dg2vle05hfg0o"
 
 [resource]
 script = ExtResource("2_itm")
+art = Array[Texture]([ExtResource("2_m2q0t"), ExtResource("3_ohsbh"), ExtResource("4_g0im4")])
 item_name = "Pistola"
 description = "Uma pistola. Ela atira."
 cost = 1

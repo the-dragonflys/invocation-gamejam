@@ -1,7 +1,10 @@
 [gd_resource type="Resource" script_class="Item" format=3 uid="uid://rktjdubegpwv"]
 
 [ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/action.gd" id="1_act"]
+[ext_resource type="Texture2D" uid="uid://qe4atsxyee4n" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Sem Outline/Energetic Pill (False Outline).png" id="2_3i05f"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_itm"]
+[ext_resource type="Texture2D" uid="uid://dn375vvtyu2oq" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Outline Branca/Eletric Pill Branco.png" id="3_opntb"]
+[ext_resource type="Texture2D" uid="uid://dmpl1vqump1xg" path="res://Assets/Visual/Sprites/Items/Unique/Tesla/Outline Vermelha/Energetic Pill (True Outline).png" id="4_wc3ir"]
 
 [sub_resource type="Resource" id="Resource_act_1"]
 script = ExtResource("1_act")
@@ -12,6 +15,7 @@ metadata/_custom_type_script = "uid://dg2vle05hfg0o"
 
 [resource]
 script = ExtResource("2_itm")
+art = Array[Texture]([ExtResource("2_3i05f"), ExtResource("3_opntb"), ExtResource("4_wc3ir")])
 item_name = "Pílula energética"
 item_typ = 4
 description = "Uma pílula que dá energia."

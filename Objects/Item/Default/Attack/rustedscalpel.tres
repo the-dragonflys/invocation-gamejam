@@ -2,7 +2,9 @@
 
 [ext_resource type="Script" uid="uid://dg2vle05hfg0o" path="res://Utilities/Action/action.gd" id="1_fqeqj"]
 [ext_resource type="Script" uid="uid://io4h5owvawpb" path="res://Resources/Item/Item.gd" id="2_6hbwb"]
-[ext_resource type="Texture2D" uid="uid://dgyhft2shng8i" path="res://Assets/Visual/Sprites/Items/Default/Rusted Scalpel(False Outline).png" id="2_38nhh"]
+[ext_resource type="Texture2D" uid="uid://d4bbevpvn0po" path="res://Assets/Visual/Sprites/Items/Default/Sem Outline/Rusted Scalpel(False Outline).png" id="2_h4ruw"]
+[ext_resource type="Texture2D" uid="uid://fgrryoi7yoy6" path="res://Assets/Visual/Sprites/Items/Default/Outline Branco/Rusetd Scalpel Branco.png" id="3_8ihl6"]
+[ext_resource type="Texture2D" uid="uid://dbxr1bi2o0ykn" path="res://Assets/Visual/Sprites/Items/Default/Outline Vermelho/Rusted Scalpel(True Outline).png" id="4_hj1vf"]
 
 [sub_resource type="Resource" id="Resource_38nhh"]
 script = ExtResource("1_fqeqj")
@@ -13,7 +15,7 @@ metadata/_custom_type_script = "uid://dg2vle05hfg0o"
 
 [resource]
 script = ExtResource("2_6hbwb")
-art = ExtResource("2_38nhh")
+art = Array[Texture]([ExtResource("2_h4ruw"), ExtResource("3_8ihl6"), ExtResource("4_hj1vf")])
 item_name = "Bisturi Enferrujado"
 description = "Bisturi enferrujado que causa um corte profundo, porém impreciso."
 cost = 2
