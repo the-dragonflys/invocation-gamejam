@@ -19,6 +19,7 @@ var curr_idx : int
 func create_instance() -> Fighter:
 	var instance : Fighter = self.duplicate()
 	instance.stats = stats.create_instance()
+	instance.changes_feedback()
 	return instance
 
 

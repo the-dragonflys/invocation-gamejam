@@ -12,7 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://bn4gf5grhcjkr" path="res://Assets/Visual/Animations/Desk/Default/80_.png" id="9_35o4q"]
 [ext_resource type="Texture2D" uid="uid://67cghhehx2u4" path="res://Assets/Visual/Animations/Desk/Default/90_.png" id="10_l6woq"]
 [ext_resource type="Texture2D" uid="uid://qicf05a76us4" path="res://Assets/Visual/Animations/Desk/Default/100_.png" id="11_ve7fg"]
-[ext_resource type="PackedScene" uid="uid://bgp4af684snmh" path="res://Entities/GamePlayers/CosmicEntity/View/CosmicEntityView.tscn" id="14_bcxvh"]
+[ext_resource type="PackedScene" uid="uid://bgp4af684snmh" path="res://Entities/CosmicEntityView/CosmicEntityView.tscn" id="14_bcxvh"]
 [ext_resource type="PackedScene" uid="uid://c4xau58re234f" path="res://Screens/Desk/Camera2D/camera_2d.tscn" id="14_l6woq"]
 [ext_resource type="Texture2D" uid="uid://uwhsvle7h38g" path="res://Assets/Visual/Sprites/Monitor/Outro monitor.png" id="15_inlv8"]
 [ext_resource type="PackedScene" uid="uid://b8fg7xok3tyfi" path="res://Entities/Briefcase/Briefcase.tscn" id="15_unumf"]

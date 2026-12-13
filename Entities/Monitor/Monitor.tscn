@@ -28,11 +28,17 @@ offset_right = 561.0
 offset_bottom = 525.0
 texture = ExtResource("2_22a52")
 
-[node name="Human_EyeMonitor" parent="." unique_id=1513469094 instance=ExtResource("3_22a52")]
+[node name="EyeMonitors" type="Control" parent="." unique_id=1436793043]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="Human_EyeMonitor" parent="EyeMonitors" unique_id=1513469094 instance=ExtResource("3_22a52")]
 layout_mode = 1
 scale = Vector2(1.5, 1.5)
 
-[node name="Alien_EyeMonitor" parent="." unique_id=1982229028 instance=ExtResource("3_22a52")]
+[node name="Alien_EyeMonitor" parent="EyeMonitors" unique_id=1982229028 instance=ExtResource("3_22a52")]
 layout_mode = 1
 scale = Vector2(1.5, 1.5)
 

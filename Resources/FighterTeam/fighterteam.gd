@@ -16,6 +16,12 @@ func change_fighter(idx : int) -> void:
 	ret = ret.create_instance()
 	ret.set_idx(curr_idx)
 	curr_fighter = ret
+	
+	match curr_fighter.time:
+		Fighter.AlliedTo.ALLY:
+			ArenaUpdate.update_ally.emit(curr_fighter)
+		Fighter.AlliedTo.ENEMY:
+			ArenaUpdate.update_enemy.emit(curr_fighter)
 
 func get_fighter() -> Fighter:
 	return curr_fighter

@@ -24,12 +24,6 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
-size = Vector2(252, 141.5)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
-size = Vector2(254, 132)
-
 [node name="ControllerButtons" type="Control" unique_id=1268034392]
 layout_mode = 3
 anchors_preset = 15
@@ -47,21 +41,26 @@ autoplay = "cant_click"
 centered = false
 offset = Vector2(0, 560)
 
-[node name="Confirm" type="Area2D" parent="Buttons" unique_id=1617698215]
+[node name="ConfirmButton" type="Control" parent="Buttons" unique_id=1209330948]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 189.0
+offset_top = 763.0
+offset_right = 441.0
+offset_bottom = 904.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Confirm" unique_id=299377353]
-position = Vector2(315, 833.25)
-shape = SubResource("RectangleShape2D_g4v7s")
-
-[node name="Skip" type="Area2D" parent="Buttons" unique_id=1085979111]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Skip" unique_id=2044169174]
-position = Vector2(316, 692)
-shape = SubResource("RectangleShape2D_yf5fn")
+[node name="SkipButton" type="Control" parent="Buttons" unique_id=1000373897]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 189.0
+offset_top = 626.0
+offset_right = 443.0
+offset_bottom = 758.0
+tooltip_text = "+3 PA na próxima rodada. (9 PA)"
 
 [node name="Trash" type="Sprite2D" parent="." unique_id=177223495]
 texture = ExtResource("3_mmbvf")
 centered = false
 
-[connection signal="input_event" from="Buttons/Confirm" to="." method="_on_confirm_input_event"]
-[connection signal="input_event" from="Buttons/Skip" to="." method="_on_skip_input_event"]
+[connection signal="gui_input" from="Buttons/ConfirmButton" to="." method="_on_confirm_input_event"]
+[connection signal="gui_input" from="Buttons/SkipButton" to="." method="_on_skip_input_event"]
