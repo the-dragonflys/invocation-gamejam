@@ -77,6 +77,12 @@ func execute_confirm_turn() -> void:
 			ally.check_curr_state()
 			await get_tree().create_timer(2).timeout
 	
+	if fighter_died:
+		fighter_died = false
+		GlobalGameEvents.turn_finalized.emit()
+		GlobalGameEvents.clear_log.emit()
+		return
+	
 	#players turn
 	if ally.stunned():
 		var aux : String = "{f} IS STUNNED.".format({"f" : ally.nome})

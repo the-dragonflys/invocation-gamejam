@@ -36,7 +36,9 @@ func atacar(forca : int, other : Fighter) -> void:
 	var percentage : float = (stats.strength as float) / (other.stats.defense as float)
 	
 	damage = (forca as float) * percentage
-	other.stats.change_life(floor(damage) as int)
+	if estado == States.Types.SHOTGUN:
+		damage *= 3
+	other.stats.change_life(ceil(damage) as int)
 	print(damage)
 
 
