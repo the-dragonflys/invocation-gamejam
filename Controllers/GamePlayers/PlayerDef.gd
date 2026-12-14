@@ -6,7 +6,7 @@ var lost : bool = false
 
 
 func get_selected_items() -> Array[Item]:
-	return hand.get_hand()
+	return hand.get_selected_items()
 
 
 func setup_specific_deck() -> void:

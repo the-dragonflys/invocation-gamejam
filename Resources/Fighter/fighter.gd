@@ -37,6 +37,7 @@ func atacar(forca : int, other : Fighter) -> void:
 	
 	damage = (forca as float) * percentage
 	other.stats.change_life(floor(damage) as int)
+	print(damage)
 
 
 func heal(modifier : int) -> void:
@@ -63,6 +64,8 @@ func effect_cycle() -> void:
 	
 	var feedback_text : Array[String]
 	
+	var remove : Array[Effects]
+	
 	for efeito in efeitos:
 		if efeito.stat_afetado == Effects.Affects.LIFE:
 			stats.change_life(efeito.valor)
@@ -74,8 +77,9 @@ func effect_cycle() -> void:
 			elif efeito.stat_afetado != Effects.Affects.LIFE:
 				efeito.valor *= -1
 				apply_efeito(efeito)
-			efeitos.erase(efeito)
+				remove.append(efeito)
 			continue
+		
 		
 		var aux_dict : Dictionary[int, String]
 		aux_dict = {0 : "LIFE", 1 : "STRENGTH", 2 : "DEFENSE", 3 : "ESTADO"}
@@ -94,6 +98,11 @@ func effect_cycle() -> void:
 		aux += "\nTURNS LEFT: {t}\n".format({"t" : efeito.tempoEmRounds})
 		feedback_text.append(aux)
 	
+	for item in remove:
+		efeitos.erase(item)
+	remove.clear()
+	
+	
 	GlobalGameEvents.effects.emit(feedback_text)
 	feedback_text.clear()
 
@@ -103,7 +112,7 @@ func update_estado(modifier : States.Types) -> void:
 
 
 func reset_estado() -> void:
-	update_estado(States.Types.IDLE)
+	estado = States.Types.IDLE
 
 
 func check_curr_state() -> void:

@@ -50,7 +50,7 @@ func first_round() -> void:
 
 func prepare_turn() -> void:
 	GlobalGameEvents.clear_log.emit()
-	ally.effect_cycle()		#need to create a feedback for this
+	ally.effect_cycle()
 	enemy.effect_cycle()
 	
 	player.clear_selected()
@@ -83,11 +83,20 @@ func execute_confirm_turn() -> void:
 		GlobalGameEvents.simple_message.emit(aux)
 	else:
 		for item in player.get_selected_items():
+			print(item.item_name + "\n")
 			GlobalGameEvents.simple_message.emit(item.visualize_item_txt())
 			item.use_item(ally, enemy)
 			enemy.check_curr_state()
 			ally.check_curr_state()
-			await get_tree().create_timer(2).timeout
+			await get_tree().create_timer(5).timeout
+			if fighter_died:
+				fighter_died = false
+				await get_tree().create_timer(2).timeout
+				GlobalGameEvents.clear_log.emit()
+				await get_tree().create_timer(3).timeout
+				GlobalGameEvents.turn_finalized.emit()
+				return
+			
 	
 	print("ENEMY's LIFE: {i}\n".format({"i" : enemy.stats.life}))
 	
