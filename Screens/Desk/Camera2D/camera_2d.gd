@@ -15,6 +15,7 @@ var looking : Direction = Direction.CENTER
 func _ready() -> void:
 	GlobalGameEvents.confirm_button.connect(turn_moment)
 	GlobalGameEvents.skip_button.connect(turn_moment)
+	GlobalGameEvents.turn_finalized.connect(can_move)
 
 
 func can_move() -> void:
@@ -66,6 +67,6 @@ func move(direction : Direction) -> void:
 
 
 func turn_moment() -> void:
-	#lock_camera()
+	lock_camera()
 	move(Direction.CENTER)
 	looking = Direction.CENTER

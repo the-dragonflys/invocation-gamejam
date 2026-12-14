@@ -57,6 +57,7 @@ func check_poss_pa() -> void:
 
 func set_briefcase(brief : Briefcase) -> void:
 	briefcase = brief
+	briefcase.selected_items.connect(catch_choosen_itens)
 
 
 func get_hand() -> void:
@@ -65,6 +66,16 @@ func get_hand() -> void:
 	
 		#	2. expose the hand in the briefcase
 	briefcase._get_hand(hand.get_hand()) 
+
+
+func catch_choosen_itens(itens : Array[int]) -> void:
+	for obj_idx in itens:
+		hand.selected_item(obj_idx)
+	
+	#test if its working
+	var aux = hand.get_selected_items()
+	for item in aux:
+		print(item.item_name + "\n")
 
 
 func check_if_lost() -> void:

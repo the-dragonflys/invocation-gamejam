@@ -17,6 +17,7 @@ func fighter_died() -> void:
 	if not lost:
 		await get_tree().create_timer(2.0).timeout
 		set_next_fighter()
+		FighterUpdates.enemy_fighter_choosen.emit()
 
 
 func set_next_fighter() -> void:
@@ -33,10 +34,11 @@ func check_if_lost() -> void:
 
 # Battle_AI
 func choose_itens(player_char : Fighter) -> void:
+	hand.set_hand()
+	
 	var entity_char : Fighter = team.get_fighter()
 	var entity_hand : ItemHand = hand
 	
-	hand.set_hand()
 	
 	first_item(entity_char, player_char, entity_hand)
 	for i in range(0, 2):#next

@@ -35,10 +35,11 @@ func receive_hand(hand_size : int) -> Array[Item]:
 	for i in range(hand_size): 
 		ret.append(complete_deck[iter_deck])
 		iter_deck += 1
-	check_end_of_deck()
+		check_end_of_deck()
+	print("iter_deck in: {a}".format({"a" : iter_deck}))
 	return ret
 
 func check_end_of_deck() -> void:
-	if iter_deck == 31:
+	if iter_deck == 32:
 		shuffle_deck()
 		iter_deck = 0
