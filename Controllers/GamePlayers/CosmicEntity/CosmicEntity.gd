@@ -116,7 +116,7 @@ func apply_itens(clone_entity_char : Fighter, clone_player_char : Fighter, entit
 	var itens_selected : Array[Item] = entity_hand.itens_selected
 	for i in range(entity_hand.get_selected_size()):
 		if itens_selected[i].item_typ == Item.Types.HEAL:
-			if itens_selected[i].get_actions_size() > 1:
+			if itens_selected[i].get_actions_size() >= 1:
 				for j in range(itens_selected[i].get_actions_size()):
 					if itens_selected[i].actions[j].tipo == Action.Types.ATTACK:
 						clone_player_char.stats.life += itens_selected[i].actions[j].ataque
@@ -134,7 +134,7 @@ func apply_itens(clone_entity_char : Fighter, clone_player_char : Fighter, entit
 						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
 								clone_entity_char.stats.defense += itens_selected[i].actions[j].efeito.valor
 		if itens_selected[i].item_typ == Item.Types.ATTACK:
-			if itens_selected[i].get_actions_size() > 1:
+			if itens_selected[i].get_actions_size() >= 1:
 				for j in range(itens_selected[i].get_actions_size()):
 					if itens_selected[i].actions[j].tipo == Action.Types.ATTACK:
 						clone_player_char.stats.life += itens_selected[i].actions[j].ataque
