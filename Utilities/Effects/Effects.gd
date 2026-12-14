@@ -23,6 +23,6 @@ func iterar_efeito() -> void:
 	tempoEmRounds -= 1
 
 func checar_efeito_ativo() -> bool:
-	if tempoEmRounds <= 0:
+	if tempoEmRounds < 0:
 		return false
 	return true

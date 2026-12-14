@@ -38,12 +38,16 @@ func atacar(forca : int, other : Fighter) -> void:
 	damage = (forca as float) * percentage
 	if estado == States.Types.SHOTGUN:
 		damage *= 3
-	other.stats.change_life(ceil(damage) as int)
+	other.stats.change_life(floor(damage) as int)
 	print(damage)
 
 
 func heal(modifier : int) -> void:
+	print("HEALING:")
+	print(stats.life)
+	print("\n")
 	stats.change_life(modifier)
+	print(stats.life)
 
 
 func apply_efeito(act : Effects) -> void:
