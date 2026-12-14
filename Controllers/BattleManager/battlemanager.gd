@@ -62,18 +62,57 @@ func prepare_turn() -> void:
 
 
 func execute_confirm_turn() -> void:
-	pass
+	#1. Make the AI attack
+	await GlobalGameEvents.items_prepared
+	await get_tree().create_timer(0.5).timeout
+	
+	#ai's turn
+	if enemy.stunned():
+		var aux : String = "{f} IS STUNNED.\n".format({"f" : enemy.nome})
+		GlobalGameEvents.simple_message.emit(aux)
+	else:
+		for item in entity.get_selected_items():
+			item.use_item(enemy, ally)
+			enemy.check_curr_state()
+			ally.check_curr_state()
+			await get_tree().create_timer(2).timeout
+	
+	#players turn
+	if ally.stunned():
+		var aux : String = "{f} IS STUNNED.".format({"f" : ally.nome})
+		GlobalGameEvents.simple_message.emit(aux)
+	else:
+		for item in player.get_selected_items():
+			GlobalGameEvents.simple_message.emit(item.visualize_item_txt())
+			item.use_item(ally, enemy)
+			enemy.check_curr_state()
+			ally.check_curr_state()
+			await get_tree().create_timer(2).timeout
+	
+	print("ENEMY's LIFE: {i}\n".format({"i" : enemy.stats.life}))
+	
+	await get_tree().create_timer(2).timeout
+	GlobalGameEvents.clear_log.emit()
+	await get_tree().create_timer(3).timeout
+	GlobalGameEvents.turn_finalized.emit()
+	if fighter_died:
+		fighter_died = false
+		return
+	prepare_turn()
 
 
 func execute_skipped_turn() -> void:
 	#1. Make the AI attack
 	await get_tree().create_timer(0.5).timeout
-	for item in entity.get_selected_items():
-		item.use_item(enemy, ally)
-		ally.check_curr_state()
-		enemy.check_curr_state()
-		await get_tree().create_timer(1).timeout
-	
+	if enemy.stunned():
+		var aux : String = "{f} IS STUNNED.".format({"f" : enemy.nome})
+		GlobalGameEvents.simple_message.emit(aux)
+	else:
+		for item in entity.get_selected_items():
+			item.use_item(enemy, ally)
+			enemy.check_curr_state()
+			ally.check_curr_state()
+			await get_tree().create_timer(2).timeout
 	
 	await get_tree().create_timer(2).timeout
 	GlobalGameEvents.clear_log.emit()

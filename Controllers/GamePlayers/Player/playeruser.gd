@@ -73,9 +73,10 @@ func catch_choosen_itens(itens : Array[int]) -> void:
 		hand.selected_item(obj_idx)
 	
 	#test if its working
-	var aux = hand.get_selected_items()
-	for item in aux:
-		print(item.item_name + "\n")
+	#var aux = hand.get_selected_items()
+	#for item in aux:
+	#	print(item.item_name + "\n")
+	GlobalGameEvents.items_prepared.emit()
 
 
 func check_if_lost() -> void:

@@ -61,6 +61,8 @@ func effect_cycle() -> void:
 	if efeitos.is_empty():
 		return
 	
+	var feedback_text : Array[String]
+	
 	for efeito in efeitos:
 		if efeito.stat_afetado == Effects.Affects.LIFE:
 			stats.change_life(efeito.valor)
@@ -73,6 +75,27 @@ func effect_cycle() -> void:
 				efeito.valor *= -1
 				apply_efeito(efeito)
 			efeitos.erase(efeito)
+			continue
+		
+		var aux_dict : Dictionary[int, String]
+		aux_dict = {0 : "LIFE", 1 : "STRENGTH", 2 : "DEFENSE", 3 : "ESTADO"}
+		var st_dict : Dictionary[int, String]
+		st_dict = {0 : "IDLE", 1 : "STUNNED", 2 : "PATIENT", 3 : "SHOTGUN"}
+		
+		var aux : String = "{f}'s ".format({"f" : nome})
+		aux += " {e}: ".format({"e" : aux_dict[efeito.stat_afetado]})
+		if efeito.stat_afetado == Effects.Affects.ESTADO:
+			aux += "{s}".format({"s" : st_dict[efeito.estado]})
+		else:
+			aux += "{v}".format({"v" : efeito.valor})
+			if efeito.stat_afetado != Effects.Affects.LIFE:
+				aux += "%"
+		
+		aux += "\nTURNS LEFT: {t}\n".format({"t" : efeito.tempoEmRounds})
+		feedback_text.append(aux)
+	
+	GlobalGameEvents.effects.emit(feedback_text)
+	feedback_text.clear()
 
 
 func update_estado(modifier : States.Types) -> void:
@@ -101,3 +124,7 @@ func changes_feedback() -> void:
 			FighterUpdates.ally_stats_changed.emit(self)
 		AlliedTo.ENEMY:
 			FighterUpdates.enemy_stats_changed.emit(self)
+
+
+func stunned() -> bool:
+	return estado == States.Types.STUNNED

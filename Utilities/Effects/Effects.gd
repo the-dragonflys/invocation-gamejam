@@ -3,10 +3,10 @@ class_name Effects
 
 
 enum Affects {
-	LIFE,
-	STRENGTH,
-	DEFENSE,
-	ESTADO
+	LIFE = 0,
+	STRENGTH = 1,
+	DEFENSE = 2,
+	ESTADO = 3
 }
 
 

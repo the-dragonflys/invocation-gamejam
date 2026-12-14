@@ -6,6 +6,8 @@ class_name MonitorLog
 
 func _ready() -> void:
 	GlobalGameEvents.clear_log.connect(clear_monitor_log)
+	GlobalGameEvents.effects.connect(add_text)
+	GlobalGameEvents.simple_message.connect(add_simple_text)
 	
 	text_display.text = ""
 	var estilo_vazio := StyleBoxEmpty.new()
@@ -26,3 +28,7 @@ func add_text(text : Array[String]) -> void:
 
 func clear_monitor_log() -> void:
 	text_display.text = ""
+
+
+func add_simple_text(string : String) -> void:
+	text_display.append_text(string + "\n")
