@@ -119,12 +119,12 @@ func apply_itens(clone_entity_char : Fighter, clone_player_char : Fighter, entit
 			if itens_selected[i].get_actions_size() > 1:
 				for j in range(itens_selected[i].get_actions_size()):
 					if itens_selected[i].actions[j].tipo == Action.Types.ATTACK:
-						clone_player_char.stats.life -= itens_selected[i].actions[j].ataque
+						clone_player_char.stats.life += itens_selected[i].actions[j].ataque
 					elif itens_selected[i].actions[j].alvo == Action.Target.ENEMY:
 						if itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.STRENGTH:
-								clone_player_char.stats.strength -= itens_selected[i].actions[j].efeito.valor
+								clone_player_char.stats.strength += itens_selected[i].actions[j].efeito.valor
 						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
-								clone_player_char.stats.defense -= itens_selected[i].actions[j].efeito.valor
+								clone_player_char.stats.defense += itens_selected[i].actions[j].efeito.valor
 					else:
 						
 						if itens_selected[i].actions[j].tipo == Action.Types.INSTANT_HEAL:
@@ -133,18 +133,16 @@ func apply_itens(clone_entity_char : Fighter, clone_player_char : Fighter, entit
 								clone_entity_char.stats.strength += itens_selected[i].actions[j].efeito.valor
 						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
 								clone_entity_char.stats.defense += itens_selected[i].actions[j].efeito.valor
-			else:
-				clone_entity_char.stats.life += itens_selected[i].actions[0].ataque
 		if itens_selected[i].item_typ == Item.Types.ATTACK:
 			if itens_selected[i].get_actions_size() > 1:
 				for j in range(itens_selected[i].get_actions_size()):
 					if itens_selected[i].actions[j].tipo == Action.Types.ATTACK:
-						clone_player_char.stats.life -= itens_selected[i].actions[j].ataque
+						clone_player_char.stats.life += itens_selected[i].actions[j].ataque
 					elif itens_selected[i].actions[j].alvo == Action.Target.ENEMY:
 						if itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.STRENGTH:
-								clone_player_char.stats.strength -= itens_selected[i].actions[j].efeito.valor
+								clone_player_char.stats.strength += itens_selected[i].actions[j].efeito.valor
 						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
-								clone_player_char.stats.defense -= itens_selected[i].actions[j].efeito.valor
+								clone_player_char.stats.defense += itens_selected[i].actions[j].efeito.valor
 					else:
 						if itens_selected[i].actions[j].tipo == Action.Types.INSTANT_HEAL:
 								clone_entity_char.stats.life += itens_selected[i].actions[j].ataque
@@ -152,18 +150,16 @@ func apply_itens(clone_entity_char : Fighter, clone_player_char : Fighter, entit
 								clone_entity_char.stats.strength += itens_selected[i].actions[j].efeito.valor
 						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
 								clone_entity_char.stats.defense += itens_selected[i].actions[j].efeito.valor
-			else:
-				clone_player_char.stats.life -= itens_selected[i].actions[0].ataque
 		if itens_selected[i].item_typ == Item.Types.BUFF:
 			if itens_selected[i].get_actions_size() >= 1:
 				for j in range(itens_selected[i].get_actions_size()):
 					if itens_selected[i].actions[j].tipo == Action.Types.ATTACK:
-						clone_player_char.stats.life -= itens_selected[i].actions[j].ataque
+						clone_player_char.stats.life += itens_selected[i].actions[j].ataque
 					elif itens_selected[i].actions[j].alvo == Action.Target.ENEMY:
 						if itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.STRENGTH:
-								clone_player_char.stats.strength -= itens_selected[i].actions[j].efeito.valor
+								clone_player_char.stats.strength += itens_selected[i].actions[j].efeito.valor
 						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
-								clone_player_char.stats.defense -= itens_selected[i].actions[j].efeito.valor
+								clone_player_char.stats.defense += itens_selected[i].actions[j].efeito.valor
 					else:
 						if itens_selected[i].actions[j].tipo == Action.Types.INSTANT_HEAL:
 								clone_entity_char.stats.life += itens_selected[i].actions[j].ataque
@@ -175,12 +171,12 @@ func apply_itens(clone_entity_char : Fighter, clone_player_char : Fighter, entit
 			if itens_selected[i].get_actions_size() >= 1:
 				for j in range(itens_selected[i].get_actions_size()):
 					if itens_selected[i].actions[j].tipo == Action.Types.ATTACK:
-						clone_player_char.stats.life -= itens_selected[i].actions[j].ataque
+						clone_player_char.stats.life += itens_selected[i].actions[j].ataque
 					elif itens_selected[i].actions[j].alvo == Action.Target.ENEMY:
 						if itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.STRENGTH:
-								clone_player_char.stats.strength -= itens_selected[i].actions[j].efeito.valor
+								clone_player_char.stats.strength += itens_selected[i].actions[j].efeito.valor
 						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
-								clone_player_char.stats.defense -= itens_selected[i].actions[j].efeito.valor
+								clone_player_char.stats.defense += itens_selected[i].actions[j].efeito.valor
 					else:
 						if itens_selected[i].actions[j].tipo == Action.Types.INSTANT_HEAL:
 								clone_entity_char.stats.life += itens_selected[i].actions[j].ataque
