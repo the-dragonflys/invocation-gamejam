@@ -1,17 +1,17 @@
 [gd_scene format=3 uid="uid://dobuewv7nyada"]
 
-[ext_resource type="Texture2D" uid="uid://cjsrrlj2tbawf" path="res://Assets/Visual/Animations/Desk/Default/0_.png" id="1_k7bhy"]
+[ext_resource type="Texture2D" uid="uid://b6ul58jkmfeko" path="res://Assets/Visual/Animations/Desk/Default/0_.png" id="1_k7bhy"]
 [ext_resource type="Script" uid="uid://cx4giyi3h86x3" path="res://Screens/Desk/desk.gd" id="1_l6woq"]
-[ext_resource type="Texture2D" uid="uid://skubybsiqvgh" path="res://Assets/Visual/Animations/Desk/Default/10_.png" id="2_bcxvh"]
-[ext_resource type="Texture2D" uid="uid://bpd4ioe7i3hjj" path="res://Assets/Visual/Animations/Desk/Default/20_.png" id="3_unumf"]
-[ext_resource type="Texture2D" uid="uid://yr4euv5p3etu" path="res://Assets/Visual/Animations/Desk/Default/30_.png" id="4_ql0fa"]
-[ext_resource type="Texture2D" uid="uid://dyco5fryw7fs" path="res://Assets/Visual/Animations/Desk/Default/40_.png" id="5_pvmk7"]
-[ext_resource type="Texture2D" uid="uid://du76cpo46pm1i" path="res://Assets/Visual/Animations/Desk/Default/50_.png" id="6_2euvh"]
-[ext_resource type="Texture2D" uid="uid://uk20kn8yrn3g" path="res://Assets/Visual/Animations/Desk/Default/60_.png" id="7_fx147"]
-[ext_resource type="Texture2D" uid="uid://oadjonqnhgr3" path="res://Assets/Visual/Animations/Desk/Default/70_.png" id="8_inlv8"]
-[ext_resource type="Texture2D" uid="uid://bn4gf5grhcjkr" path="res://Assets/Visual/Animations/Desk/Default/80_.png" id="9_35o4q"]
-[ext_resource type="Texture2D" uid="uid://67cghhehx2u4" path="res://Assets/Visual/Animations/Desk/Default/90_.png" id="10_l6woq"]
-[ext_resource type="Texture2D" uid="uid://qicf05a76us4" path="res://Assets/Visual/Animations/Desk/Default/100_.png" id="11_ve7fg"]
+[ext_resource type="Texture2D" uid="uid://kk4l326ftwm1" path="res://Assets/Visual/Animations/Desk/Default/10_.png" id="2_bcxvh"]
+[ext_resource type="Texture2D" uid="uid://b0c27el50wjwd" path="res://Assets/Visual/Animations/Desk/Default/20_.png" id="3_unumf"]
+[ext_resource type="Texture2D" uid="uid://ehmeat86ager" path="res://Assets/Visual/Animations/Desk/Default/30_.png" id="4_ql0fa"]
+[ext_resource type="Texture2D" uid="uid://ca7xvqjdrkpyq" path="res://Assets/Visual/Animations/Desk/Default/40_.png" id="5_pvmk7"]
+[ext_resource type="Texture2D" uid="uid://cpulldywf6pln" path="res://Assets/Visual/Animations/Desk/Default/50_.png" id="6_2euvh"]
+[ext_resource type="Texture2D" uid="uid://dwf57j26xb5o2" path="res://Assets/Visual/Animations/Desk/Default/60_.png" id="7_fx147"]
+[ext_resource type="Texture2D" uid="uid://bkakjb5m7hjhw" path="res://Assets/Visual/Animations/Desk/Default/70_.png" id="8_inlv8"]
+[ext_resource type="Texture2D" uid="uid://c21veljgsx332" path="res://Assets/Visual/Animations/Desk/Default/80_.png" id="9_35o4q"]
+[ext_resource type="Texture2D" uid="uid://df70xbmpu23l4" path="res://Assets/Visual/Animations/Desk/Default/90_.png" id="10_l6woq"]
+[ext_resource type="Texture2D" uid="uid://bl7k6bv2h0amv" path="res://Assets/Visual/Animations/Desk/Default/100_.png" id="11_ve7fg"]
 [ext_resource type="PackedScene" uid="uid://bgp4af684snmh" path="res://Entities/CosmicEntityView/CosmicEntityView.tscn" id="14_bcxvh"]
 [ext_resource type="PackedScene" uid="uid://c4xau58re234f" path="res://Screens/Desk/Camera2D/camera_2d.tscn" id="14_l6woq"]
 [ext_resource type="Texture2D" uid="uid://uwhsvle7h38g" path="res://Assets/Visual/Sprites/Monitor/Outro monitor.png" id="15_inlv8"]
@@ -24,9 +24,6 @@
 [sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
 animations = [{
 "frames": [{
-"duration": 1.0,
-"texture": ExtResource("1_k7bhy")
-}, {
 "duration": 1.0,
 "texture": ExtResource("1_k7bhy")
 }, {
@@ -79,8 +76,10 @@ script = ExtResource("1_l6woq")
 [node name="Background" type="AnimatedSprite2D" parent="." unique_id=518720088]
 position = Vector2(960, 1620)
 sprite_frames = SubResource("SpriteFrames_yf5fn")
-animation = &"to_use"
+animation = &"Default"
 autoplay = "Default"
+frame = 10
+frame_progress = 1.0
 
 [node name="Camera2D" parent="." unique_id=696420383 instance=ExtResource("14_l6woq")]
 visible = true
