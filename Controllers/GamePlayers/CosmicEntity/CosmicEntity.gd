@@ -115,7 +115,6 @@ func first_item(entity_char : Fighter, player_char : Fighter, entity_hand : Item
 func apply_itens(clone_entity_char : Fighter, clone_player_char : Fighter, entity_hand : ItemHand) -> void:
 	var itens_selected : Array[Item] = entity_hand.itens_selected
 	for i in range(entity_hand.get_selected_size()):
-		if itens_selected[i].item_typ == Item.Types.HEAL:
 			if itens_selected[i].get_actions_size() >= 1:
 				for j in range(itens_selected[i].get_actions_size()):
 					if itens_selected[i].actions[j].tipo == Action.Types.ATTACK:
@@ -133,58 +132,6 @@ func apply_itens(clone_entity_char : Fighter, clone_player_char : Fighter, entit
 								clone_entity_char.stats.strength += itens_selected[i].actions[j].efeito.valor
 						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
 								clone_entity_char.stats.defense += itens_selected[i].actions[j].efeito.valor
-		if itens_selected[i].item_typ == Item.Types.ATTACK:
-			if itens_selected[i].get_actions_size() >= 1:
-				for j in range(itens_selected[i].get_actions_size()):
-					if itens_selected[i].actions[j].tipo == Action.Types.ATTACK:
-						clone_player_char.stats.life += itens_selected[i].actions[j].ataque
-					elif itens_selected[i].actions[j].alvo == Action.Target.ENEMY:
-						if itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.STRENGTH:
-								clone_player_char.stats.strength += itens_selected[i].actions[j].efeito.valor
-						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
-								clone_player_char.stats.defense += itens_selected[i].actions[j].efeito.valor
-					else:
-						if itens_selected[i].actions[j].tipo == Action.Types.INSTANT_HEAL:
-								clone_entity_char.stats.life += itens_selected[i].actions[j].ataque
-						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.STRENGTH:
-								clone_entity_char.stats.strength += itens_selected[i].actions[j].efeito.valor
-						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
-								clone_entity_char.stats.defense += itens_selected[i].actions[j].efeito.valor
-		if itens_selected[i].item_typ == Item.Types.BUFF:
-			if itens_selected[i].get_actions_size() >= 1:
-				for j in range(itens_selected[i].get_actions_size()):
-					if itens_selected[i].actions[j].tipo == Action.Types.ATTACK:
-						clone_player_char.stats.life += itens_selected[i].actions[j].ataque
-					elif itens_selected[i].actions[j].alvo == Action.Target.ENEMY:
-						if itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.STRENGTH:
-								clone_player_char.stats.strength += itens_selected[i].actions[j].efeito.valor
-						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
-								clone_player_char.stats.defense += itens_selected[i].actions[j].efeito.valor
-					else:
-						if itens_selected[i].actions[j].tipo == Action.Types.INSTANT_HEAL:
-								clone_entity_char.stats.life += itens_selected[i].actions[j].ataque
-						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.STRENGTH:
-								clone_entity_char.stats.strength += itens_selected[i].actions[j].efeito.valor
-						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
-								clone_entity_char.stats.defense += itens_selected[i].actions[j].efeito.valor
-		if itens_selected[i].item_typ == Item.Types.DEBUFF:
-			if itens_selected[i].get_actions_size() >= 1:
-				for j in range(itens_selected[i].get_actions_size()):
-					if itens_selected[i].actions[j].tipo == Action.Types.ATTACK:
-						clone_player_char.stats.life += itens_selected[i].actions[j].ataque
-					elif itens_selected[i].actions[j].alvo == Action.Target.ENEMY:
-						if itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.STRENGTH:
-								clone_player_char.stats.strength += itens_selected[i].actions[j].efeito.valor
-						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
-								clone_player_char.stats.defense += itens_selected[i].actions[j].efeito.valor
-					else:
-						if itens_selected[i].actions[j].tipo == Action.Types.INSTANT_HEAL:
-								clone_entity_char.stats.life += itens_selected[i].actions[j].ataque
-						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.STRENGTH:
-								clone_entity_char.stats.strength += itens_selected[i].actions[j].efeito.valor
-						elif itens_selected[i].actions[j].efeito.stat_afetado == Effects.Affects.DEFENSE:
-								clone_entity_char.stats.defense += itens_selected[i].actions[j].efeito.valor
-
 
 func other_itens(entity_char : Fighter, player_char : Fighter, entity_hand : ItemHand) -> void:
 	var e_maxLife_percentage : int = (25*entity_char.stats.m_class.max_life)/100
